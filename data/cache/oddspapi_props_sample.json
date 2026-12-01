@@ -1,71 +1,43 @@
 {
- "fetched_at": "2026-11-02T09:02:21Z",
+ "fetched_at": "2026-12-01T10:45:21Z",
  "data": {
-  "winamax": {
-   "marketId": "111768",
+  "pinnacle": {
+   "marketId": "111722",
    "raw": {
-    "bookmakerMarketId": "733644805",
+    "bookmakerMarketId": "1641013550/6690713635/1641471157",
     "marketActive": true,
     "outcomes": {
-     "111768": {
+     "111722": {
       "players": {
-       "2226562": {
+       "1141362": {
         "active": true,
         "betslip": null,
-        "bookmakerOutcomeId": "2273688218",
+        "bookmakerOutcomeId": "1641471158",
         "bookmakerChangedAt": null,
-        "changedAt": "2026-11-02T06:18:49.909Z",
-        "limit": null,
-        "playerName": "Mitchell, Ajay",
-        "price": 1.9,
-        "priceAmerican": "-111",
-        "priceFractional": "9/10",
-        "mainLine": false,
-        "exchangeMeta": null
-       },
-       "1307702": {
-        "active": true,
-        "betslip": null,
-        "bookmakerOutcomeId": "2273688216",
-        "bookmakerChangedAt": null,
-        "changedAt": "2026-11-02T06:18:49.909Z",
-        "limit": null,
-        "playerName": "Gilgeous-Alexander, Shai",
-        "price": 1.5,
-        "priceAmerican": "-200",
-        "priceFractional": "1/2",
+        "changedAt": "2026-12-01T06:33:16.231Z",
+        "limit": 202.0,
+        "playerName": "Mitchell, Donovan",
+        "price": 1.925,
+        "priceAmerican": "-108",
+        "priceFractional": "37/40",
         "mainLine": false,
         "exchangeMeta": null
        }
       }
      },
-     "111769": {
+     "111723": {
       "players": {
-       "2226562": {
+       "1141362": {
         "active": true,
         "betslip": null,
-        "bookmakerOutcomeId": "2273688219",
+        "bookmakerOutcomeId": "1641471159",
         "bookmakerChangedAt": null,
-        "changedAt": "2026-11-02T06:18:49.909Z",
-        "limit": null,
-        "playerName": "Mitchell, Ajay",
-        "price": 1.56,
-        "priceAmerican": "-179",
-        "priceFractional": "14/25",
-        "mainLine": false,
-        "exchangeMeta": null
-       },
-       "1307702": {
-        "active": true,
-        "betslip": null,
-        "bookmakerOutcomeId": "2273688217",
-        "bookmakerChangedAt": null,
-        "changedAt": "2026-11-02T06:18:49.909Z",
-        "limit": null,
-        "playerName": "Gilgeous-Alexander, Shai",
-        "price": 2.0,
-        "priceAmerican": "100",
-        "priceFractional": "1/1",
+        "changedAt": "2026-12-01T06:33:16.231Z",
+        "limit": 228.0,
+        "playerName": "Mitchell, Donovan",
+        "price": 1.819,
+        "priceAmerican": "-122",
+        "priceFractional": "77/94",
         "mainLine": false,
         "exchangeMeta": null
        }
@@ -74,18 +46,78 @@
     }
    },
    "parsed": {
-    "ts": "2026-11-02T09:02:15Z",
-    "event_id": "op:id1100013273719484",
+    "ts": "2026-12-01T10:45:12Z",
+    "event_id": "op:id1100013273719812",
+    "provider": "oddspapi",
+    "book": "pinnacle",
+    "market": "prop:points:1141362:26.5",
+    "line": 26.5,
+    "prices": {
+     "over": 1.925,
+     "under": 1.819
+    },
+    "player": "Donovan Mitchell",
+    "player_id": "1141362",
+    "stat": "points"
+   }
+  },
+  "winamax": {
+   "marketId": "111784",
+   "raw": {
+    "bookmakerMarketId": "755938464",
+    "marketActive": true,
+    "outcomes": {
+     "111785": {
+      "players": {
+       "994293": {
+        "active": true,
+        "betslip": null,
+        "bookmakerOutcomeId": "2339158899",
+        "bookmakerChangedAt": null,
+        "changedAt": "2026-12-01T07:06:40.108Z",
+        "limit": null,
+        "playerName": "Zubac, Ivica",
+        "price": 1.68,
+        "priceAmerican": "-147",
+        "priceFractional": "17/25",
+        "mainLine": false,
+        "exchangeMeta": null
+       }
+      }
+     },
+     "111784": {
+      "players": {
+       "994293": {
+        "active": true,
+        "betslip": null,
+        "bookmakerOutcomeId": "2339158898",
+        "bookmakerChangedAt": null,
+        "changedAt": "2026-12-01T07:06:40.108Z",
+        "limit": null,
+        "playerName": "Zubac, Ivica",
+        "price": 1.78,
+        "priceAmerican": "-128",
+        "priceFractional": "39/50",
+        "mainLine": false,
+        "exchangeMeta": null
+       }
+      }
+     }
+    }
+   },
+   "parsed": {
+    "ts": "2026-12-01T10:45:12Z",
+    "event_id": "op:id1100013273719812",
     "provider": "oddspapi",
     "book": "winamax",
-    "market": "prop:rebounds:2226562:3.5",
-    "line": 3.5,
+    "market": "prop:rebounds:994293:11.5",
+    "line": 11.5,
     "prices": {
-     "over": 1.9,
-     "under": 1.56
+     "under": 1.68,
+     "over": 1.78
     },
-    "player": "Ajay Mitchell",
-    "player_id": "2226562",
+    "player": "Ivica Zubac",
+    "player_id": "994293",
     "stat": "rebounds"
    }
   }

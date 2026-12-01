@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-10-26T20:34:00Z",
+ "fetched_at": "2026-12-01T10:45:21Z",
  "data": [
   {
    "tournamentId": 1,
@@ -47,7 +47,7 @@
    "tournamentName": "UEFA Champions League",
    "categorySlug": "international-clubs",
    "categoryName": "International Clubs",
-   "futureFixtures": 90,
+   "futureFixtures": 72,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -57,8 +57,8 @@
    "tournamentName": "LaLiga",
    "categorySlug": "spain",
    "categoryName": "Spain",
-   "futureFixtures": 290,
-   "upcomingFixtures": 0,
+   "futureFixtures": 250,
+   "upcomingFixtures": 1,
    "liveFixtures": 0
   },
   {
@@ -67,7 +67,7 @@
    "tournamentName": "Challenger Pro League",
    "categorySlug": "belgium",
    "categoryName": "Belgium",
-   "futureFixtures": 161,
+   "futureFixtures": 133,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -137,8 +137,8 @@
    "tournamentName": "Premier League",
    "categorySlug": "england",
    "categoryName": "England",
-   "futureFixtures": 310,
-   "upcomingFixtures": 0,
+   "futureFixtures": 270,
+   "upcomingFixtures": 1,
    "liveFixtures": 0
   },
   {
@@ -147,7 +147,7 @@
    "tournamentName": "Championship",
    "categorySlug": "england",
    "categoryName": "England",
-   "futureFixtures": 420,
+   "futureFixtures": 360,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -157,7 +157,7 @@
    "tournamentName": "FA Cup",
    "categorySlug": "england",
    "categoryName": "England",
-   "futureFixtures": 40,
+   "futureFixtures": 83,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -167,7 +167,7 @@
    "tournamentName": "Eliteserien",
    "categorySlug": "norway",
    "categoryName": "Norway",
-   "futureFixtures": 56,
+   "futureFixtures": 25,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -187,7 +187,7 @@
    "tournamentName": "1st Division",
    "categorySlug": "norway",
    "categoryName": "Norway",
-   "futureFixtures": 24,
+   "futureFixtures": 1,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -197,8 +197,8 @@
    "tournamentName": "Serie A",
    "categorySlug": "italy",
    "categoryName": "Italy",
-   "futureFixtures": 310,
-   "upcomingFixtures": 0,
+   "futureFixtures": 260,
+   "upcomingFixtures": 1,
    "liveFixtures": 0
   },
   {
@@ -207,7 +207,7 @@
    "tournamentName": "League One",
    "categorySlug": "england",
    "categoryName": "England",
-   "futureFixtures": 420,
+   "futureFixtures": 371,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -217,7 +217,7 @@
    "tournamentName": "League Two",
    "categorySlug": "england",
    "categoryName": "England",
-   "futureFixtures": 413,
+   "futureFixtures": 364,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -227,7 +227,7 @@
    "tournamentName": "U21 UEFA European Championship, Qualification",
    "categorySlug": "international-youth",
    "categoryName": "International Youth",
-   "futureFixtures": 8,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -257,7 +257,7 @@
    "tournamentName": "NM Cup",
    "categorySlug": "norway",
    "categoryName": "Norway",
-   "futureFixtures": 15,
+   "futureFixtures": 2,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -267,7 +267,7 @@
    "tournamentName": "Ligue 1",
    "categorySlug": "france",
    "categoryName": "France",
-   "futureFixtures": 243,
+   "futureFixtures": 211,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -277,7 +277,7 @@
    "tournamentName": "Bundesliga",
    "categorySlug": "germany",
    "categoryName": "Germany",
-   "futureFixtures": 252,
+   "futureFixtures": 216,
    "upcomingFixtures": 0,
    "liveFixtures": 1
   },
@@ -287,7 +287,7 @@
    "tournamentName": "Premiership",
    "categorySlug": "scotland",
    "categoryName": "Scotland",
-   "futureFixtures": 144,
+   "futureFixtures": 117,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -297,7 +297,7 @@
    "tournamentName": "Eredivisie",
    "categorySlug": "netherlands",
    "categoryName": "Netherlands",
-   "futureFixtures": 225,
+   "futureFixtures": 189,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -307,7 +307,7 @@
    "tournamentName": "Pro League",
    "categorySlug": "belgium",
    "categoryName": "Belgium",
-   "futureFixtures": 234,
+   "futureFixtures": 198,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -317,8 +317,8 @@
    "tournamentName": "Superliga",
    "categorySlug": "denmark",
    "categoryName": "Denmark",
-   "futureFixtures": 66,
-   "upcomingFixtures": 0,
+   "futureFixtures": 42,
+   "upcomingFixtures": 1,
    "liveFixtures": 0
   },
   {
@@ -327,8 +327,8 @@
    "tournamentName": "Allsvenskan",
    "categorySlug": "sweden",
    "categoryName": "Sweden",
-   "futureFixtures": 48,
-   "upcomingFixtures": 0,
+   "futureFixtures": 11,
+   "upcomingFixtures": 2,
    "liveFixtures": 0
   },
   {
@@ -337,7 +337,7 @@
    "tournamentName": "Veikkausliiga",
    "categorySlug": "finland",
    "categoryName": "Finland",
-   "futureFixtures": 13,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -347,9 +347,9 @@
    "tournamentName": "Regionalliga North",
    "categorySlug": "germany-amateur",
    "categoryName": "Germany Amateur",
-   "futureFixtures": 181,
+   "futureFixtures": 139,
    "upcomingFixtures": 0,
-   "liveFixtures": 1
+   "liveFixtures": 0
   },
   {
    "tournamentId": 44,
@@ -357,7 +357,7 @@
    "tournamentName": "2. Bundesliga",
    "categorySlug": "germany",
    "categoryName": "Germany",
-   "futureFixtures": 234,
+   "futureFixtures": 198,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -367,7 +367,7 @@
    "tournamentName": "Bundesliga",
    "categorySlug": "austria",
    "categoryName": "Austria",
-   "futureFixtures": 78,
+   "futureFixtures": 54,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -377,7 +377,7 @@
    "tournamentName": "Superettan",
    "categorySlug": "sweden",
    "categoryName": "Sweden",
-   "futureFixtures": 24,
+   "futureFixtures": 2,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -387,7 +387,7 @@
    "tournamentName": "1. Division",
    "categorySlug": "denmark",
    "categoryName": "Denmark",
-   "futureFixtures": 66,
+   "futureFixtures": 42,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -427,8 +427,8 @@
    "tournamentName": "Super Lig",
    "categorySlug": "turkiye",
    "categoryName": "Turkiye",
-   "futureFixtures": 234,
-   "upcomingFixtures": 0,
+   "futureFixtures": 198,
+   "upcomingFixtures": 1,
    "liveFixtures": 0
   },
   {
@@ -437,7 +437,7 @@
    "tournamentName": "Serie B",
    "categorySlug": "italy",
    "categoryName": "Italy",
-   "futureFixtures": 310,
+   "futureFixtures": 260,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -447,8 +447,8 @@
    "tournamentName": "LaLiga 2",
    "categorySlug": "spain",
    "categoryName": "Spain",
-   "futureFixtures": 352,
-   "upcomingFixtures": 0,
+   "futureFixtures": 300,
+   "upcomingFixtures": 1,
    "liveFixtures": 0
   },
   {
@@ -457,9 +457,9 @@
    "tournamentName": "Ykkosliiga",
    "categorySlug": "finland",
    "categoryName": "Finland",
-   "futureFixtures": 1,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
-   "liveFixtures": 1
+   "liveFixtures": 0
   },
   {
    "tournamentId": 56,
@@ -477,7 +477,7 @@
    "tournamentName": "2nd Division",
    "categorySlug": "denmark",
    "categoryName": "Denmark",
-   "futureFixtures": 60,
+   "futureFixtures": 36,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -587,7 +587,7 @@
    "tournamentName": "DBU Pokalen",
    "categorySlug": "denmark",
    "categoryName": "Denmark",
-   "futureFixtures": 7,
+   "futureFixtures": 8,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -637,7 +637,7 @@
    "tournamentName": "Russian Cup",
    "categorySlug": "russia",
    "categoryName": "Russia",
-   "futureFixtures": 20,
+   "futureFixtures": 8,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -687,7 +687,7 @@
    "tournamentName": "Turkiye Kupasi",
    "categorySlug": "turkiye",
    "categoryName": "Turkiye",
-   "futureFixtures": 36,
+   "futureFixtures": 27,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -697,9 +697,9 @@
    "tournamentName": "2. Lig",
    "categorySlug": "turkiye-amateur",
    "categoryName": "Turkiye Amateur",
-   "futureFixtures": 459,
+   "futureFixtures": 357,
    "upcomingFixtures": 0,
-   "liveFixtures": 1
+   "liveFixtures": 0
   },
   {
    "tournamentId": 98,
@@ -707,8 +707,8 @@
    "tournamentName": "1. Lig",
    "categorySlug": "turkiye",
    "categoryName": "Turkiye",
-   "futureFixtures": 270,
-   "upcomingFixtures": 0,
+   "futureFixtures": 230,
+   "upcomingFixtures": 1,
    "liveFixtures": 0
   },
   {
@@ -857,8 +857,8 @@
    "tournamentName": "Eerste Divisie",
    "categorySlug": "netherlands",
    "categoryName": "Netherlands",
-   "futureFixtures": 270,
-   "upcomingFixtures": 0,
+   "futureFixtures": 220,
+   "upcomingFixtures": 3,
    "liveFixtures": 0
   },
   {
@@ -877,7 +877,7 @@
    "tournamentName": "2. Liga",
    "categorySlug": "austria",
    "categoryName": "Austria",
-   "futureFixtures": 168,
+   "futureFixtures": 136,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -887,7 +887,7 @@
    "tournamentName": "A-League",
    "categorySlug": "australia",
    "categoryName": "Australia",
-   "futureFixtures": 148,
+   "futureFixtures": 128,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -907,7 +907,7 @@
    "tournamentName": "Oberliga Baden-Wurttemberg",
    "categorySlug": "germany-amateur",
    "categoryName": "Germany Amateur",
-   "futureFixtures": 198,
+   "futureFixtures": 153,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -927,7 +927,7 @@
    "tournamentName": "Oberliga NOFV North",
    "categorySlug": "germany-amateur",
    "categoryName": "Germany Amateur",
-   "futureFixtures": 184,
+   "futureFixtures": 152,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -937,7 +937,7 @@
    "tournamentName": "Oberliga Westfalen",
    "categorySlug": "germany-amateur",
    "categoryName": "Germany Amateur",
-   "futureFixtures": 207,
+   "futureFixtures": 180,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -947,7 +947,7 @@
    "tournamentName": "Oberliga NOFV South",
    "categorySlug": "germany-amateur",
    "categoryName": "Germany Amateur",
-   "futureFixtures": 176,
+   "futureFixtures": 143,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -967,8 +967,8 @@
    "tournamentName": "Superliga",
    "categorySlug": "romania",
    "categoryName": "Romania",
-   "futureFixtures": 144,
-   "upcomingFixtures": 0,
+   "futureFixtures": 112,
+   "upcomingFixtures": 1,
    "liveFixtures": 0
   },
   {
@@ -987,8 +987,8 @@
    "tournamentName": "1. CFL",
    "categorySlug": "montenegro",
    "categoryName": "Montenegro",
-   "futureFixtures": 38,
-   "upcomingFixtures": 1,
+   "futureFixtures": 17,
+   "upcomingFixtures": 0,
    "liveFixtures": 0
   },
   {
@@ -997,8 +997,8 @@
    "tournamentName": "Primera LPF",
    "categorySlug": "argentina",
    "categoryName": "Argentina",
-   "futureFixtures": 45,
-   "upcomingFixtures": 0,
+   "futureFixtures": 3,
+   "upcomingFixtures": 1,
    "liveFixtures": 0
   },
   {
@@ -1017,7 +1017,7 @@
    "tournamentName": "Regionalliga Ost",
    "categorySlug": "austria-amateur",
    "categoryName": "Austria Amateur",
-   "futureFixtures": 144,
+   "futureFixtures": 120,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -1027,7 +1027,7 @@
    "tournamentName": "Regionalliga West",
    "categorySlug": "austria-amateur",
    "categoryName": "Austria Amateur",
-   "futureFixtures": 144,
+   "futureFixtures": 104,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -1047,7 +1047,7 @@
    "tournamentName": "Vysshaya Liga",
    "categorySlug": "belarus",
    "categoryName": "Belarus",
-   "futureFixtures": 26,
+   "futureFixtures": 8,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -1057,8 +1057,8 @@
    "tournamentName": "HNL",
    "categorySlug": "croatia",
    "categoryName": "Croatia",
-   "futureFixtures": 131,
-   "upcomingFixtures": 0,
+   "futureFixtures": 111,
+   "upcomingFixtures": 1,
    "liveFixtures": 0
   },
   {
@@ -1067,8 +1067,8 @@
    "tournamentName": "1st Division",
    "categorySlug": "cyprus",
    "categoryName": "Cyprus",
-   "futureFixtures": 140,
-   "upcomingFixtures": 0,
+   "futureFixtures": 112,
+   "upcomingFixtures": 1,
    "liveFixtures": 0
   },
   {
@@ -1077,7 +1077,7 @@
    "tournamentName": "1. Liga",
    "categorySlug": "czechia",
    "categoryName": "Czechia",
-   "futureFixtures": 152,
+   "futureFixtures": 120,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -1087,7 +1087,7 @@
    "tournamentName": "National League",
    "categorySlug": "england",
    "categoryName": "England",
-   "futureFixtures": 396,
+   "futureFixtures": 337,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -1097,8 +1097,8 @@
    "tournamentName": "National League South",
    "categorySlug": "england-amateur",
    "categoryName": "England Amateur",
-   "futureFixtures": 411,
-   "upcomingFixtures": 0,
+   "futureFixtures": 350,
+   "upcomingFixtures": 1,
    "liveFixtures": 0
   },
   {
@@ -1117,7 +1117,7 @@
    "tournamentName": "National League North",
    "categorySlug": "england-amateur",
    "categoryName": "England Amateur",
-   "futureFixtures": 411,
+   "futureFixtures": 352,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -1137,7 +1137,7 @@
    "tournamentName": "Premium Liiga",
    "categorySlug": "estonia",
    "categoryName": "Estonia",
-   "futureFixtures": 19,
+   "futureFixtures": 1,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -1177,8 +1177,8 @@
    "tournamentName": "Ligue 2",
    "categorySlug": "france",
    "categoryName": "France",
-   "futureFixtures": 225,
-   "upcomingFixtures": 0,
+   "futureFixtures": 189,
+   "upcomingFixtures": 2,
    "liveFixtures": 0
   },
   {
@@ -1187,8 +1187,8 @@
    "tournamentName": "Ligue 3",
    "categorySlug": "france",
    "categoryName": "France",
-   "futureFixtures": 216,
-   "upcomingFixtures": 0,
+   "futureFixtures": 189,
+   "upcomingFixtures": 1,
    "liveFixtures": 0
   },
   {
@@ -1197,7 +1197,7 @@
    "tournamentName": "Hessenliga",
    "categorySlug": "germany-amateur",
    "categoryName": "Germany Amateur",
-   "futureFixtures": 180,
+   "futureFixtures": 135,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -1207,8 +1207,8 @@
    "tournamentName": "Super League",
    "categorySlug": "greece",
    "categoryName": "Greece",
-   "futureFixtures": 133,
-   "upcomingFixtures": 0,
+   "futureFixtures": 113,
+   "upcomingFixtures": 1,
    "liveFixtures": 0
   },
   {
@@ -1217,9 +1217,9 @@
    "tournamentName": "Super League 2",
    "categorySlug": "greece",
    "categoryName": "Greece",
-   "futureFixtures": 184,
+   "futureFixtures": 144,
    "upcomingFixtures": 0,
-   "liveFixtures": 0
+   "liveFixtures": 2
   },
   {
    "tournamentId": 187,
@@ -1227,7 +1227,7 @@
    "tournamentName": "NB I",
    "categorySlug": "hungary",
    "categoryName": "Hungary",
-   "futureFixtures": 139,
+   "futureFixtures": 115,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -1237,7 +1237,7 @@
    "tournamentName": "Besta deild",
    "categorySlug": "iceland",
    "categoryName": "Iceland",
-   "futureFixtures": 6,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -1277,7 +1277,7 @@
    "tournamentName": "Premier Division",
    "categorySlug": "ireland",
    "categoryName": "Ireland",
-   "futureFixtures": 14,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -1307,7 +1307,7 @@
    "tournamentName": "FAI Cup",
    "categorySlug": "ireland",
    "categoryName": "Ireland",
-   "futureFixtures": 1,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -1317,7 +1317,7 @@
    "tournamentName": "J1 League",
    "categorySlug": "japan",
    "categoryName": "Japan",
-   "futureFixtures": 270,
+   "futureFixtures": 230,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -1327,7 +1327,7 @@
    "tournamentName": "Virsliga",
    "categorySlug": "latvia",
    "categoryName": "Latvia",
-   "futureFixtures": 15,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -1337,7 +1337,7 @@
    "tournamentName": "TOPLYGA",
    "categorySlug": "lithuania",
    "categoryName": "Lithuania",
-   "futureFixtures": 12,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -1347,7 +1347,7 @@
    "tournamentName": "1. MFL",
    "categorySlug": "north-macedonia",
    "categoryName": "North Macedonia",
-   "futureFixtures": 40,
+   "futureFixtures": 20,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -1357,7 +1357,7 @@
    "tournamentName": "Premiership",
    "categorySlug": "northern-ireland",
    "categoryName": "Northern Ireland",
-   "futureFixtures": 128,
+   "futureFixtures": 97,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -1367,7 +1367,7 @@
    "tournamentName": "Toppserien, Women",
    "categorySlug": "norway",
    "categoryName": "Norway",
-   "futureFixtures": 18,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -1377,8 +1377,8 @@
    "tournamentName": "Ekstraklasa",
    "categorySlug": "poland",
    "categoryName": "Poland",
-   "futureFixtures": 207,
-   "upcomingFixtures": 0,
+   "futureFixtures": 171,
+   "upcomingFixtures": 1,
    "liveFixtures": 0
   },
   {
@@ -1387,7 +1387,7 @@
    "tournamentName": "Premier League",
    "categorySlug": "russia",
    "categoryName": "Russia",
-   "futureFixtures": 152,
+   "futureFixtures": 120,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -1397,9 +1397,9 @@
    "tournamentName": "1. Liga",
    "categorySlug": "russia",
    "categoryName": "Russia",
-   "futureFixtures": 180,
+   "futureFixtures": 139,
    "upcomingFixtures": 0,
-   "liveFixtures": 0
+   "liveFixtures": 1
   },
   {
    "tournamentId": 205,
@@ -1407,7 +1407,7 @@
    "tournamentName": "FNL",
    "categorySlug": "czechia",
    "categoryName": "Czechia",
-   "futureFixtures": 152,
+   "futureFixtures": 120,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -1417,7 +1417,7 @@
    "tournamentName": "Championship",
    "categorySlug": "scotland",
    "categoryName": "Scotland",
-   "futureFixtures": 126,
+   "futureFixtures": 102,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -1427,9 +1427,9 @@
    "tournamentName": "League 1",
    "categorySlug": "scotland",
    "categoryName": "Scotland",
-   "futureFixtures": 127,
+   "futureFixtures": 102,
    "upcomingFixtures": 0,
-   "liveFixtures": 0
+   "liveFixtures": 1
   },
   {
    "tournamentId": 208,
@@ -1447,7 +1447,7 @@
    "tournamentName": "League 2",
    "categorySlug": "scotland",
    "categoryName": "Scotland",
-   "futureFixtures": 125,
+   "futureFixtures": 105,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -1457,7 +1457,7 @@
    "tournamentName": "Superliga",
    "categorySlug": "serbia",
    "categoryName": "Serbia",
-   "futureFixtures": 100,
+   "futureFixtures": 71,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -1467,7 +1467,7 @@
    "tournamentName": "Superliga",
    "categorySlug": "slovakia",
    "categoryName": "Slovakia",
-   "futureFixtures": 68,
+   "futureFixtures": 42,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -1477,8 +1477,8 @@
    "tournamentName": "PrvaLiga",
    "categorySlug": "slovenia",
    "categoryName": "Slovenia",
-   "futureFixtures": 120,
-   "upcomingFixtures": 0,
+   "futureFixtures": 101,
+   "upcomingFixtures": 1,
    "liveFixtures": 0
   },
   {
@@ -1497,7 +1497,7 @@
    "tournamentName": "Damallsvenskan",
    "categorySlug": "sweden",
    "categoryName": "Sweden",
-   "futureFixtures": 28,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -1507,7 +1507,7 @@
    "tournamentName": "Super League",
    "categorySlug": "switzerland",
    "categoryName": "Switzerland",
-   "futureFixtures": 72,
+   "futureFixtures": 48,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -1517,7 +1517,7 @@
    "tournamentName": "Challenge League",
    "categorySlug": "switzerland",
    "categoryName": "Switzerland",
-   "futureFixtures": 40,
+   "futureFixtures": 20,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -1527,9 +1527,9 @@
    "tournamentName": "DFB Pokal",
    "categorySlug": "germany",
    "categoryName": "Germany",
-   "futureFixtures": 16,
+   "futureFixtures": 15,
    "upcomingFixtures": 0,
-   "liveFixtures": 0
+   "liveFixtures": 1
   },
   {
    "tournamentId": 218,
@@ -1537,9 +1537,9 @@
    "tournamentName": "Premier League",
    "categorySlug": "ukraine",
    "categoryName": "Ukraine",
-   "futureFixtures": 169,
+   "futureFixtures": 138,
    "upcomingFixtures": 0,
-   "liveFixtures": 0
+   "liveFixtures": 1
   },
   {
    "tournamentId": 219,
@@ -1567,7 +1567,7 @@
    "tournamentName": "Premijer Liga",
    "categorySlug": "bosnia-and-herzegovina",
    "categoryName": "Bosnia & Herzegovina",
-   "futureFixtures": 5,
+   "futureFixtures": 110,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -1577,7 +1577,7 @@
    "tournamentName": "2. Liga",
    "categorySlug": "slovakia",
    "categoryName": "Slovakia",
-   "futureFixtures": 136,
+   "futureFixtures": 104,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -1597,8 +1597,8 @@
    "tournamentName": "1. Liga",
    "categorySlug": "poland",
    "categoryName": "Poland",
-   "futureFixtures": 207,
-   "upcomingFixtures": 0,
+   "futureFixtures": 171,
+   "upcomingFixtures": 1,
    "liveFixtures": 0
   },
   {
@@ -1607,7 +1607,7 @@
    "tournamentName": "Primera Division",
    "categorySlug": "venezuela",
    "categoryName": "Venezuela",
-   "futureFixtures": 24,
+   "futureFixtures": 1,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -1617,8 +1617,8 @@
    "tournamentName": "Women Bundesliga",
    "categorySlug": "germany-amateur",
    "categoryName": "Germany Amateur",
-   "futureFixtures": 134,
-   "upcomingFixtures": 0,
+   "futureFixtures": 105,
+   "upcomingFixtures": 1,
    "liveFixtures": 0
   },
   {
@@ -1627,7 +1627,7 @@
    "tournamentName": "Liga Portugal",
    "categorySlug": "portugal",
    "categoryName": "Portugal",
-   "futureFixtures": 234,
+   "futureFixtures": 207,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -1637,7 +1637,7 @@
    "tournamentName": "Liga Portugal 2",
    "categorySlug": "portugal",
    "categoryName": "Portugal",
-   "futureFixtures": 243,
+   "futureFixtures": 210,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -1647,7 +1647,7 @@
    "tournamentName": "LigaPro Primera A",
    "categorySlug": "ecuador",
    "categoryName": "Ecuador",
-   "futureFixtures": 48,
+   "futureFixtures": 19,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -1667,9 +1667,9 @@
    "tournamentName": "MLS",
    "categorySlug": "usa",
    "categoryName": "USA",
-   "futureFixtures": 59,
-   "upcomingFixtures": 0,
-   "liveFixtures": 2
+   "futureFixtures": 16,
+   "upcomingFixtures": 1,
+   "liveFixtures": 0
   },
   {
    "tournamentId": 244,
@@ -1687,7 +1687,7 @@
    "tournamentName": "AFC Asian Cup",
    "categorySlug": "international",
    "categoryName": "International",
-   "futureFixtures": 20,
+   "futureFixtures": 50,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -1697,8 +1697,8 @@
    "tournamentName": "Parva Liga",
    "categorySlug": "bulgaria",
    "categoryName": "Bulgaria",
-   "futureFixtures": 106,
-   "upcomingFixtures": 0,
+   "futureFixtures": 78,
+   "upcomingFixtures": 1,
    "liveFixtures": 0
   },
   {
@@ -1737,9 +1737,9 @@
    "tournamentName": "Cymru Premier",
    "categorySlug": "wales",
    "categoryName": "Wales",
-   "futureFixtures": 136,
+   "futureFixtures": 105,
    "upcomingFixtures": 0,
-   "liveFixtures": 0
+   "liveFixtures": 1
   },
   {
    "tournamentId": 258,
@@ -1767,7 +1767,7 @@
    "tournamentName": "Premier League",
    "categorySlug": "israel",
    "categoryName": "Israel",
-   "futureFixtures": 133,
+   "futureFixtures": 112,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -1797,8 +1797,8 @@
    "tournamentName": "Primera Division",
    "categorySlug": "uruguay",
    "categoryName": "Uruguay",
-   "futureFixtures": 16,
-   "upcomingFixtures": 0,
+   "futureFixtures": 1,
+   "upcomingFixtures": 2,
    "liveFixtures": 0
   },
   {
@@ -1807,9 +1807,9 @@
    "tournamentName": "U17 FIFA World Cup",
    "categorySlug": "international-youth",
    "categoryName": "International Youth",
-   "futureFixtures": 72,
-   "upcomingFixtures": 0,
-   "liveFixtures": 0
+   "futureFixtures": 32,
+   "upcomingFixtures": 4,
+   "liveFixtures": 4
   },
   {
    "tournamentId": 280,
@@ -1827,7 +1827,7 @@
    "tournamentName": "Puchar Polski",
    "categorySlug": "poland",
    "categoryName": "Poland",
-   "futureFixtures": 16,
+   "futureFixtures": 8,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -1837,7 +1837,7 @@
    "tournamentName": "Czech Cup",
    "categorySlug": "czechia",
    "categoryName": "Czechia",
-   "futureFixtures": 8,
+   "futureFixtures": 1,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -1867,7 +1867,7 @@
    "tournamentName": "Slovenia Cup",
    "categorySlug": "slovenia",
    "categoryName": "Slovenia",
-   "futureFixtures": 17,
+   "futureFixtures": 3,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -1887,7 +1887,7 @@
    "tournamentName": "Slovensky Pohar",
    "categorySlug": "slovakia",
    "categoryName": "Slovakia",
-   "futureFixtures": 1,
+   "futureFixtures": 2,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -1897,7 +1897,7 @@
    "tournamentName": "Magyar Kupa",
    "categorySlug": "hungary",
    "categoryName": "Hungary",
-   "futureFixtures": 16,
+   "futureFixtures": 8,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -1907,14 +1907,14 @@
    "tournamentName": "Croatian Cup",
    "categorySlug": "croatia",
    "categoryName": "Croatia",
-   "futureFixtures": 6,
+   "futureFixtures": 1,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
   {
    "tournamentId": 308,
    "tournamentSlug": "world-cup-qualification-afc",
-   "tournamentName": "AFC Asian Qualifiers 2026",
+   "tournamentName": "AFC Asian Qualifiers",
    "categorySlug": "international",
    "categoryName": "International",
    "futureFixtures": 0,
@@ -1957,7 +1957,7 @@
    "tournamentName": "Ukraine Cup",
    "categorySlug": "ukraine",
    "categoryName": "Ukraine",
-   "futureFixtures": 8,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -1967,7 +1967,7 @@
    "tournamentName": "Serbian Cup",
    "categorySlug": "serbia",
    "categoryName": "Serbia",
-   "futureFixtures": 16,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -1977,7 +1977,7 @@
    "tournamentName": "Cyprus Cup",
    "categorySlug": "cyprus",
    "categoryName": "Cyprus",
-   "futureFixtures": 6,
+   "futureFixtures": 8,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -2007,8 +2007,8 @@
    "tournamentName": "Brasileiro Serie A",
    "categorySlug": "brazil",
    "categoryName": "Brazil",
-   "futureFixtures": 70,
-   "upcomingFixtures": 0,
+   "futureFixtures": 21,
+   "upcomingFixtures": 3,
    "liveFixtures": 0
   },
   {
@@ -2017,7 +2017,7 @@
    "tournamentName": "Beker van Belgie",
    "categorySlug": "belgium",
    "categoryName": "Belgium",
-   "futureFixtures": 8,
+   "futureFixtures": 16,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -2027,7 +2027,7 @@
    "tournamentName": "League Cup",
    "categorySlug": "portugal",
    "categoryName": "Portugal",
-   "futureFixtures": 4,
+   "futureFixtures": 2,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -2047,7 +2047,7 @@
    "tournamentName": "Copa del Rey",
    "categorySlug": "spain",
    "categoryName": "Spain",
-   "futureFixtures": 56,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -2057,7 +2057,7 @@
    "tournamentName": "KNVB beker",
    "categorySlug": "netherlands",
    "categoryName": "Netherlands",
-   "futureFixtures": 26,
+   "futureFixtures": 31,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -2067,7 +2067,7 @@
    "tournamentName": "Challenge Cup",
    "categorySlug": "scotland",
    "categoryName": "Scotland",
-   "futureFixtures": 16,
+   "futureFixtures": 8,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -2077,7 +2077,7 @@
    "tournamentName": "League Cup",
    "categorySlug": "scotland",
    "categoryName": "Scotland",
-   "futureFixtures": 2,
+   "futureFixtures": 1,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -2097,7 +2097,7 @@
    "tournamentName": "EFL Trophy",
    "categorySlug": "england",
    "categoryName": "England",
-   "futureFixtures": 32,
+   "futureFixtures": 4,
    "upcomingFixtures": 0,
    "liveFixtures": 2
   },
@@ -2107,7 +2107,7 @@
    "tournamentName": "Coupe de France",
    "categorySlug": "france",
    "categoryName": "France",
-   "futureFixtures": 0,
+   "futureFixtures": 109,
    "upcomingFixtures": 0,
    "liveFixtures": 1
   },
@@ -2117,9 +2117,9 @@
    "tournamentName": "Taca de Portugal",
    "categorySlug": "portugal",
    "categoryName": "Portugal",
-   "futureFixtures": 0,
+   "futureFixtures": 8,
    "upcomingFixtures": 0,
-   "liveFixtures": 1
+   "liveFixtures": 0
   },
   {
    "tournamentId": 338,
@@ -2157,7 +2157,7 @@
    "tournamentName": "Supercoppa",
    "categorySlug": "italy",
    "categoryName": "Italy",
-   "futureFixtures": 0,
+   "futureFixtures": 1,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -2217,7 +2217,7 @@
    "tournamentName": "Scottish Cup",
    "categorySlug": "scotland",
    "categoryName": "Scotland",
-   "futureFixtures": 20,
+   "futureFixtures": 21,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -2227,7 +2227,7 @@
    "tournamentName": "Macedonia Cup",
    "categorySlug": "north-macedonia",
    "categoryName": "North Macedonia",
-   "futureFixtures": 8,
+   "futureFixtures": 1,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -2277,7 +2277,7 @@
    "tournamentName": "Romania Cup",
    "categorySlug": "romania",
    "categoryName": "Romania",
-   "futureFixtures": 24,
+   "futureFixtures": 12,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -2307,7 +2307,7 @@
    "tournamentName": "Premiership",
    "categorySlug": "south-africa",
    "categoryName": "South Africa",
-   "futureFixtures": 174,
+   "futureFixtures": 159,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -2347,7 +2347,7 @@
    "tournamentName": "Bulgarian Cup",
    "categorySlug": "bulgaria",
    "categoryName": "Bulgaria",
-   "futureFixtures": 0,
+   "futureFixtures": 8,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -2377,7 +2377,7 @@
    "tournamentName": "State Cup",
    "categorySlug": "israel",
    "categoryName": "Israel",
-   "futureFixtures": 14,
+   "futureFixtures": 16,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -2407,7 +2407,7 @@
    "tournamentName": "Copa do Brasil",
    "categorySlug": "brazil",
    "categoryName": "Brazil",
-   "futureFixtures": 4,
+   "futureFixtures": 1,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -2427,7 +2427,7 @@
    "tournamentName": "Greece Cup",
    "categorySlug": "greece",
    "categoryName": "Greece",
-   "futureFixtures": 17,
+   "futureFixtures": 8,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -2477,8 +2477,8 @@
    "tournamentName": "Pernambucano",
    "categorySlug": "brazil",
    "categoryName": "Brazil",
-   "futureFixtures": 47,
-   "upcomingFixtures": 1,
+   "futureFixtures": 4,
+   "upcomingFixtures": 0,
    "liveFixtures": 0
   },
   {
@@ -2507,8 +2507,8 @@
    "tournamentName": "CONMEBOL Libertadores",
    "categorySlug": "international-clubs",
    "categoryName": "International Clubs",
-   "futureFixtures": 0,
-   "upcomingFixtures": 1,
+   "futureFixtures": 1,
+   "upcomingFixtures": 0,
    "liveFixtures": 0
   },
   {
@@ -2527,7 +2527,7 @@
    "tournamentName": "FAW Welsh Cup",
    "categorySlug": "wales",
    "categoryName": "Wales",
-   "futureFixtures": 16,
+   "futureFixtures": 8,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -2547,9 +2547,9 @@
    "tournamentName": "Brasileiro Serie B",
    "categorySlug": "brazil",
    "categoryName": "Brazil",
-   "futureFixtures": 40,
+   "futureFixtures": 2,
    "upcomingFixtures": 0,
-   "liveFixtures": 1
+   "liveFixtures": 15
   },
   {
    "tournamentId": 391,
@@ -2637,7 +2637,7 @@
    "tournamentName": "J2 League",
    "categorySlug": "japan",
    "categoryName": "Japan",
-   "futureFixtures": 260,
+   "futureFixtures": 200,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -2657,7 +2657,7 @@
    "tournamentName": "Liga 1",
    "categorySlug": "peru",
    "categoryName": "Peru",
-   "futureFixtures": 45,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -2667,7 +2667,7 @@
    "tournamentName": "K-League 1",
    "categorySlug": "republic-of-korea",
    "categoryName": "Republic of Korea",
-   "futureFixtures": 6,
+   "futureFixtures": 12,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -2747,7 +2747,7 @@
    "tournamentName": "OFB Cup",
    "categorySlug": "austria",
    "categoryName": "Austria",
-   "futureFixtures": 8,
+   "futureFixtures": 4,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -2867,9 +2867,9 @@
    "tournamentName": "AFC Champions League Elite",
    "categorySlug": "international-clubs",
    "categoryName": "International Clubs",
-   "futureFixtures": 96,
-   "upcomingFixtures": 0,
-   "liveFixtures": 0
+   "futureFixtures": 59,
+   "upcomingFixtures": 5,
+   "liveFixtures": 1
   },
   {
    "tournamentId": 465,
@@ -2987,7 +2987,7 @@
    "tournamentName": "CONMEBOL Sudamericana",
    "categorySlug": "international-clubs",
    "categoryName": "International Clubs",
-   "futureFixtures": 1,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -3047,7 +3047,7 @@
    "tournamentName": "3. Liga",
    "categorySlug": "germany",
    "categoryName": "Germany",
-   "futureFixtures": 280,
+   "futureFixtures": 240,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -3057,7 +3057,7 @@
    "tournamentName": "Regionalliga West",
    "categorySlug": "germany-amateur",
    "categoryName": "Germany Amateur",
-   "futureFixtures": 190,
+   "futureFixtures": 153,
    "upcomingFixtures": 0,
    "liveFixtures": 1
   },
@@ -3117,7 +3117,7 @@
    "tournamentName": "Bremen Liga",
    "categorySlug": "germany-amateur",
    "categoryName": "Germany Amateur",
-   "futureFixtures": 160,
+   "futureFixtures": 120,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -3127,7 +3127,7 @@
    "tournamentName": "Oberliga Hamburg",
    "categorySlug": "germany-amateur",
    "categoryName": "Germany Amateur",
-   "futureFixtures": 200,
+   "futureFixtures": 157,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -3157,7 +3157,7 @@
    "tournamentName": "Oberliga Schleswig-Holstein",
    "categorySlug": "germany-amateur",
    "categoryName": "Germany Amateur",
-   "futureFixtures": 137,
+   "futureFixtures": 96,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -3187,7 +3187,7 @@
    "tournamentName": "II Liga",
    "categorySlug": "poland",
    "categoryName": "Poland",
-   "futureFixtures": 197,
+   "futureFixtures": 155,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -3217,9 +3217,9 @@
    "tournamentName": "2. Liga",
    "categorySlug": "slovenia",
    "categoryName": "Slovenia",
-   "futureFixtures": 152,
+   "futureFixtures": 113,
    "upcomingFixtures": 0,
-   "liveFixtures": 0
+   "liveFixtures": 1
   },
   {
    "tournamentId": 536,
@@ -3277,7 +3277,7 @@
    "tournamentName": "Segunda Federacion",
    "categorySlug": "spain",
    "categoryName": "Spain",
-   "futureFixtures": 1399,
+   "futureFixtures": 1140,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -3307,8 +3307,8 @@
    "tournamentName": "Liga 2",
    "categorySlug": "romania",
    "categoryName": "Romania",
-   "futureFixtures": 120,
-   "upcomingFixtures": 0,
+   "futureFixtures": 77,
+   "upcomingFixtures": 1,
    "liveFixtures": 0
   },
   {
@@ -3326,8 +3326,8 @@
    "tournamentSlug": "bosnia-and-herzegovina-cup",
    "tournamentName": "Kup BiH",
    "categorySlug": "bosnia-and-herzegovina",
-   "categoryName": "Bosnia & Herzegovina",
-   "futureFixtures": 16,
+   "categoryName": "Bosnia and Herzegovina",
+   "futureFixtures": 8,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -3347,7 +3347,7 @@
    "tournamentName": "National League",
    "categorySlug": "new-zealand",
    "categoryName": "New Zealand",
-   "futureFixtures": 35,
+   "futureFixtures": 10,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -3377,7 +3377,7 @@
    "tournamentName": "League Cup",
    "categorySlug": "northern-ireland",
    "categoryName": "Northern Ireland",
-   "futureFixtures": 0,
+   "futureFixtures": 8,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -3407,7 +3407,7 @@
    "tournamentName": "V-League 1",
    "categorySlug": "vietnam",
    "categoryName": "Vietnam",
-   "futureFixtures": 62,
+   "futureFixtures": 36,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -3438,7 +3438,7 @@
    "categorySlug": "malta",
    "categoryName": "Malta",
    "futureFixtures": 12,
-   "upcomingFixtures": 2,
+   "upcomingFixtures": 0,
    "liveFixtures": 0
   },
   {
@@ -3447,7 +3447,7 @@
    "tournamentName": "Challenge League",
    "categorySlug": "malta",
    "categoryName": "Malta",
-   "futureFixtures": 56,
+   "futureFixtures": 24,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -3477,7 +3477,7 @@
    "tournamentName": "Premier League",
    "categorySlug": "singapore",
    "categoryName": "Singapore",
-   "futureFixtures": 69,
+   "futureFixtures": 57,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -3537,7 +3537,7 @@
    "tournamentName": "Chinese Super League",
    "categorySlug": "china",
    "categoryName": "China",
-   "futureFixtures": 16,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -3567,7 +3567,7 @@
    "tournamentName": "AFC Champions League Two",
    "categorySlug": "international-clubs",
    "categoryName": "International Clubs",
-   "futureFixtures": 64,
+   "futureFixtures": 32,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -3587,9 +3587,9 @@
    "tournamentName": "Premier League",
    "categorySlug": "armenia",
    "categoryName": "Armenia",
-   "futureFixtures": 40,
+   "futureFixtures": 18,
    "upcomingFixtures": 0,
-   "liveFixtures": 1
+   "liveFixtures": 0
   },
   {
    "tournamentId": 672,
@@ -3597,7 +3597,7 @@
    "tournamentName": "First League",
    "categorySlug": "armenia",
    "categoryName": "Armenia",
-   "futureFixtures": 39,
+   "futureFixtures": 20,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -3607,7 +3607,7 @@
    "tournamentName": "Premier League",
    "categorySlug": "faroe-islands",
    "categoryName": "Faroe Islands",
-   "futureFixtures": 10,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -3617,7 +3617,7 @@
    "tournamentName": "1st deild",
    "categorySlug": "faroe-islands",
    "categoryName": "Faroe Islands",
-   "futureFixtures": 5,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -3637,9 +3637,9 @@
    "tournamentName": "1 Lyga",
    "categorySlug": "lithuania",
    "categoryName": "Lithuania",
-   "futureFixtures": 25,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
-   "liveFixtures": 0
+   "liveFixtures": 2
   },
   {
    "tournamentId": 677,
@@ -3647,7 +3647,7 @@
    "tournamentName": "1.Liga",
    "categorySlug": "latvia",
    "categoryName": "Latvia",
-   "futureFixtures": 20,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -3657,9 +3657,9 @@
    "tournamentName": "Esiliiga",
    "categorySlug": "estonia",
    "categoryName": "Estonia",
-   "futureFixtures": 14,
-   "upcomingFixtures": 1,
-   "liveFixtures": 0
+   "futureFixtures": 1,
+   "upcomingFixtures": 0,
+   "liveFixtures": 2
   },
   {
    "tournamentId": 679,
@@ -3667,8 +3667,8 @@
    "tournamentName": "UEFA Europa League",
    "categorySlug": "international-clubs",
    "categoryName": "International Clubs",
-   "futureFixtures": 90,
-   "upcomingFixtures": 18,
+   "futureFixtures": 72,
+   "upcomingFixtures": 0,
    "liveFixtures": 0
   },
   {
@@ -3687,7 +3687,7 @@
    "tournamentName": "Premier League",
    "categorySlug": "kazakhstan",
    "categoryName": "Kazakhstan",
-   "futureFixtures": 16,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -3707,7 +3707,7 @@
    "tournamentName": "Super Liga",
    "categorySlug": "moldova",
    "categoryName": "Moldova",
-   "futureFixtures": 24,
+   "futureFixtures": 8,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -3717,7 +3717,7 @@
    "tournamentName": "DFB Pokal Women",
    "categorySlug": "germany-amateur",
    "categoryName": "Germany Amateur",
-   "futureFixtures": 8,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -3737,7 +3737,7 @@
    "tournamentName": "Division Nationale",
    "categorySlug": "luxembourg",
    "categoryName": "Luxembourg",
-   "futureFixtures": 160,
+   "futureFixtures": 136,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -3747,7 +3747,7 @@
    "tournamentName": "Persha Liga",
    "categorySlug": "ukraine",
    "categoryName": "Ukraine",
-   "futureFixtures": 145,
+   "futureFixtures": 106,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -3757,7 +3757,7 @@
    "tournamentName": "2nd Division",
    "categorySlug": "cyprus",
    "categoryName": "Cyprus",
-   "futureFixtures": 88,
+   "futureFixtures": 56,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -3787,7 +3787,7 @@
    "tournamentName": "UEFA Champions League Women",
    "categorySlug": "international-clubs",
    "categoryName": "International Clubs",
-   "futureFixtures": 37,
+   "futureFixtures": 9,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -3837,7 +3837,7 @@
    "tournamentName": "Championship",
    "categorySlug": "northern-ireland",
    "categoryName": "Northern Ireland",
-   "futureFixtures": 144,
+   "futureFixtures": 104,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -3857,9 +3857,9 @@
    "tournamentName": "Primera Nacional",
    "categorySlug": "argentina",
    "categoryName": "Argentina",
-   "futureFixtures": 36,
+   "futureFixtures": 4,
    "upcomingFixtures": 0,
-   "liveFixtures": 0
+   "liveFixtures": 1
   },
   {
    "tournamentId": 704,
@@ -3867,7 +3867,7 @@
    "tournamentName": "Erovnuli Liga",
    "categorySlug": "georgia",
    "categoryName": "Georgia",
-   "futureFixtures": 35,
+   "futureFixtures": 14,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -3897,7 +3897,7 @@
    "tournamentName": "Premier League",
    "categorySlug": "azerbaijan",
    "categoryName": "Azerbaijan",
-   "futureFixtures": 152,
+   "futureFixtures": 128,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -3907,7 +3907,7 @@
    "tournamentName": "Liga 1",
    "categorySlug": "moldova",
    "categoryName": "Moldova",
-   "futureFixtures": 28,
+   "futureFixtures": 5,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -3946,8 +3946,8 @@
    "tournamentSlug": "prva-liga-rep-of-srpska",
    "tournamentName": "Prva Liga, Rep of Srpska",
    "categorySlug": "bosnia-and-herzegovina",
-   "categoryName": "Bosnia & Herzegovina",
-   "futureFixtures": 99,
+   "categoryName": "Bosnia and Herzegovina",
+   "futureFixtures": 63,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -3956,8 +3956,8 @@
    "tournamentSlug": "prva-liga-fed-bih",
    "tournamentName": "Prva Liga, Fed BiH",
    "categorySlug": "bosnia-and-herzegovina",
-   "categoryName": "Bosnia & Herzegovina",
-   "futureFixtures": 160,
+   "categoryName": "Bosnia and Herzegovina",
+   "futureFixtures": 120,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -3967,7 +3967,7 @@
    "tournamentName": "2. CFL",
    "categorySlug": "montenegro",
    "categoryName": "Montenegro",
-   "futureFixtures": 35,
+   "futureFixtures": 6,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -3977,7 +3977,7 @@
    "tournamentName": "2. MFL",
    "categorySlug": "north-macedonia",
    "categoryName": "North Macedonia",
-   "futureFixtures": 35,
+   "futureFixtures": 7,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -3997,7 +3997,7 @@
    "tournamentName": "Kategoria Superiore",
    "categorySlug": "albania",
    "categoryName": "Albania",
-   "futureFixtures": 55,
+   "futureFixtures": 30,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -4007,7 +4007,7 @@
    "tournamentName": "Prva Liga",
    "categorySlug": "serbia",
    "categoryName": "Serbia",
-   "futureFixtures": 142,
+   "futureFixtures": 97,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -4017,9 +4017,9 @@
    "tournamentName": "Kategoria e Pare",
    "categorySlug": "albania",
    "categoryName": "Albania",
-   "futureFixtures": 96,
-   "upcomingFixtures": 0,
-   "liveFixtures": 0
+   "futureFixtures": 66,
+   "upcomingFixtures": 2,
+   "liveFixtures": 1
   },
   {
    "tournamentId": 723,
@@ -4027,7 +4027,7 @@
    "tournamentName": "Promotion d'Honneur",
    "categorySlug": "luxembourg",
    "categoryName": "Luxembourg",
-   "futureFixtures": 168,
+   "futureFixtures": 136,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -4037,9 +4037,9 @@
    "tournamentName": "Prva NL",
    "categorySlug": "croatia",
    "categoryName": "Croatia",
-   "futureFixtures": 168,
+   "futureFixtures": 136,
    "upcomingFixtures": 0,
-   "liveFixtures": 2
+   "liveFixtures": 0
   },
   {
    "tournamentId": 725,
@@ -4057,7 +4057,7 @@
    "tournamentName": "Erovnuli Liga 2",
    "categorySlug": "georgia",
    "categoryName": "Georgia",
-   "futureFixtures": 35,
+   "futureFixtures": 15,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -4067,7 +4067,7 @@
    "tournamentName": "National League",
    "categorySlug": "israel",
    "categoryName": "Israel",
-   "futureFixtures": 160,
+   "futureFixtures": 136,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -4087,7 +4087,7 @@
    "tournamentName": "Cup",
    "categorySlug": "georgia",
    "categoryName": "Georgia",
-   "futureFixtures": 3,
+   "futureFixtures": 1,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -4097,7 +4097,7 @@
    "tournamentName": "Cup",
    "categorySlug": "estonia",
    "categoryName": "Estonia",
-   "futureFixtures": 1,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -4107,7 +4107,7 @@
    "tournamentName": "First Division",
    "categorySlug": "azerbaijan",
    "categoryName": "Azerbaijan",
-   "futureFixtures": 104,
+   "futureFixtures": 94,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -4117,7 +4117,7 @@
    "tournamentName": "Coppa Titano",
    "categorySlug": "san-marino",
    "categoryName": "San Marino",
-   "futureFixtures": 7,
+   "futureFixtures": 8,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -4127,7 +4127,7 @@
    "tournamentName": "Campionato Sammarinese",
    "categorySlug": "san-marino",
    "categoryName": "San Marino",
-   "futureFixtures": 24,
+   "futureFixtures": 40,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -4137,7 +4137,7 @@
    "tournamentName": "Cup Crne Gore",
    "categorySlug": "montenegro",
    "categoryName": "Montenegro",
-   "futureFixtures": 0,
+   "futureFixtures": 4,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -4147,7 +4147,7 @@
    "tournamentName": "Azerbaijan Cup",
    "categorySlug": "azerbaijan",
    "categoryName": "Azerbaijan",
-   "futureFixtures": 12,
+   "futureFixtures": 8,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -4157,7 +4157,7 @@
    "tournamentName": "Cupa Moldovei",
    "categorySlug": "moldova",
    "categoryName": "Moldova",
-   "futureFixtures": 8,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -4167,7 +4167,7 @@
    "tournamentName": "Primera Divisio",
    "categorySlug": "andorra",
    "categoryName": "Andorra",
-   "futureFixtures": 110,
+   "futureFixtures": 90,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -4177,7 +4177,7 @@
    "tournamentName": "Second Divisio",
    "categorySlug": "andorra",
    "categoryName": "Andorra",
-   "futureFixtures": 48,
+   "futureFixtures": 36,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -4197,7 +4197,7 @@
    "tournamentName": "U19 UEFA European Championship, Qualification",
    "categorySlug": "international-youth",
    "categoryName": "International Youth",
-   "futureFixtures": 80,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -4217,7 +4217,7 @@
    "tournamentName": "U17 European Championship, Women, Qualification",
    "categorySlug": "international-youth",
    "categoryName": "International Youth",
-   "futureFixtures": 40,
+   "futureFixtures": 6,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -4227,7 +4227,7 @@
    "tournamentName": "U17 UEFA European Championship, Qualification",
    "categorySlug": "international-youth",
    "categoryName": "International Youth",
-   "futureFixtures": 60,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -4237,7 +4237,7 @@
    "tournamentName": "Kupa e Shqiperise",
    "categorySlug": "albania",
    "categoryName": "Albania",
-   "futureFixtures": 0,
+   "futureFixtures": 9,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -4247,7 +4247,7 @@
    "tournamentName": "Liechtensteiner Cup",
    "categorySlug": "liechtenstein",
    "categoryName": "Liechtenstein",
-   "futureFixtures": 4,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -4257,7 +4257,7 @@
    "tournamentName": "Latvijas Kauss",
    "categorySlug": "latvia",
    "categoryName": "Latvia",
-   "futureFixtures": 1,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -4267,7 +4267,7 @@
    "tournamentName": "Coupe de Luxembourg",
    "categorySlug": "luxembourg",
    "categoryName": "Luxembourg",
-   "futureFixtures": 16,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -4297,7 +4297,7 @@
    "tournamentName": "V-League 2",
    "categorySlug": "vietnam",
    "categoryName": "Vietnam",
-   "futureFixtures": 68,
+   "futureFixtures": 35,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -4307,7 +4307,7 @@
    "tournamentName": "Superliga",
    "categorySlug": "uzbekistan",
    "categoryName": "Uzbekistan",
-   "futureFixtures": 47,
+   "futureFixtures": 16,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -4337,7 +4337,7 @@
    "tournamentName": "Pervaya Liga",
    "categorySlug": "belarus",
    "categoryName": "Belarus",
-   "futureFixtures": 29,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -4347,7 +4347,7 @@
    "tournamentName": "K-League 2",
    "categorySlug": "republic-of-korea",
    "categoryName": "Republic of Korea",
-   "futureFixtures": 42,
+   "futureFixtures": 8,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -4357,7 +4357,7 @@
    "tournamentName": "Armenian Cup",
    "categorySlug": "armenia",
    "categoryName": "Armenia",
-   "futureFixtures": 8,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -4379,7 +4379,7 @@
    "categoryName": "International",
    "futureFixtures": 16,
    "upcomingFixtures": 0,
-   "liveFixtures": 1
+   "liveFixtures": 0
   },
   {
    "tournamentId": 782,
@@ -4387,7 +4387,7 @@
    "tournamentName": "China League 1",
    "categorySlug": "china",
    "categoryName": "China",
-   "futureFixtures": 24,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -4399,7 +4399,7 @@
    "categoryName": "Kazakhstan",
    "futureFixtures": 0,
    "upcomingFixtures": 0,
-   "liveFixtures": 1
+   "liveFixtures": 0
   },
   {
    "tournamentId": 786,
@@ -4457,8 +4457,8 @@
    "tournamentName": "Premier League",
    "categorySlug": "egypt",
    "categoryName": "Egypt",
-   "futureFixtures": 120,
-   "upcomingFixtures": 0,
+   "futureFixtures": 107,
+   "upcomingFixtures": 3,
    "liveFixtures": 0
   },
   {
@@ -4507,7 +4507,7 @@
    "tournamentName": "Oberliga Niedersachsen",
    "categorySlug": "germany-amateur",
    "categoryName": "Germany Amateur",
-   "futureFixtures": 154,
+   "futureFixtures": 115,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -4517,7 +4517,7 @@
    "tournamentName": "U19 1. Liga",
    "categorySlug": "czechia",
    "categoryName": "Czechia",
-   "futureFixtures": 36,
+   "futureFixtures": 3,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -4527,7 +4527,7 @@
    "tournamentName": "1. Liga, Women",
    "categorySlug": "czechia",
    "categoryName": "Czechia",
-   "futureFixtures": 25,
+   "futureFixtures": 12,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -4537,7 +4537,7 @@
    "tournamentName": "Coppa Italia Serie C",
    "categorySlug": "italy",
    "categoryName": "Italy",
-   "futureFixtures": 8,
+   "futureFixtures": 4,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -4547,9 +4547,9 @@
    "tournamentName": "Stars League",
    "categorySlug": "qatar",
    "categoryName": "Qatar",
-   "futureFixtures": 28,
-   "upcomingFixtures": 1,
-   "liveFixtures": 1
+   "futureFixtures": 72,
+   "upcomingFixtures": 0,
+   "liveFixtures": 0
   },
   {
    "tournamentId": 827,
@@ -4557,9 +4557,9 @@
    "tournamentName": "U17 FIFA World Cup, Women",
    "categorySlug": "international-youth",
    "categoryName": "International Youth",
-   "futureFixtures": 12,
-   "upcomingFixtures": 2,
-   "liveFixtures": 2
+   "futureFixtures": 0,
+   "upcomingFixtures": 0,
+   "liveFixtures": 0
   },
   {
    "tournamentId": 841,
@@ -4567,9 +4567,9 @@
    "tournamentName": "Ligue 1",
    "categorySlug": "algeria",
    "categoryName": "Algeria",
-   "futureFixtures": 73,
-   "upcomingFixtures": 0,
-   "liveFixtures": 0
+   "futureFixtures": 35,
+   "upcomingFixtures": 2,
+   "liveFixtures": 1
   },
   {
    "tournamentId": 842,
@@ -4587,8 +4587,8 @@
    "tournamentName": "Premier League",
    "categorySlug": "bahrain",
    "categoryName": "Bahrain",
-   "futureFixtures": 4,
-   "upcomingFixtures": 2,
+   "futureFixtures": 24,
+   "upcomingFixtures": 0,
    "liveFixtures": 0
   },
   {
@@ -4607,9 +4607,9 @@
    "tournamentName": "I-League",
    "categorySlug": "india",
    "categoryName": "India",
-   "futureFixtures": 55,
+   "futureFixtures": 36,
    "upcomingFixtures": 0,
-   "liveFixtures": 0
+   "liveFixtures": 1
   },
   {
    "tournamentId": 849,
@@ -4637,7 +4637,7 @@
    "tournamentName": "Int. Friendly Games W",
    "categorySlug": "international",
    "categoryName": "International",
-   "futureFixtures": 0,
+   "futureFixtures": 8,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -4737,7 +4737,7 @@
    "tournamentName": "MFL, Division A",
    "categorySlug": "russia",
    "categoryName": "Russia",
-   "futureFixtures": 32,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -4767,7 +4767,7 @@
    "tournamentName": "FA Cup",
    "categorySlug": "china",
    "categoryName": "China",
-   "futureFixtures": 2,
+   "futureFixtures": 1,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -4827,7 +4827,7 @@
    "tournamentName": "U21 Premier Liga 2",
    "categorySlug": "ukraine",
    "categoryName": "Ukraine",
-   "futureFixtures": 169,
+   "futureFixtures": 139,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -4867,7 +4867,7 @@
    "tournamentName": "Pro League",
    "categorySlug": "iran",
    "categoryName": "Iran",
-   "futureFixtures": 23,
+   "futureFixtures": 41,
    "upcomingFixtures": 0,
    "liveFixtures": 1
   },
@@ -4897,8 +4897,8 @@
    "tournamentName": "Jordan League",
    "categorySlug": "jordan",
    "categoryName": "Jordan",
-   "futureFixtures": 19,
-   "upcomingFixtures": 1,
+   "futureFixtures": 25,
+   "upcomingFixtures": 0,
    "liveFixtures": 0
   },
   {
@@ -4907,7 +4907,7 @@
    "tournamentName": "Botola Pro D1",
    "categorySlug": "morocco",
    "categoryName": "Morocco",
-   "futureFixtures": 25,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -4917,7 +4917,7 @@
    "tournamentName": "Crown Prince Cup",
    "categorySlug": "kuwait",
    "categoryName": "Kuwait",
-   "futureFixtures": 0,
+   "futureFixtures": 12,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -4937,7 +4937,7 @@
    "tournamentName": "Premier League",
    "categorySlug": "hong-kong-china",
    "categoryName": "Hong Kong, China",
-   "futureFixtures": 79,
+   "futureFixtures": 68,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -4957,9 +4957,9 @@
    "tournamentName": "Saudi Pro League",
    "categorySlug": "saudi-arabia",
    "categoryName": "Saudi Arabia",
-   "futureFixtures": 219,
-   "upcomingFixtures": 1,
-   "liveFixtures": 1
+   "futureFixtures": 201,
+   "upcomingFixtures": 0,
+   "liveFixtures": 0
   },
   {
    "tournamentId": 959,
@@ -4978,7 +4978,7 @@
    "categorySlug": "oman",
    "categoryName": "Oman",
    "futureFixtures": 7,
-   "upcomingFixtures": 0,
+   "upcomingFixtures": 2,
    "liveFixtures": 0
   },
   {
@@ -4987,7 +4987,7 @@
    "tournamentName": "Arabian Gulf League",
    "categorySlug": "united-arab-emirates",
    "categoryName": "United Arab Emirates",
-   "futureFixtures": 49,
+   "futureFixtures": 63,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -5007,7 +5007,7 @@
    "tournamentName": "Ligue 1",
    "categorySlug": "tunisia",
    "categoryName": "Tunisia",
-   "futureFixtures": 12,
+   "futureFixtures": 8,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -5017,7 +5017,7 @@
    "tournamentName": "Super League",
    "categorySlug": "malaysia",
    "categoryName": "Malaysia",
-   "futureFixtures": 93,
+   "futureFixtures": 84,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -5027,7 +5027,7 @@
    "tournamentName": "Premier League",
    "categorySlug": "kuwait",
    "categoryName": "Kuwait",
-   "futureFixtures": 17,
+   "futureFixtures": 21,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -5037,9 +5037,9 @@
    "tournamentName": "Elite One",
    "categorySlug": "cameroon",
    "categoryName": "Cameroon",
-   "futureFixtures": 174,
+   "futureFixtures": 138,
    "upcomingFixtures": 0,
-   "liveFixtures": 0
+   "liveFixtures": 1
   },
   {
    "tournamentId": 1008,
@@ -5067,9 +5067,9 @@
    "tournamentName": "Super League",
    "categorySlug": "indonesia",
    "categoryName": "Indonesia",
-   "futureFixtures": 243,
+   "futureFixtures": 207,
    "upcomingFixtures": 0,
-   "liveFixtures": 1
+   "liveFixtures": 0
   },
   {
    "tournamentId": 1016,
@@ -5107,7 +5107,7 @@
    "tournamentName": "Copa Argentina",
    "categorySlug": "argentina",
    "categoryName": "Argentina",
-   "futureFixtures": 2,
+   "futureFixtures": 1,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -5117,7 +5117,7 @@
    "tournamentName": "Thai League 1",
    "categorySlug": "thailand",
    "categoryName": "Thailand",
-   "futureFixtures": 200,
+   "futureFixtures": 172,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -5127,7 +5127,7 @@
    "tournamentName": "Super League Women",
    "categorySlug": "england-amateur",
    "categoryName": "England Amateur",
-   "futureFixtures": 140,
+   "futureFixtures": 105,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -5157,7 +5157,7 @@
    "tournamentName": "CAF Champions League",
    "categorySlug": "international-clubs",
    "categoryName": "International Clubs",
-   "futureFixtures": 15,
+   "futureFixtures": 48,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -5187,7 +5187,7 @@
    "tournamentName": "NM Cup Women",
    "categorySlug": "norway",
    "categoryName": "Norway",
-   "futureFixtures": 0,
+   "futureFixtures": 8,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -5199,7 +5199,7 @@
    "categoryName": "International Youth",
    "futureFixtures": 0,
    "upcomingFixtures": 0,
-   "liveFixtures": 1
+   "liveFixtures": 2
   },
   {
    "tournamentId": 1074,
@@ -5227,7 +5227,7 @@
    "tournamentName": "Regionalliga Southwest",
    "categorySlug": "germany-amateur",
    "categoryName": "Germany Amateur",
-   "futureFixtures": 199,
+   "futureFixtures": 154,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -5247,7 +5247,7 @@
    "tournamentName": "Regionalliga Northeast",
    "categorySlug": "germany-amateur",
    "categoryName": "Germany Amateur",
-   "futureFixtures": 191,
+   "futureFixtures": 155,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -5257,7 +5257,7 @@
    "tournamentName": "Regionalliga Bavaria",
    "categorySlug": "germany-amateur",
    "categoryName": "Germany Amateur",
-   "futureFixtures": 208,
+   "futureFixtures": 165,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -5267,7 +5267,7 @@
    "tournamentName": "Bayernliga North",
    "categorySlug": "germany-amateur",
    "categoryName": "Germany Amateur",
-   "futureFixtures": 171,
+   "futureFixtures": 126,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -5277,7 +5277,7 @@
    "tournamentName": "Bayernliga South",
    "categorySlug": "germany-amateur",
    "categoryName": "Germany Amateur",
-   "futureFixtures": 171,
+   "futureFixtures": 126,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -5287,7 +5287,7 @@
    "tournamentName": "2. Liga, Division B, Group 1",
    "categorySlug": "russia",
    "categoryName": "Russia",
-   "futureFixtures": 14,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -5297,7 +5297,7 @@
    "tournamentName": "2. Liga, Division B, Group 3",
    "categorySlug": "russia",
    "categoryName": "Russia",
-   "futureFixtures": 16,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -5307,7 +5307,7 @@
    "tournamentName": "2. Liga, Division B, Group 4",
    "categorySlug": "russia",
    "categoryName": "Russia",
-   "futureFixtures": 14,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -5317,7 +5317,7 @@
    "tournamentName": "2. Liga, Division B, Group 2",
    "categorySlug": "russia",
    "categoryName": "Russia",
-   "futureFixtures": 12,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -5327,7 +5327,7 @@
    "tournamentName": "Promotion League",
    "categorySlug": "switzerland",
    "categoryName": "Switzerland",
-   "futureFixtures": 200,
+   "futureFixtures": 155,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -5337,7 +5337,7 @@
    "tournamentName": "Oberliga Niederrhein",
    "categorySlug": "germany-amateur",
    "categoryName": "Germany Amateur",
-   "futureFixtures": 216,
+   "futureFixtures": 189,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -5347,7 +5347,7 @@
    "tournamentName": "Mittelrheinliga",
    "categorySlug": "germany-amateur",
    "categoryName": "Germany Amateur",
-   "futureFixtures": 176,
+   "futureFixtures": 152,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -5367,7 +5367,7 @@
    "tournamentName": "Oberliga Rheinland-Pfalz",
    "categorySlug": "germany-amateur",
    "categoryName": "Germany Amateur",
-   "futureFixtures": 190,
+   "futureFixtures": 144,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -5377,7 +5377,7 @@
    "tournamentName": "Northern Premier League Premier",
    "categorySlug": "england-amateur",
    "categoryName": "England Amateur",
-   "futureFixtures": 307,
+   "futureFixtures": 248,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -5387,9 +5387,9 @@
    "tournamentName": "CAF Confederations Cup",
    "categorySlug": "international-clubs",
    "categoryName": "International Clubs",
-   "futureFixtures": 16,
+   "futureFixtures": 42,
    "upcomingFixtures": 0,
-   "liveFixtures": 0
+   "liveFixtures": 1
   },
   {
    "tournamentId": 1117,
@@ -5397,7 +5397,7 @@
    "tournamentName": "U21 Pro League",
    "categorySlug": "belgium",
    "categoryName": "Belgium",
-   "futureFixtures": 81,
+   "futureFixtures": 61,
    "upcomingFixtures": 0,
    "liveFixtures": 1
   },
@@ -5427,8 +5427,8 @@
    "tournamentName": "Primera Division Women",
    "categorySlug": "spain",
    "categoryName": "Spain",
-   "futureFixtures": 184,
-   "upcomingFixtures": 0,
+   "futureFixtures": 145,
+   "upcomingFixtures": 1,
    "liveFixtures": 0
   },
   {
@@ -5437,7 +5437,7 @@
    "tournamentName": "U21 Premier League 2",
    "categorySlug": "england-amateur",
    "categoryName": "England Amateur",
-   "futureFixtures": 240,
+   "futureFixtures": 214,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -5447,7 +5447,7 @@
    "tournamentName": "Isthmian League, Pr. Div",
    "categorySlug": "england-amateur",
    "categoryName": "England Amateur",
-   "futureFixtures": 326,
+   "futureFixtures": 266,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -5457,7 +5457,7 @@
    "tournamentName": "U19 Campeonato Nacional",
    "categorySlug": "portugal",
    "categoryName": "Portugal",
-   "futureFixtures": 99,
+   "futureFixtures": 62,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -5467,9 +5467,9 @@
    "tournamentName": "Vtora Liga",
    "categorySlug": "bulgaria",
    "categoryName": "Bulgaria",
-   "futureFixtures": 199,
+   "futureFixtures": 155,
    "upcomingFixtures": 0,
-   "liveFixtures": 0
+   "liveFixtures": 1
   },
   {
    "tournamentId": 1137,
@@ -5487,9 +5487,9 @@
    "tournamentName": "Premiere Ligue, Women",
    "categorySlug": "france",
    "categoryName": "France",
-   "futureFixtures": 102,
+   "futureFixtures": 72,
    "upcomingFixtures": 0,
-   "liveFixtures": 1
+   "liveFixtures": 0
   },
   {
    "tournamentId": 1149,
@@ -5537,7 +5537,7 @@
    "tournamentName": "Premier League",
    "categorySlug": "ghana",
    "categoryName": "Ghana",
-   "futureFixtures": 243,
+   "futureFixtures": 198,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -5547,7 +5547,7 @@
    "tournamentName": "Knockout Cup",
    "categorySlug": "south-africa",
    "categoryName": "South Africa",
-   "futureFixtures": 6,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -5557,7 +5557,7 @@
    "tournamentName": "Ligue 1",
    "categorySlug": "ivory-coast",
    "categoryName": "Ivory Coast",
-   "futureFixtures": 4,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -5607,7 +5607,7 @@
    "tournamentName": "Ligue 1",
    "categorySlug": "senegal",
    "categoryName": "Senegal",
-   "futureFixtures": 7,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -5647,9 +5647,9 @@
    "tournamentName": "Torneo DIMAYOR",
    "categorySlug": "colombia",
    "categoryName": "Colombia",
-   "futureFixtures": 8,
-   "upcomingFixtures": 0,
-   "liveFixtures": 0
+   "futureFixtures": 1,
+   "upcomingFixtures": 1,
+   "liveFixtures": 1
   },
   {
    "tournamentId": 1240,
@@ -5657,9 +5657,9 @@
    "tournamentName": "Primera B",
    "categorySlug": "chile",
    "categoryName": "Chile",
-   "futureFixtures": 16,
+   "futureFixtures": 3,
    "upcomingFixtures": 0,
-   "liveFixtures": 1
+   "liveFixtures": 0
   },
   {
    "tournamentId": 1246,
@@ -5677,7 +5677,7 @@
    "tournamentName": "CAF Super Cup",
    "categorySlug": "international-clubs",
    "categoryName": "International Clubs",
-   "futureFixtures": 1,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -5687,7 +5687,7 @@
    "tournamentName": "Division Intermedia",
    "categorySlug": "paraguay",
    "categoryName": "Paraguay",
-   "futureFixtures": 8,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -5777,7 +5777,7 @@
    "tournamentName": "Salzburger Liga",
    "categorySlug": "austria-amateur",
    "categoryName": "Austria Amateur",
-   "futureFixtures": 144,
+   "futureFixtures": 120,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -5787,7 +5787,7 @@
    "tournamentName": "Brasileiro Serie C",
    "categorySlug": "brazil",
    "categoryName": "Brazil",
-   "futureFixtures": 1,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -5827,8 +5827,8 @@
    "tournamentName": "U19",
    "categorySlug": "ukraine",
    "categoryName": "Ukraine",
-   "futureFixtures": 106,
-   "upcomingFixtures": 1,
+   "futureFixtures": 88,
+   "upcomingFixtures": 0,
    "liveFixtures": 0
   },
   {
@@ -5867,7 +5867,7 @@
    "tournamentName": "U19 1. Liga",
    "categorySlug": "slovakia",
    "categoryName": "Slovakia",
-   "futureFixtures": 119,
+   "futureFixtures": 99,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -5897,8 +5897,8 @@
    "tournamentName": "NB II",
    "categorySlug": "hungary",
    "categoryName": "Hungary",
-   "futureFixtures": 161,
-   "upcomingFixtures": 0,
+   "futureFixtures": 128,
+   "upcomingFixtures": 1,
    "liveFixtures": 0
   },
   {
@@ -5917,7 +5917,7 @@
    "tournamentName": "Primera B",
    "categorySlug": "argentina",
    "categoryName": "Argentina",
-   "futureFixtures": 22,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -5937,7 +5937,7 @@
    "tournamentName": "CLJ",
    "categorySlug": "poland",
    "categoryName": "Poland",
-   "futureFixtures": 152,
+   "futureFixtures": 112,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -5947,7 +5947,7 @@
    "tournamentName": "Pro League Cup",
    "categorySlug": "united-arab-emirates",
    "categoryName": "United Arab Emirates",
-   "futureFixtures": 7,
+   "futureFixtures": 14,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -5957,7 +5957,7 @@
    "tournamentName": "Serie D, Group A",
    "categorySlug": "italy",
    "categoryName": "Italy",
-   "futureFixtures": 234,
+   "futureFixtures": 189,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -5967,7 +5967,7 @@
    "tournamentName": "Serie D, Group B",
    "categorySlug": "italy",
    "categoryName": "Italy",
-   "futureFixtures": 235,
+   "futureFixtures": 190,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -5977,7 +5977,7 @@
    "tournamentName": "Serie D, Group C",
    "categorySlug": "italy",
    "categoryName": "Italy",
-   "futureFixtures": 234,
+   "futureFixtures": 189,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -5987,9 +5987,9 @@
    "tournamentName": "Serie D, Group D",
    "categorySlug": "italy",
    "categoryName": "Italy",
-   "futureFixtures": 234,
+   "futureFixtures": 190,
    "upcomingFixtures": 0,
-   "liveFixtures": 0
+   "liveFixtures": 1
   },
   {
    "tournamentId": 1382,
@@ -5997,7 +5997,7 @@
    "tournamentName": "Serie D, Group E",
    "categorySlug": "italy",
    "categoryName": "Italy",
-   "futureFixtures": 234,
+   "futureFixtures": 189,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -6007,7 +6007,7 @@
    "tournamentName": "Serie D, Group F",
    "categorySlug": "italy",
    "categoryName": "Italy",
-   "futureFixtures": 234,
+   "futureFixtures": 189,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -6017,9 +6017,9 @@
    "tournamentName": "Serie D, Group G",
    "categorySlug": "italy",
    "categoryName": "Italy",
-   "futureFixtures": 234,
+   "futureFixtures": 189,
    "upcomingFixtures": 0,
-   "liveFixtures": 0
+   "liveFixtures": 1
   },
   {
    "tournamentId": 1388,
@@ -6027,7 +6027,7 @@
    "tournamentName": "Serie D, Group H",
    "categorySlug": "italy",
    "categoryName": "Italy",
-   "futureFixtures": 234,
+   "futureFixtures": 189,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -6037,7 +6037,7 @@
    "tournamentName": "Serie D, Group I",
    "categorySlug": "italy",
    "categoryName": "Italy",
-   "futureFixtures": 234,
+   "futureFixtures": 189,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -6077,7 +6077,7 @@
    "tournamentName": "3rd Division",
    "categorySlug": "cyprus",
    "categoryName": "Cyprus",
-   "futureFixtures": 77,
+   "futureFixtures": 48,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -6107,7 +6107,7 @@
    "tournamentName": "National League",
    "categorySlug": "gibraltar",
    "categoryName": "Gibraltar",
-   "futureFixtures": 77,
+   "futureFixtures": 55,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -6127,7 +6127,7 @@
    "tournamentName": "Coppa Italia Primavera",
    "categorySlug": "italy",
    "categoryName": "Italy",
-   "futureFixtures": 16,
+   "futureFixtures": 8,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -6157,8 +6157,8 @@
    "tournamentName": "Premier League Cup",
    "categorySlug": "england-amateur",
    "categoryName": "England Amateur",
-   "futureFixtures": 64,
-   "upcomingFixtures": 0,
+   "futureFixtures": 27,
+   "upcomingFixtures": 6,
    "liveFixtures": 0
   },
   {
@@ -6297,7 +6297,7 @@
    "tournamentName": "Premier League",
    "categorySlug": "kenya",
    "categoryName": "Kenya",
-   "futureFixtures": 277,
+   "futureFixtures": 235,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -6327,7 +6327,7 @@
    "tournamentName": "Philippines Footb. League",
    "categorySlug": "philippines",
    "categoryName": "Philippines",
-   "futureFixtures": 22,
+   "futureFixtures": 10,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -6347,7 +6347,7 @@
    "tournamentName": "Kansallinen Liiga, Women",
    "categorySlug": "finland",
    "categoryName": "Finland",
-   "futureFixtures": 6,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -6377,7 +6377,7 @@
    "tournamentName": "National Womens Soccer League",
    "categorySlug": "usa",
    "categoryName": "USA",
-   "futureFixtures": 16,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -6497,9 +6497,9 @@
    "tournamentName": "WK-League",
    "categorySlug": "republic-of-korea",
    "categoryName": "Republic of Korea",
-   "futureFixtures": 6,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
-   "liveFixtures": 1
+   "liveFixtures": 3
   },
   {
    "tournamentId": 1774,
@@ -6617,7 +6617,7 @@
    "tournamentName": "Jordan Cup",
    "categorySlug": "jordan",
    "categoryName": "Jordan",
-   "futureFixtures": 0,
+   "futureFixtures": 1,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -6627,7 +6627,7 @@
    "tournamentName": "Japan Football League",
    "categorySlug": "japan",
    "categoryName": "Japan",
-   "futureFixtures": 173,
+   "futureFixtures": 132,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -6667,7 +6667,7 @@
    "tournamentName": "Africa Cup of Nations Qualification",
    "categorySlug": "international",
    "categoryName": "International",
-   "futureFixtures": 49,
+   "futureFixtures": 48,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -6707,8 +6707,8 @@
    "tournamentName": "Premier League",
    "categorySlug": "jamaica",
    "categoryName": "Jamaica",
-   "futureFixtures": 50,
-   "upcomingFixtures": 0,
+   "futureFixtures": 106,
+   "upcomingFixtures": 2,
    "liveFixtures": 0
   },
   {
@@ -6717,7 +6717,7 @@
    "tournamentName": "A-League, Women",
    "categorySlug": "australia",
    "categoryName": "Australia",
-   "futureFixtures": 105,
+   "futureFixtures": 81,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -6727,7 +6727,7 @@
    "tournamentName": "Indian Super League",
    "categorySlug": "india",
    "categoryName": "India",
-   "futureFixtures": 66,
+   "futureFixtures": 117,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -6747,7 +6747,7 @@
    "tournamentName": "Championship",
    "categorySlug": "south-africa",
    "categoryName": "South Africa",
-   "futureFixtures": 184,
+   "futureFixtures": 152,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -6757,7 +6757,7 @@
    "tournamentName": "Segunda Division",
    "categorySlug": "uruguay",
    "categoryName": "Uruguay",
-   "futureFixtures": 7,
+   "futureFixtures": 2,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -6807,7 +6807,7 @@
    "tournamentName": "CONCACAF Championship, Women",
    "categorySlug": "international",
    "categoryName": "International",
-   "futureFixtures": 0,
+   "futureFixtures": 4,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -6817,8 +6817,8 @@
    "tournamentName": "Liga Alef",
    "categorySlug": "israel",
    "categoryName": "Israel",
-   "futureFixtures": 170,
-   "upcomingFixtures": 2,
+   "futureFixtures": 117,
+   "upcomingFixtures": 0,
    "liveFixtures": 0
   },
   {
@@ -6837,7 +6837,7 @@
    "tournamentName": "Liga Bet South A",
    "categorySlug": "israel",
    "categoryName": "Israel",
-   "futureFixtures": 2,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -6867,7 +6867,7 @@
    "tournamentName": "Sultan Cup",
    "categorySlug": "oman",
    "categoryName": "Oman",
-   "futureFixtures": 7,
+   "futureFixtures": 8,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -6927,7 +6927,7 @@
    "tournamentName": "Premier League, Women",
    "categorySlug": "scotland",
    "categoryName": "Scotland",
-   "futureFixtures": 45,
+   "futureFixtures": 30,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -6937,9 +6937,9 @@
    "tournamentName": "J3 League",
    "categorySlug": "japan",
    "categoryName": "Japan",
-   "futureFixtures": 260,
+   "futureFixtures": 200,
    "upcomingFixtures": 0,
-   "liveFixtures": 0
+   "liveFixtures": 1
   },
   {
    "tournamentId": 2104,
@@ -6977,7 +6977,7 @@
    "tournamentName": "Premier League",
    "categorySlug": "nigeria",
    "categoryName": "Nigeria",
-   "futureFixtures": 291,
+   "futureFixtures": 241,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -7027,7 +7027,7 @@
    "tournamentName": "Super League",
    "categorySlug": "zambia",
    "categoryName": "Zambia",
-   "futureFixtures": 140,
+   "futureFixtures": 100,
    "upcomingFixtures": 0,
    "liveFixtures": 3
   },
@@ -7067,7 +7067,7 @@
    "tournamentName": "Girabola",
    "categorySlug": "angola",
    "categoryName": "Angola",
-   "futureFixtures": 185,
+   "futureFixtures": 151,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -7077,7 +7077,7 @@
    "tournamentName": "FA Cup",
    "categorySlug": "ghana",
    "categoryName": "Ghana",
-   "futureFixtures": 6,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -7167,7 +7167,7 @@
    "tournamentName": "Super League, Women",
    "categorySlug": "belgium",
    "categoryName": "Belgium",
-   "futureFixtures": 60,
+   "futureFixtures": 45,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -7177,7 +7177,7 @@
    "tournamentName": "Eredivisie, Women",
    "categorySlug": "netherlands",
    "categoryName": "Netherlands",
-   "futureFixtures": 53,
+   "futureFixtures": 35,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -7237,7 +7237,7 @@
    "tournamentName": "Super Cup",
    "categorySlug": "saudi-arabia",
    "categoryName": "Saudi Arabia",
-   "futureFixtures": 0,
+   "futureFixtures": 2,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -7247,8 +7247,8 @@
    "tournamentName": "Division 1",
    "categorySlug": "saudi-arabia",
    "categoryName": "Saudi Arabia",
-   "futureFixtures": 99,
-   "upcomingFixtures": 0,
+   "futureFixtures": 74,
+   "upcomingFixtures": 2,
    "liveFixtures": 0
   },
   {
@@ -7267,7 +7267,7 @@
    "tournamentName": "2. Bundesliga, Women",
    "categorySlug": "germany-amateur",
    "categoryName": "Germany Amateur",
-   "futureFixtures": 119,
+   "futureFixtures": 91,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -7277,9 +7277,9 @@
    "tournamentName": "UEFA Youth League",
    "categorySlug": "international-youth",
    "categoryName": "International Youth",
-   "futureFixtures": 94,
+   "futureFixtures": 56,
    "upcomingFixtures": 0,
-   "liveFixtures": 0
+   "liveFixtures": 1
   },
   {
    "tournamentId": 2330,
@@ -7307,9 +7307,9 @@
    "tournamentName": "Primavera 1",
    "categorySlug": "italy",
    "categoryName": "Italy",
-   "futureFixtures": 320,
-   "upcomingFixtures": 0,
-   "liveFixtures": 0
+   "futureFixtures": 270,
+   "upcomingFixtures": 1,
+   "liveFixtures": 1
   },
   {
    "tournamentId": 2342,
@@ -7357,7 +7357,7 @@
    "tournamentName": "Premier League",
    "categorySlug": "lebanon",
    "categoryName": "Lebanon",
-   "futureFixtures": 50,
+   "futureFixtures": 27,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -7377,7 +7377,7 @@
    "tournamentName": "Premier League",
    "categorySlug": "tanzania",
    "categoryName": "Tanzania",
-   "futureFixtures": 177,
+   "futureFixtures": 144,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -7387,7 +7387,7 @@
    "tournamentName": "SAFF Championship",
    "categorySlug": "international",
    "categoryName": "International",
-   "futureFixtures": 6,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -7417,7 +7417,7 @@
    "tournamentName": "King of Bahrain Cup",
    "categorySlug": "bahrain",
    "categoryName": "Bahrain",
-   "futureFixtures": 0,
+   "futureFixtures": 16,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -7477,9 +7477,9 @@
    "tournamentName": "Presidents Cup",
    "categorySlug": "united-arab-emirates",
    "categoryName": "United Arab Emirates",
-   "futureFixtures": 5,
-   "upcomingFixtures": 1,
-   "liveFixtures": 1
+   "futureFixtures": 4,
+   "upcomingFixtures": 0,
+   "liveFixtures": 0
   },
   {
    "tournamentId": 2515,
@@ -7517,7 +7517,7 @@
    "tournamentName": "Nadeshiko League, Div. 1, Women",
    "categorySlug": "japan",
    "categoryName": "Japan",
-   "futureFixtures": 6,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -7547,8 +7547,8 @@
    "tournamentName": "U19 Allsvenskan",
    "categorySlug": "sweden-amateur",
    "categoryName": "Sweden Amateur",
-   "futureFixtures": 23,
-   "upcomingFixtures": 1,
+   "futureFixtures": 0,
+   "upcomingFixtures": 0,
    "liveFixtures": 0
   },
   {
@@ -7567,7 +7567,7 @@
    "tournamentName": "Superleague, Women",
    "categorySlug": "russia",
    "categoryName": "Russia",
-   "futureFixtures": 24,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -7647,7 +7647,7 @@
    "tournamentName": "Liga Femenina",
    "categorySlug": "peru",
    "categoryName": "Peru",
-   "futureFixtures": 2,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -7667,7 +7667,7 @@
    "tournamentName": "League Cup, Premier",
    "categorySlug": "israel",
    "categoryName": "Israel",
-   "futureFixtures": 1,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -7717,7 +7717,7 @@
    "tournamentName": "MSFL",
    "categorySlug": "czechia",
    "categoryName": "Czechia",
-   "futureFixtures": 36,
+   "futureFixtures": 153,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -7737,7 +7737,7 @@
    "tournamentName": "CFL",
    "categorySlug": "czechia",
    "categoryName": "Czechia",
-   "futureFixtures": 69,
+   "futureFixtures": 1,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -7757,7 +7757,7 @@
    "tournamentName": "A Liga, Women",
    "categorySlug": "denmark",
    "categoryName": "Denmark",
-   "futureFixtures": 35,
+   "futureFixtures": 10,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -7767,8 +7767,8 @@
    "tournamentName": "Bundesliga, Women",
    "categorySlug": "austria-amateur",
    "categoryName": "Austria Amateur",
-   "futureFixtures": 42,
-   "upcomingFixtures": 0,
+   "futureFixtures": 21,
+   "upcomingFixtures": 1,
    "liveFixtures": 0
   },
   {
@@ -7777,7 +7777,7 @@
    "tournamentName": "Liga e Pare",
    "categorySlug": "kosovo",
    "categoryName": "Kosovo",
-   "futureFixtures": 1,
+   "futureFixtures": 9,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -7787,9 +7787,9 @@
    "tournamentName": "Ligue 2",
    "categorySlug": "algeria",
    "categoryName": "Algeria",
-   "futureFixtures": 16,
+   "futureFixtures": 1,
    "upcomingFixtures": 0,
-   "liveFixtures": 0
+   "liveFixtures": 1
   },
   {
    "tournamentId": 14413,
@@ -7797,9 +7797,9 @@
    "tournamentName": "U20 Copa do Brasil",
    "categorySlug": "brazil",
    "categoryName": "Brazil",
-   "futureFixtures": 0,
-   "upcomingFixtures": 2,
-   "liveFixtures": 1
+   "futureFixtures": 2,
+   "upcomingFixtures": 0,
+   "liveFixtures": 0
   },
   {
    "tournamentId": 14560,
@@ -7857,7 +7857,7 @@
    "tournamentName": "Campeonato de Portugal",
    "categorySlug": "portugal",
    "categoryName": "Portugal",
-   "futureFixtures": 588,
+   "futureFixtures": 504,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -7897,8 +7897,8 @@
    "tournamentName": "Premier League",
    "categorySlug": "uganda",
    "categoryName": "Uganda",
-   "futureFixtures": 91,
-   "upcomingFixtures": 1,
+   "futureFixtures": 55,
+   "upcomingFixtures": 0,
    "liveFixtures": 0
   },
   {
@@ -7967,8 +7967,8 @@
    "tournamentName": "Serie B",
    "categorySlug": "ecuador",
    "categoryName": "Ecuador",
-   "futureFixtures": 4,
-   "upcomingFixtures": 4,
+   "futureFixtures": 0,
+   "upcomingFixtures": 0,
    "liveFixtures": 0
   },
   {
@@ -8047,7 +8047,7 @@
    "tournamentName": "K3 League",
    "categorySlug": "republic-of-korea",
    "categoryName": "Republic of Korea",
-   "futureFixtures": 14,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -8117,7 +8117,7 @@
    "tournamentName": "Liga 2",
    "categorySlug": "peru",
    "categoryName": "Peru",
-   "futureFixtures": 14,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -8137,7 +8137,7 @@
    "tournamentName": "Besta deild, Women",
    "categorySlug": "iceland",
    "categoryName": "Iceland",
-   "futureFixtures": 3,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -8147,9 +8147,9 @@
    "tournamentName": "U20 Paulista",
    "categorySlug": "brazil",
    "categoryName": "Brazil",
-   "futureFixtures": 8,
+   "futureFixtures": 1,
    "upcomingFixtures": 0,
-   "liveFixtures": 1
+   "liveFixtures": 2
   },
   {
    "tournamentId": 15283,
@@ -8227,9 +8227,9 @@
    "tournamentName": "China League 2",
    "categorySlug": "china",
    "categoryName": "China",
-   "futureFixtures": 36,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
-   "liveFixtures": 3
+   "liveFixtures": 1
   },
   {
    "tournamentId": 15638,
@@ -8367,7 +8367,7 @@
    "tournamentName": "Segunda Division",
    "categorySlug": "venezuela",
    "categoryName": "Venezuela",
-   "futureFixtures": 1,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -8437,7 +8437,7 @@
    "tournamentName": "Ekstraliga, Women",
    "categorySlug": "poland",
    "categoryName": "Poland",
-   "futureFixtures": 21,
+   "futureFixtures": 1,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -8467,7 +8467,7 @@
    "tournamentName": "Meistriliiga Women",
    "categorySlug": "estonia",
    "categoryName": "Estonia",
-   "futureFixtures": 9,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -8477,7 +8477,7 @@
    "tournamentName": "Ykkonen, Women",
    "categorySlug": "finland",
    "categoryName": "Finland",
-   "futureFixtures": 2,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -8507,7 +8507,7 @@
    "tournamentName": "Super League 2, Women",
    "categorySlug": "england-amateur",
    "categoryName": "England Amateur",
-   "futureFixtures": 102,
+   "futureFixtures": 84,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -8537,9 +8537,9 @@
    "tournamentName": "Primera Division, Women",
    "categorySlug": "argentina",
    "categoryName": "Argentina",
-   "futureFixtures": 0,
-   "upcomingFixtures": 0,
-   "liveFixtures": 0
+   "futureFixtures": 1,
+   "upcomingFixtures": 1,
+   "liveFixtures": 1
   },
   {
    "tournamentId": 18466,
@@ -8587,7 +8587,7 @@
    "tournamentName": "Primavera 2",
    "categorySlug": "italy",
    "categoryName": "Italy",
-   "futureFixtures": 400,
+   "futureFixtures": 336,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -8597,7 +8597,7 @@
    "tournamentName": "1. Division",
    "categorySlug": "hong-kong-china",
    "categoryName": "Hong Kong, China",
-   "futureFixtures": 42,
+   "futureFixtures": 16,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -8607,7 +8607,7 @@
    "tournamentName": "2. Division",
    "categorySlug": "qatar",
    "categoryName": "Qatar",
-   "futureFixtures": 48,
+   "futureFixtures": 36,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -8617,7 +8617,7 @@
    "tournamentName": "Thai League 2",
    "categorySlug": "thailand",
    "categoryName": "Thailand",
-   "futureFixtures": 270,
+   "futureFixtures": 230,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -8627,7 +8627,7 @@
    "tournamentName": "First Division",
    "categorySlug": "united-arab-emirates",
    "categoryName": "United Arab Emirates",
-   "futureFixtures": 63,
+   "futureFixtures": 42,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -8667,7 +8667,7 @@
    "tournamentName": "1. League Women",
    "categorySlug": "slovakia",
    "categoryName": "Slovakia",
-   "futureFixtures": 45,
+   "futureFixtures": 21,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -8677,7 +8677,7 @@
    "tournamentName": "National League",
    "categorySlug": "myanmar",
    "categoryName": "Myanmar",
-   "futureFixtures": 42,
+   "futureFixtures": 27,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -8687,7 +8687,7 @@
    "tournamentName": "Cambodian Premier League",
    "categorySlug": "cambodia",
    "categoryName": "Cambodia",
-   "futureFixtures": 90,
+   "futureFixtures": 70,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -8707,7 +8707,7 @@
    "tournamentName": "Chinese Super League, Women",
    "categorySlug": "china",
    "categoryName": "China",
-   "futureFixtures": 19,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -8717,7 +8717,7 @@
    "tournamentName": "NB I, Women",
    "categorySlug": "hungary",
    "categoryName": "Hungary",
-   "futureFixtures": 66,
+   "futureFixtures": 36,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -8727,7 +8727,7 @@
    "tournamentName": "KNVB beker, Women",
    "categorySlug": "netherlands",
    "categoryName": "Netherlands",
-   "futureFixtures": 0,
+   "futureFixtures": 8,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -8737,7 +8737,7 @@
    "tournamentName": "FA Cup",
    "categorySlug": "thailand",
    "categoryName": "Thailand",
-   "futureFixtures": 0,
+   "futureFixtures": 16,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -8747,7 +8747,7 @@
    "tournamentName": "1st Division, Women",
    "categorySlug": "norway",
    "categoryName": "Norway",
-   "futureFixtures": 6,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -8757,8 +8757,8 @@
    "tournamentName": "Campeonato Nacional, Women",
    "categorySlug": "portugal",
    "categoryName": "Portugal",
-   "futureFixtures": 71,
-   "upcomingFixtures": 0,
+   "futureFixtures": 56,
+   "upcomingFixtures": 1,
    "liveFixtures": 0
   },
   {
@@ -8798,7 +8798,7 @@
    "categorySlug": "venezuela",
    "categoryName": "Venezuela",
    "futureFixtures": 0,
-   "upcomingFixtures": 2,
+   "upcomingFixtures": 0,
    "liveFixtures": 0
   },
   {
@@ -8837,7 +8837,7 @@
    "tournamentName": "Challenge Cup, Women",
    "categorySlug": "northern-ireland",
    "categoryName": "Northern Ireland",
-   "futureFixtures": 1,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -8847,8 +8847,8 @@
    "tournamentName": "Liga Prom",
    "categorySlug": "panama",
    "categoryName": "Panama",
-   "futureFixtures": 0,
-   "upcomingFixtures": 2,
+   "futureFixtures": 1,
+   "upcomingFixtures": 0,
    "liveFixtures": 0
   },
   {
@@ -8857,7 +8857,7 @@
    "tournamentName": "2. Division A",
    "categorySlug": "egypt",
    "categoryName": "Egypt",
-   "futureFixtures": 285,
+   "futureFixtures": 252,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -8867,7 +8867,7 @@
    "tournamentName": "Super League",
    "categorySlug": "malawi",
    "categoryName": "Malawi",
-   "futureFixtures": 105,
+   "futureFixtures": 81,
    "upcomingFixtures": 0,
    "liveFixtures": 1
   },
@@ -8877,7 +8877,7 @@
    "tournamentName": "Botola Pro D2",
    "categorySlug": "morocco",
    "categoryName": "Morocco",
-   "futureFixtures": 24,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -8887,7 +8887,7 @@
    "tournamentName": "Copa Simon Bolivar",
    "categorySlug": "bolivia",
    "categoryName": "Bolivia",
-   "futureFixtures": 3,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -8897,7 +8897,7 @@
    "tournamentName": "First Division",
    "categorySlug": "bahrain",
    "categoryName": "Bahrain",
-   "futureFixtures": 6,
+   "futureFixtures": 24,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -8927,7 +8927,7 @@
    "tournamentName": "Premier League",
    "categorySlug": "rwanda",
    "categoryName": "Rwanda",
-   "futureFixtures": 263,
+   "futureFixtures": 235,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -8938,7 +8938,7 @@
    "categorySlug": "international-clubs",
    "categoryName": "International Clubs",
    "futureFixtures": 0,
-   "upcomingFixtures": 4,
+   "upcomingFixtures": 0,
    "liveFixtures": 0
   },
   {
@@ -8947,7 +8947,7 @@
    "tournamentName": "Super League, Women",
    "categorySlug": "greece",
    "categoryName": "Greece",
-   "futureFixtures": 114,
+   "futureFixtures": 84,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -8967,7 +8967,7 @@
    "tournamentName": "Championship",
    "categorySlug": "indonesia",
    "categoryName": "Indonesia",
-   "futureFixtures": 120,
+   "futureFixtures": 80,
    "upcomingFixtures": 0,
    "liveFixtures": 1
   },
@@ -8977,9 +8977,9 @@
    "tournamentName": "Premier League",
    "categorySlug": "botswana",
    "categoryName": "Botswana",
-   "futureFixtures": 192,
+   "futureFixtures": 160,
    "upcomingFixtures": 0,
-   "liveFixtures": 0
+   "liveFixtures": 2
   },
   {
    "tournamentId": 20576,
@@ -8987,7 +8987,7 @@
    "tournamentName": "Mocambola",
    "categorySlug": "mozambique",
    "categoryName": "Mozambique",
-   "futureFixtures": 2,
+   "futureFixtures": 3,
    "upcomingFixtures": 0,
    "liveFixtures": 1
   },
@@ -8997,9 +8997,9 @@
    "tournamentName": "Ligue 2",
    "categorySlug": "tunisia",
    "categoryName": "Tunisia",
-   "futureFixtures": 14,
-   "upcomingFixtures": 0,
-   "liveFixtures": 0
+   "futureFixtures": 19,
+   "upcomingFixtures": 7,
+   "liveFixtures": 2
   },
   {
    "tournamentId": 20648,
@@ -9027,7 +9027,7 @@
    "tournamentName": "Division 2",
    "categorySlug": "sweden",
    "categoryName": "Sweden",
-   "futureFixtures": 14,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -9037,7 +9037,7 @@
    "tournamentName": "Serie A, Women",
    "categorySlug": "italy",
    "categoryName": "Italy",
-   "futureFixtures": 114,
+   "futureFixtures": 84,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -9077,9 +9077,9 @@
    "tournamentName": "Pro Liga",
    "categorySlug": "uzbekistan",
    "categoryName": "Uzbekistan",
-   "futureFixtures": 22,
+   "futureFixtures": 1,
    "upcomingFixtures": 0,
-   "liveFixtures": 1
+   "liveFixtures": 0
   },
   {
    "tournamentId": 23479,
@@ -9087,7 +9087,7 @@
    "tournamentName": "Premier Soccer League",
    "categorySlug": "zimbabwe",
    "categoryName": "Zimbabwe",
-   "futureFixtures": 19,
+   "futureFixtures": 2,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -9127,8 +9127,8 @@
    "tournamentName": "Azadegan League",
    "categorySlug": "iran",
    "categoryName": "Iran",
-   "futureFixtures": 24,
-   "upcomingFixtures": 0,
+   "futureFixtures": 34,
+   "upcomingFixtures": 6,
    "liveFixtures": 0
   },
   {
@@ -9138,7 +9138,7 @@
    "categorySlug": "antigua-and-barbuda",
    "categoryName": "Antigua and Barbuda",
    "futureFixtures": 0,
-   "upcomingFixtures": 0,
+   "upcomingFixtures": 1,
    "liveFixtures": 0
   },
   {
@@ -9147,7 +9147,7 @@
    "tournamentName": "FA Cup",
    "categorySlug": "malaysia",
    "categoryName": "Malaysia",
-   "futureFixtures": 4,
+   "futureFixtures": 1,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -9187,7 +9187,7 @@
    "tournamentName": "UEFA Nations League",
    "categorySlug": "international",
    "categoryName": "International",
-   "futureFixtures": 52,
+   "futureFixtures": 28,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -9197,7 +9197,7 @@
    "tournamentName": "Premier League",
    "categorySlug": "congo",
    "categoryName": "Congo",
-   "futureFixtures": 0,
+   "futureFixtures": 89,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -9207,7 +9207,7 @@
    "tournamentName": "Beker van Belgie, Women",
    "categorySlug": "belgium",
    "categoryName": "Belgium",
-   "futureFixtures": 8,
+   "futureFixtures": 4,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -9257,7 +9257,7 @@
    "tournamentName": "1st Division, Women",
    "categorySlug": "cyprus",
    "categoryName": "Cyprus",
-   "futureFixtures": 2,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -9277,9 +9277,9 @@
    "tournamentName": "Liga Al, Women",
    "categorySlug": "israel",
    "categoryName": "Israel",
-   "futureFixtures": 4,
-   "upcomingFixtures": 3,
-   "liveFixtures": 1
+   "futureFixtures": 28,
+   "upcomingFixtures": 0,
+   "liveFixtures": 0
   },
   {
    "tournamentId": 24073,
@@ -9287,9 +9287,9 @@
    "tournamentName": "First Division",
    "categorySlug": "jordan",
    "categoryName": "Jordan",
-   "futureFixtures": 33,
+   "futureFixtures": 12,
    "upcomingFixtures": 0,
-   "liveFixtures": 2
+   "liveFixtures": 0
   },
   {
    "tournamentId": 24195,
@@ -9348,7 +9348,7 @@
    "categorySlug": "international-youth",
    "categoryName": "International Youth",
    "futureFixtures": 0,
-   "upcomingFixtures": 1,
+   "upcomingFixtures": 0,
    "liveFixtures": 0
   },
   {
@@ -9357,7 +9357,7 @@
    "tournamentName": "Liga Dominicana de Futbol",
    "categorySlug": "dominican-republic",
    "categoryName": "Dominican Republic",
-   "futureFixtures": 1,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -9367,7 +9367,7 @@
    "tournamentName": "2nd Division Group 2",
    "categorySlug": "norway",
    "categoryName": "Norway",
-   "futureFixtures": 14,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -9377,7 +9377,7 @@
    "tournamentName": "2nd Division Group 1",
    "categorySlug": "norway",
    "categoryName": "Norway",
-   "futureFixtures": 14,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -9397,7 +9397,7 @@
    "tournamentName": "3. Division, Group 1",
    "categorySlug": "norway",
    "categoryName": "Norway",
-   "futureFixtures": 14,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -9407,7 +9407,7 @@
    "tournamentName": "3. Division, Group 2",
    "categorySlug": "norway",
    "categoryName": "Norway",
-   "futureFixtures": 14,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -9417,7 +9417,7 @@
    "tournamentName": "3. Division, Group 3",
    "categorySlug": "norway",
    "categoryName": "Norway",
-   "futureFixtures": 14,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -9427,7 +9427,7 @@
    "tournamentName": "3. Division, Group 4",
    "categorySlug": "norway",
    "categoryName": "Norway",
-   "futureFixtures": 14,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -9437,7 +9437,7 @@
    "tournamentName": "3. Division, Group 5",
    "categorySlug": "norway",
    "categoryName": "Norway",
-   "futureFixtures": 14,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -9447,7 +9447,7 @@
    "tournamentName": "3. Division, Group 6",
    "categorySlug": "norway",
    "categoryName": "Norway",
-   "futureFixtures": 14,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -9497,7 +9497,7 @@
    "tournamentName": "U19 DFB Nachwuchsliga",
    "categorySlug": "germany-amateur",
    "categoryName": "Germany Amateur",
-   "futureFixtures": 174,
+   "futureFixtures": 60,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -9527,7 +9527,7 @@
    "tournamentName": "Copa de SM La Reina",
    "categorySlug": "spain",
    "categoryName": "Spain",
-   "futureFixtures": 8,
+   "futureFixtures": 2,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -9627,7 +9627,7 @@
    "tournamentName": "Emir Cup",
    "categorySlug": "kuwait",
    "categoryName": "Kuwait",
-   "futureFixtures": 0,
+   "futureFixtures": 3,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -9687,7 +9687,7 @@
    "tournamentName": "III Liga, Group 1",
    "categorySlug": "poland",
    "categoryName": "Poland",
-   "futureFixtures": 189,
+   "futureFixtures": 145,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -9697,7 +9697,7 @@
    "tournamentName": "III Liga, Group 2",
    "categorySlug": "poland",
    "categoryName": "Poland",
-   "futureFixtures": 190,
+   "futureFixtures": 145,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -9707,7 +9707,7 @@
    "tournamentName": "III Liga, Group 3",
    "categorySlug": "poland",
    "categoryName": "Poland",
-   "futureFixtures": 213,
+   "futureFixtures": 158,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -9717,7 +9717,7 @@
    "tournamentName": "III Liga, Group 4",
    "categorySlug": "poland",
    "categoryName": "Poland",
-   "futureFixtures": 189,
+   "futureFixtures": 144,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -9747,7 +9747,7 @@
    "tournamentName": "Tercera Federacion, Group 1",
    "categorySlug": "spain-amateur",
    "categoryName": "Spain Amateur",
-   "futureFixtures": 243,
+   "futureFixtures": 198,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -9757,7 +9757,7 @@
    "tournamentName": "Tercera Federacion, Group 2",
    "categorySlug": "spain-amateur",
    "categoryName": "Spain Amateur",
-   "futureFixtures": 294,
+   "futureFixtures": 229,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -9767,7 +9767,7 @@
    "tournamentName": "Tercera Federacion, Group 3",
    "categorySlug": "spain-amateur",
    "categoryName": "Spain Amateur",
-   "futureFixtures": 243,
+   "futureFixtures": 198,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -9777,7 +9777,7 @@
    "tournamentName": "Tercera Federacion, Group 4",
    "categorySlug": "spain-amateur",
    "categoryName": "Spain Amateur",
-   "futureFixtures": 243,
+   "futureFixtures": 198,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -9787,7 +9787,7 @@
    "tournamentName": "Tercera Federacion, Group 5",
    "categorySlug": "spain-amateur",
    "categoryName": "Spain Amateur",
-   "futureFixtures": 243,
+   "futureFixtures": 198,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -9797,7 +9797,7 @@
    "tournamentName": "Tercera Federacion, Group 6",
    "categorySlug": "spain-amateur",
    "categoryName": "Spain Amateur",
-   "futureFixtures": 246,
+   "futureFixtures": 198,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -9807,9 +9807,9 @@
    "tournamentName": "Tercera Federacion, Group 7",
    "categorySlug": "spain-amateur",
    "categoryName": "Spain Amateur",
-   "futureFixtures": 243,
+   "futureFixtures": 198,
    "upcomingFixtures": 0,
-   "liveFixtures": 1
+   "liveFixtures": 0
   },
   {
    "tournamentId": 26032,
@@ -9817,7 +9817,7 @@
    "tournamentName": "Tercera Federacion, Group 8",
    "categorySlug": "spain-amateur",
    "categoryName": "Spain Amateur",
-   "futureFixtures": 243,
+   "futureFixtures": 199,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -9827,7 +9827,7 @@
    "tournamentName": "Tercera Federacion, Group 9",
    "categorySlug": "spain-amateur",
    "categoryName": "Spain Amateur",
-   "futureFixtures": 243,
+   "futureFixtures": 198,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -9837,7 +9837,7 @@
    "tournamentName": "Tercera Federacion, Group 10",
    "categorySlug": "spain-amateur",
    "categoryName": "Spain Amateur",
-   "futureFixtures": 244,
+   "futureFixtures": 199,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -9847,7 +9847,7 @@
    "tournamentName": "Tercera Federacion, Group 11",
    "categorySlug": "spain-amateur",
    "categoryName": "Spain Amateur",
-   "futureFixtures": 243,
+   "futureFixtures": 198,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -9857,7 +9857,7 @@
    "tournamentName": "Tercera Federacion, Group 12",
    "categorySlug": "spain-amateur",
    "categoryName": "Spain Amateur",
-   "futureFixtures": 243,
+   "futureFixtures": 199,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -9867,7 +9867,7 @@
    "tournamentName": "Tercera Federacion, Group 13",
    "categorySlug": "spain-amateur",
    "categoryName": "Spain Amateur",
-   "futureFixtures": 270,
+   "futureFixtures": 220,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -9877,7 +9877,7 @@
    "tournamentName": "Tercera Federacion, Group 14",
    "categorySlug": "spain-amateur",
    "categoryName": "Spain Amateur",
-   "futureFixtures": 243,
+   "futureFixtures": 198,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -9887,7 +9887,7 @@
    "tournamentName": "Tercera Federacion, Group 15",
    "categorySlug": "spain-amateur",
    "categoryName": "Spain Amateur",
-   "futureFixtures": 486,
+   "futureFixtures": 396,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -9897,7 +9897,7 @@
    "tournamentName": "Tercera Federacion, Group 16",
    "categorySlug": "spain-amateur",
    "categoryName": "Spain Amateur",
-   "futureFixtures": 243,
+   "futureFixtures": 198,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -9907,7 +9907,7 @@
    "tournamentName": "Tercera Federacion, Group 17",
    "categorySlug": "spain-amateur",
    "categoryName": "Spain Amateur",
-   "futureFixtures": 243,
+   "futureFixtures": 198,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -9917,7 +9917,7 @@
    "tournamentName": "Tercera Federacion, Group 18",
    "categorySlug": "spain-amateur",
    "categoryName": "Spain Amateur",
-   "futureFixtures": 243,
+   "futureFixtures": 198,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -9927,7 +9927,7 @@
    "tournamentName": "Southern League Premier Central",
    "categorySlug": "england-amateur",
    "categoryName": "England Amateur",
-   "futureFixtures": 316,
+   "futureFixtures": 254,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -9937,7 +9937,7 @@
    "tournamentName": "Southern League Premier South",
    "categorySlug": "england-amateur",
    "categoryName": "England Amateur",
-   "futureFixtures": 314,
+   "futureFixtures": 250,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -9947,8 +9947,8 @@
    "tournamentName": "U23 Liga Next Gen",
    "categorySlug": "portugal",
    "categoryName": "Portugal",
-   "futureFixtures": 72,
-   "upcomingFixtures": 0,
+   "futureFixtures": 46,
+   "upcomingFixtures": 2,
    "liveFixtures": 0
   },
   {
@@ -9957,9 +9957,9 @@
    "tournamentName": "Primera C",
    "categorySlug": "argentina",
    "categoryName": "Argentina",
-   "futureFixtures": 9,
-   "upcomingFixtures": 0,
-   "liveFixtures": 1
+   "futureFixtures": 2,
+   "upcomingFixtures": 1,
+   "liveFixtures": 3
   },
   {
    "tournamentId": 26176,
@@ -9967,8 +9967,8 @@
    "tournamentName": "NCAA, Regular Season",
    "categorySlug": "usa",
    "categoryName": "USA",
-   "futureFixtures": 295,
-   "upcomingFixtures": 3,
+   "futureFixtures": 0,
+   "upcomingFixtures": 0,
    "liveFixtures": 0
   },
   {
@@ -9977,8 +9977,8 @@
    "tournamentName": "NCAA Regular Season, Women",
    "categorySlug": "usa",
    "categoryName": "USA",
-   "futureFixtures": 47,
-   "upcomingFixtures": 78,
+   "futureFixtures": 0,
+   "upcomingFixtures": 0,
    "liveFixtures": 0
   },
   {
@@ -9997,7 +9997,7 @@
    "tournamentName": "U19 National",
    "categorySlug": "france",
    "categoryName": "France",
-   "futureFixtures": 598,
+   "futureFixtures": 483,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -10007,7 +10007,7 @@
    "tournamentName": "Tweede Divisie",
    "categorySlug": "netherlands",
    "categoryName": "Netherlands",
-   "futureFixtures": 216,
+   "futureFixtures": 180,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -10017,7 +10017,7 @@
    "tournamentName": "DFB-Pokal Junioren",
    "categorySlug": "germany-amateur",
    "categoryName": "Germany Amateur",
-   "futureFixtures": 0,
+   "futureFixtures": 4,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -10047,7 +10047,7 @@
    "tournamentName": "U19 Super League",
    "categorySlug": "greece",
    "categoryName": "Greece",
-   "futureFixtures": 133,
+   "futureFixtures": 107,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -10197,8 +10197,8 @@
    "tournamentName": "Serie C, Group A",
    "categorySlug": "italy",
    "categoryName": "Italy",
-   "futureFixtures": 280,
-   "upcomingFixtures": 0,
+   "futureFixtures": 230,
+   "upcomingFixtures": 1,
    "liveFixtures": 0
   },
   {
@@ -10207,8 +10207,8 @@
    "tournamentName": "Serie C, Group B",
    "categorySlug": "italy",
    "categoryName": "Italy",
-   "futureFixtures": 281,
-   "upcomingFixtures": 0,
+   "futureFixtures": 231,
+   "upcomingFixtures": 1,
    "liveFixtures": 0
   },
   {
@@ -10217,7 +10217,7 @@
    "tournamentName": "Serie C, Group C",
    "categorySlug": "italy",
    "categoryName": "Italy",
-   "futureFixtures": 281,
+   "futureFixtures": 231,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -10247,7 +10247,7 @@
    "tournamentName": "Premier League",
    "categorySlug": "kyrgyzstan",
    "categoryName": "Kyrgyzstan",
-   "futureFixtures": 1,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -10287,7 +10287,7 @@
    "tournamentName": "Kakkonen",
    "categorySlug": "finland",
    "categoryName": "Finland",
-   "futureFixtures": 2,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -10297,7 +10297,7 @@
    "tournamentName": "Premier League",
    "categorySlug": "chinese-taipei",
    "categoryName": "Chinese Taipei",
-   "futureFixtures": 70,
+   "futureFixtures": 59,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -10327,9 +10327,9 @@
    "tournamentName": "Stars League",
    "categorySlug": "iraq",
    "categoryName": "Iraq",
-   "futureFixtures": 7,
-   "upcomingFixtures": 2,
-   "liveFixtures": 1
+   "futureFixtures": 20,
+   "upcomingFixtures": 0,
+   "liveFixtures": 2
   },
   {
    "tournamentId": 26976,
@@ -10347,7 +10347,7 @@
    "tournamentName": "Dhivehi Premier League",
    "categorySlug": "maldives",
    "categoryName": "Maldives",
-   "futureFixtures": 0,
+   "futureFixtures": 1,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -10367,9 +10367,9 @@
    "tournamentName": "Liga DIMAYOR",
    "categorySlug": "colombia",
    "categoryName": "Colombia",
-   "futureFixtures": 47,
-   "upcomingFixtures": 1,
-   "liveFixtures": 0
+   "futureFixtures": 12,
+   "upcomingFixtures": 0,
+   "liveFixtures": 1
   },
   {
    "tournamentId": 27072,
@@ -10387,7 +10387,7 @@
    "tournamentName": "Primera Division",
    "categorySlug": "el-salvador",
    "categoryName": "El Salvador",
-   "futureFixtures": 36,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -10407,9 +10407,9 @@
    "tournamentName": "Primera Division",
    "categorySlug": "costa-rica",
    "categoryName": "Costa Rica",
-   "futureFixtures": 28,
-   "upcomingFixtures": 0,
-   "liveFixtures": 0
+   "futureFixtures": 5,
+   "upcomingFixtures": 1,
+   "liveFixtures": 1
   },
   {
    "tournamentId": 27094,
@@ -10427,8 +10427,8 @@
    "tournamentName": "Division de Honor",
    "categorySlug": "paraguay",
    "categoryName": "Paraguay",
-   "futureFixtures": 42,
-   "upcomingFixtures": 0,
+   "futureFixtures": 12,
+   "upcomingFixtures": 2,
    "liveFixtures": 0
   },
   {
@@ -10447,7 +10447,7 @@
    "tournamentName": "Liga Panamena",
    "categorySlug": "panama",
    "categoryName": "Panama",
-   "futureFixtures": 18,
+   "futureFixtures": 2,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -10487,7 +10487,7 @@
    "tournamentName": "Primera Division Reserve, Clausura",
    "categorySlug": "paraguay",
    "categoryName": "Paraguay",
-   "futureFixtures": 2,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -10527,7 +10527,7 @@
    "tournamentName": "World Cup Qualification, Women, Inter-Confederation Playoffs",
    "categorySlug": "international",
    "categoryName": "International",
-   "futureFixtures": 0,
+   "futureFixtures": 9,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -10537,9 +10537,9 @@
    "tournamentName": "Liga de Expansion MX",
    "categorySlug": "mexico",
    "categoryName": "Mexico",
-   "futureFixtures": 15,
-   "upcomingFixtures": 1,
-   "liveFixtures": 0
+   "futureFixtures": 1,
+   "upcomingFixtures": 0,
+   "liveFixtures": 1
   },
   {
    "tournamentId": 27384,
@@ -10567,7 +10567,7 @@
    "tournamentName": "Liga Nacional",
    "categorySlug": "guatemala",
    "categoryName": "Guatemala",
-   "futureFixtures": 42,
+   "futureFixtures": 7,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -10587,7 +10587,7 @@
    "tournamentName": "Ettan",
    "categorySlug": "sweden",
    "categoryName": "Sweden",
-   "futureFixtures": 48,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -10597,7 +10597,7 @@
    "tournamentName": "Liga Nacional",
    "categorySlug": "honduras",
    "categoryName": "Honduras",
-   "futureFixtures": 36,
+   "futureFixtures": 6,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -10617,7 +10617,7 @@
    "tournamentName": "CONCACAF Nations League",
    "categorySlug": "international",
    "categoryName": "International",
-   "futureFixtures": 32,
+   "futureFixtures": 2,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -10627,7 +10627,7 @@
    "tournamentName": "Copa Federacion",
    "categorySlug": "spain",
    "categoryName": "Spain",
-   "futureFixtures": 1,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -10637,7 +10637,7 @@
    "tournamentName": "Liga MX",
    "categorySlug": "mexico",
    "categoryName": "Mexico",
-   "futureFixtures": 38,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -10727,7 +10727,7 @@
    "tournamentName": "FA Womens League Cup",
    "categorySlug": "england-amateur",
    "categoryName": "England Amateur",
-   "futureFixtures": 45,
+   "futureFixtures": 12,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -10737,7 +10737,7 @@
    "tournamentName": "Primera Division",
    "categorySlug": "chile",
    "categoryName": "Chile",
-   "futureFixtures": 51,
+   "futureFixtures": 16,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -10747,7 +10747,7 @@
    "tournamentName": "FA Cup, Women",
    "categorySlug": "england-amateur",
    "categoryName": "England Amateur",
-   "futureFixtures": 47,
+   "futureFixtures": 20,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -10797,9 +10797,9 @@
    "tournamentName": "Liga de Ascenso",
    "categorySlug": "costa-rica",
    "categoryName": "Costa Rica",
-   "futureFixtures": 13,
-   "upcomingFixtures": 0,
-   "liveFixtures": 0
+   "futureFixtures": 0,
+   "upcomingFixtures": 1,
+   "liveFixtures": 1
   },
   {
    "tournamentId": 27771,
@@ -10847,7 +10847,7 @@
    "tournamentName": "Football League",
    "categorySlug": "bangladesh",
    "categoryName": "Bangladesh",
-   "futureFixtures": 55,
+   "futureFixtures": 49,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -10957,7 +10957,7 @@
    "tournamentName": "USL Championship",
    "categorySlug": "usa",
    "categoryName": "USA",
-   "futureFixtures": 12,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -10967,7 +10967,7 @@
    "tournamentName": "USL League One",
    "categorySlug": "usa",
    "categoryName": "USA",
-   "futureFixtures": 8,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -11087,7 +11087,7 @@
    "tournamentName": "Canadian Premier League",
    "categorySlug": "canada",
    "categoryName": "Canada",
-   "futureFixtures": 4,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -11197,7 +11197,7 @@
    "tournamentName": "Premier Division, Women",
    "categorySlug": "ireland",
    "categoryName": "Ireland",
-   "futureFixtures": 6,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -11287,8 +11287,8 @@
    "tournamentName": "Liga MX, Women",
    "categorySlug": "mexico",
    "categoryName": "Mexico",
-   "futureFixtures": 27,
-   "upcomingFixtures": 1,
+   "futureFixtures": 4,
+   "upcomingFixtures": 0,
    "liveFixtures": 0
   },
   {
@@ -11317,7 +11317,7 @@
    "tournamentName": "Copa Paraguay",
    "categorySlug": "paraguay",
    "categoryName": "Paraguay",
-   "futureFixtures": 2,
+   "futureFixtures": 1,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -11367,7 +11367,7 @@
    "tournamentName": "Copa Ecuador",
    "categorySlug": "ecuador",
    "categoryName": "Ecuador",
-   "futureFixtures": 4,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -11387,7 +11387,7 @@
    "tournamentName": "Cymru Championship South",
    "categorySlug": "wales",
    "categoryName": "Wales",
-   "futureFixtures": 161,
+   "futureFixtures": 128,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -11397,7 +11397,7 @@
    "tournamentName": "Cymru Championship, North",
    "categorySlug": "wales",
    "categoryName": "Wales",
-   "futureFixtures": 153,
+   "futureFixtures": 122,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -11537,7 +11537,7 @@
    "tournamentName": "Eliteliga Vorarlberg",
    "categorySlug": "austria-amateur",
    "categoryName": "Austria Amateur",
-   "futureFixtures": 112,
+   "futureFixtures": 91,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -11557,8 +11557,8 @@
    "tournamentName": "U21 Professional Development League",
    "categorySlug": "england-amateur",
    "categoryName": "England Amateur",
-   "futureFixtures": 144,
-   "upcomingFixtures": 0,
+   "futureFixtures": 126,
+   "upcomingFixtures": 1,
    "liveFixtures": 0
   },
   {
@@ -11567,7 +11567,7 @@
    "tournamentName": "U19 PAF Ligi",
    "categorySlug": "turkiye-amateur",
    "categoryName": "Turkiye Amateur",
-   "futureFixtures": 237,
+   "futureFixtures": 203,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -11587,7 +11587,7 @@
    "tournamentName": "Super League, Women",
    "categorySlug": "switzerland",
    "categoryName": "Switzerland",
-   "futureFixtures": 20,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -11617,9 +11617,9 @@
    "tournamentName": "Torneo Federal A",
    "categorySlug": "argentina",
    "categoryName": "Argentina",
-   "futureFixtures": 15,
+   "futureFixtures": 2,
    "upcomingFixtures": 0,
-   "liveFixtures": 1
+   "liveFixtures": 0
   },
   {
    "tournamentId": 30108,
@@ -11707,7 +11707,7 @@
    "tournamentName": "Paulista, Women",
    "categorySlug": "brazil",
    "categoryName": "Brazil",
-   "futureFixtures": 4,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -12467,7 +12467,7 @@
    "tournamentName": "Serie A SRL",
    "categorySlug": "simulated-reality-league",
    "categoryName": "Simulated Reality League",
-   "futureFixtures": 10,
+   "futureFixtures": 8,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -12487,7 +12487,7 @@
    "tournamentName": "Turkey Super Lig SRL",
    "categorySlug": "simulated-reality-league",
    "categoryName": "Simulated Reality League",
-   "futureFixtures": 6,
+   "futureFixtures": 7,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -12527,7 +12527,7 @@
    "tournamentName": "UEFA Champions League SRL",
    "categorySlug": "simulated-reality-league",
    "categoryName": "Simulated Reality League",
-   "futureFixtures": 0,
+   "futureFixtures": 18,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -12547,7 +12547,7 @@
    "tournamentName": "Vtoraya Liga",
    "categorySlug": "belarus",
    "categoryName": "Belarus",
-   "futureFixtures": 4,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -12727,7 +12727,7 @@
    "tournamentName": "Copa Libertadores SRL",
    "categorySlug": "simulated-reality-league",
    "categoryName": "Simulated Reality League",
-   "futureFixtures": 0,
+   "futureFixtures": 1,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -12938,7 +12938,7 @@
    "categorySlug": "ethiopia",
    "categoryName": "Ethiopia",
    "futureFixtures": 0,
-   "upcomingFixtures": 1,
+   "upcomingFixtures": 0,
    "liveFixtures": 0
   },
   {
@@ -13067,8 +13067,8 @@
    "tournamentName": "Division Profesional",
    "categorySlug": "bolivia",
    "categoryName": "Bolivia",
-   "futureFixtures": 48,
-   "upcomingFixtures": 0,
+   "futureFixtures": 16,
+   "upcomingFixtures": 2,
    "liveFixtures": 0
   },
   {
@@ -13087,7 +13087,7 @@
    "tournamentName": "II Lyga",
    "categorySlug": "lithuania",
    "categoryName": "Lithuania",
-   "futureFixtures": 21,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -13127,7 +13127,7 @@
    "tournamentName": "NCAA Division I National Championship",
    "categorySlug": "usa",
    "categoryName": "USA",
-   "futureFixtures": 0,
+   "futureFixtures": 8,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -13147,7 +13147,7 @@
    "tournamentName": "NCAA, Division I National Championship, Women",
    "categorySlug": "usa",
    "categoryName": "USA",
-   "futureFixtures": 0,
+   "futureFixtures": 16,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -13157,7 +13157,7 @@
    "tournamentName": "3. Lig",
    "categorySlug": "turkiye-amateur",
    "categoryName": "Turkiye Amateur",
-   "futureFixtures": 702,
+   "futureFixtures": 549,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -13167,9 +13167,9 @@
    "tournamentName": "UEFA Conference League",
    "categorySlug": "international-clubs",
    "categoryName": "International Clubs",
-   "futureFixtures": 72,
-   "upcomingFixtures": 17,
-   "liveFixtures": 1
+   "futureFixtures": 54,
+   "upcomingFixtures": 0,
+   "liveFixtures": 0
   },
   {
    "tournamentId": 34504,
@@ -13217,9 +13217,9 @@
    "tournamentName": "WE League, Women",
    "categorySlug": "japan",
    "categoryName": "Japan",
-   "futureFixtures": 104,
+   "futureFixtures": 67,
    "upcomingFixtures": 0,
-   "liveFixtures": 0
+   "liveFixtures": 1
   },
   {
    "tournamentId": 34616,
@@ -13237,7 +13237,7 @@
    "tournamentName": "3rd Division",
    "categorySlug": "denmark",
    "categoryName": "Denmark",
-   "futureFixtures": 60,
+   "futureFixtures": 36,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -13247,7 +13247,7 @@
    "tournamentName": "Primera Federacion",
    "categorySlug": "spain",
    "categoryName": "Spain",
-   "futureFixtures": 600,
+   "futureFixtures": 510,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -13267,7 +13267,7 @@
    "tournamentName": "Liga Portugal 3",
    "categorySlug": "portugal",
    "categoryName": "Portugal",
-   "futureFixtures": 120,
+   "futureFixtures": 89,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -13287,7 +13287,7 @@
    "tournamentName": "U21, Divisie 1",
    "categorySlug": "netherlands",
    "categoryName": "Netherlands",
-   "futureFixtures": 31,
+   "futureFixtures": 13,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -13347,7 +13347,7 @@
    "tournamentName": "Gaucho, Serie A2",
    "categorySlug": "brazil",
    "categoryName": "Brazil",
-   "futureFixtures": 2,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -13377,7 +13377,7 @@
    "tournamentName": "Esiliiga B",
    "categorySlug": "estonia",
    "categoryName": "Estonia",
-   "futureFixtures": 15,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -13427,7 +13427,7 @@
    "tournamentName": "2. Division",
    "categorySlug": "hong-kong-china",
    "categoryName": "Hong Kong, China",
-   "futureFixtures": 1,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -13447,8 +13447,8 @@
    "tournamentName": "Tercera Division, Reserves",
    "categorySlug": "uruguay",
    "categoryName": "Uruguay",
-   "futureFixtures": 9,
-   "upcomingFixtures": 0,
+   "futureFixtures": 0,
+   "upcomingFixtures": 1,
    "liveFixtures": 0
   },
   {
@@ -13567,7 +13567,7 @@
    "tournamentName": "League Cup",
    "categorySlug": "egypt",
    "categoryName": "Egypt",
-   "futureFixtures": 40,
+   "futureFixtures": 32,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -13577,9 +13577,9 @@
    "tournamentName": "U19 Premier League",
    "categorySlug": "israel",
    "categoryName": "Israel",
-   "futureFixtures": 65,
-   "upcomingFixtures": 0,
-   "liveFixtures": 0
+   "futureFixtures": 45,
+   "upcomingFixtures": 1,
+   "liveFixtures": 1
   },
   {
    "tournamentId": 36197,
@@ -13647,7 +13647,7 @@
    "tournamentName": "UEFA Europa League SRL",
    "categorySlug": "simulated-reality-league",
    "categoryName": "Simulated Reality League",
-   "futureFixtures": 0,
+   "futureFixtures": 18,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -13657,7 +13657,7 @@
    "tournamentName": "K-League 1 SRL",
    "categorySlug": "simulated-reality-league",
    "categoryName": "Simulated Reality League",
-   "futureFixtures": 6,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -13667,7 +13667,7 @@
    "tournamentName": "China Super League SRL",
    "categorySlug": "simulated-reality-league",
    "categoryName": "Simulated Reality League",
-   "futureFixtures": 8,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -13727,7 +13727,7 @@
    "tournamentName": "MLS Next Pro",
    "categorySlug": "usa",
    "categoryName": "USA",
-   "futureFixtures": 4,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -13837,8 +13837,8 @@
    "tournamentName": "Primera LPF, Reserves",
    "categorySlug": "argentina",
    "categoryName": "Argentina",
-   "futureFixtures": 54,
-   "upcomingFixtures": 6,
+   "futureFixtures": 4,
+   "upcomingFixtures": 0,
    "liveFixtures": 0
   },
   {
@@ -13847,7 +13847,7 @@
    "tournamentName": "1. Liga Classic",
    "categorySlug": "switzerland",
    "categoryName": "Switzerland",
-   "futureFixtures": 480,
+   "futureFixtures": 361,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -13867,7 +13867,7 @@
    "tournamentName": "Copa Uruguay",
    "categorySlug": "uruguay",
    "categoryName": "Uruguay",
-   "futureFixtures": 1,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -13887,7 +13887,7 @@
    "tournamentName": "Danmarksserien",
    "categorySlug": "denmark-amateur",
    "categoryName": "Denmark Amateur",
-   "futureFixtures": 148,
+   "futureFixtures": 85,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -13897,7 +13897,7 @@
    "tournamentName": "Carioca, Women",
    "categorySlug": "brazil",
    "categoryName": "Brazil",
-   "futureFixtures": 3,
+   "futureFixtures": 2,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -13907,7 +13907,7 @@
    "tournamentName": "Prva HNL, Women",
    "categorySlug": "croatia",
    "categoryName": "Croatia",
-   "futureFixtures": 3,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -13957,7 +13957,7 @@
    "tournamentName": "Ligue A",
    "categorySlug": "burundi",
    "categoryName": "Burundi",
-   "futureFixtures": 57,
+   "futureFixtures": 21,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -14007,7 +14007,7 @@
    "tournamentName": "Football League, Women",
    "categorySlug": "hong-kong-china",
    "categoryName": "Hong Kong, China",
-   "futureFixtures": 1,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -14027,7 +14027,7 @@
    "tournamentName": "Druga NL",
    "categorySlug": "croatia",
    "categoryName": "Croatia",
-   "futureFixtures": 168,
+   "futureFixtures": 136,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -14087,7 +14087,7 @@
    "tournamentName": "Elitettan, Women",
    "categorySlug": "sweden-amateur",
    "categoryName": "Sweden Amateur",
-   "futureFixtures": 32,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -14127,8 +14127,8 @@
    "tournamentName": "Copa Bolivia",
    "categorySlug": "bolivia",
    "categoryName": "Bolivia",
-   "futureFixtures": 4,
-   "upcomingFixtures": 1,
+   "futureFixtures": 1,
+   "upcomingFixtures": 0,
    "liveFixtures": 0
   },
   {
@@ -14187,7 +14187,7 @@
    "tournamentName": "Liga de Ascenso",
    "categorySlug": "el-salvador",
    "categoryName": "El Salvador",
-   "futureFixtures": 3,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -14197,7 +14197,7 @@
    "tournamentName": "Coppa Italia Serie D",
    "categorySlug": "italy",
    "categoryName": "Italy",
-   "futureFixtures": 15,
+   "futureFixtures": 2,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -14207,7 +14207,7 @@
    "tournamentName": "U21 Premier League International Cup",
    "categorySlug": "international-youth",
    "categoryName": "International Youth",
-   "futureFixtures": 43,
+   "futureFixtures": 34,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -14237,7 +14237,7 @@
    "tournamentName": "U20 Carioca, Serie A",
    "categorySlug": "brazil",
    "categoryName": "Brazil",
-   "futureFixtures": 8,
+   "futureFixtures": 1,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -14257,7 +14257,7 @@
    "tournamentName": "Liga 3",
    "categorySlug": "romania",
    "categoryName": "Romania",
-   "futureFixtures": 624,
+   "futureFixtures": 384,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -14357,7 +14357,7 @@
    "tournamentName": "Taca Fares Lopes",
    "categorySlug": "brazil",
    "categoryName": "Brazil",
-   "futureFixtures": 18,
+   "futureFixtures": 2,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -14407,8 +14407,8 @@
    "tournamentName": "CONCACAF Central American Cup",
    "categorySlug": "international-clubs",
    "categoryName": "International Clubs",
-   "futureFixtures": 4,
-   "upcomingFixtures": 1,
+   "futureFixtures": 2,
+   "upcomingFixtures": 0,
    "liveFixtures": 0
   },
   {
@@ -14417,8 +14417,8 @@
    "tournamentName": "CONCACAF Caribbean Cup",
    "categorySlug": "international-clubs",
    "categoryName": "International Clubs",
-   "futureFixtures": 0,
-   "upcomingFixtures": 1,
+   "futureFixtures": 4,
+   "upcomingFixtures": 0,
    "liveFixtures": 0
   },
   {
@@ -14437,7 +14437,7 @@
    "tournamentName": "Gaucho, Women",
    "categorySlug": "brazil",
    "categoryName": "Brazil",
-   "futureFixtures": 3,
+   "futureFixtures": 2,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -14447,7 +14447,7 @@
    "tournamentName": "2. Liga, Division A",
    "categorySlug": "russia",
    "categoryName": "Russia",
-   "futureFixtures": 21,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -14537,7 +14537,7 @@
    "tournamentName": "Liga Premier Serie A",
    "categorySlug": "mexico",
    "categoryName": "Mexico",
-   "futureFixtures": 200,
+   "futureFixtures": 152,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -14547,7 +14547,7 @@
    "tournamentName": "Liga Premier Serie B",
    "categorySlug": "mexico",
    "categoryName": "Mexico",
-   "futureFixtures": 67,
+   "futureFixtures": 45,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -14567,7 +14567,7 @@
    "tournamentName": "Goiano, Women",
    "categorySlug": "brazil",
    "categoryName": "Brazil",
-   "futureFixtures": 8,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -14577,7 +14577,7 @@
    "tournamentName": "Copa Santa Catarina",
    "categorySlug": "brazil",
    "categoryName": "Brazil",
-   "futureFixtures": 8,
+   "futureFixtures": 1,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -14597,7 +14597,7 @@
    "tournamentName": "Carioca, Serie B1",
    "categorySlug": "brazil",
    "categoryName": "Brazil",
-   "futureFixtures": 18,
+   "futureFixtures": 2,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -14607,7 +14607,7 @@
    "tournamentName": "Divize A",
    "categorySlug": "czechia",
    "categoryName": "Czechia",
-   "futureFixtures": 30,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -14617,7 +14617,7 @@
    "tournamentName": "Divize B",
    "categorySlug": "czechia",
    "categoryName": "Czechia",
-   "futureFixtures": 32,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -14627,7 +14627,7 @@
    "tournamentName": "Divize C",
    "categorySlug": "czechia",
    "categoryName": "Czechia",
-   "futureFixtures": 32,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -14637,7 +14637,7 @@
    "tournamentName": "Divize D",
    "categorySlug": "czechia",
    "categoryName": "Czechia",
-   "futureFixtures": 32,
+   "futureFixtures": 120,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -14647,7 +14647,7 @@
    "tournamentName": "Divize E",
    "categorySlug": "czechia",
    "categoryName": "Czechia",
-   "futureFixtures": 32,
+   "futureFixtures": 120,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -14657,7 +14657,7 @@
    "tournamentName": "Divize F",
    "categorySlug": "czechia",
    "categoryName": "Czechia",
-   "futureFixtures": 32,
+   "futureFixtures": 120,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -14717,7 +14717,7 @@
    "tournamentName": "Gaucho, Serie B",
    "categorySlug": "brazil",
    "categoryName": "Brazil",
-   "futureFixtures": 4,
+   "futureFixtures": 1,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -14737,7 +14737,7 @@
    "tournamentName": "Cearense, Women",
    "categorySlug": "brazil",
    "categoryName": "Brazil",
-   "futureFixtures": 4,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -14777,7 +14777,7 @@
    "tournamentName": "Paranaense, Women",
    "categorySlug": "brazil",
    "categoryName": "Brazil",
-   "futureFixtures": 1,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -14887,8 +14887,8 @@
    "tournamentName": "Segunda Division",
    "categorySlug": "chile",
    "categoryName": "Chile",
-   "futureFixtures": 36,
-   "upcomingFixtures": 0,
+   "futureFixtures": 6,
+   "upcomingFixtures": 1,
    "liveFixtures": 0
   },
   {
@@ -14927,7 +14927,7 @@
    "tournamentName": "Primera Division, Women",
    "categorySlug": "costa-rica",
    "categoryName": "Costa Rica",
-   "futureFixtures": 15,
+   "futureFixtures": 4,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -14997,7 +14997,7 @@
    "tournamentName": "Qatar-UAE Super Cup",
    "categorySlug": "international-clubs",
    "categoryName": "International Clubs",
-   "futureFixtures": 0,
+   "futureFixtures": 1,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -15007,7 +15007,7 @@
    "tournamentName": "Qatar-UAE Super Shield",
    "categorySlug": "international-clubs",
    "categoryName": "International Clubs",
-   "futureFixtures": 0,
+   "futureFixtures": 1,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -15017,7 +15017,7 @@
    "tournamentName": "Mulan Football League, Women",
    "categorySlug": "chinese-taipei",
    "categoryName": "Chinese Taipei",
-   "futureFixtures": 76,
+   "futureFixtures": 64,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -15087,7 +15087,7 @@
    "tournamentName": "AFC Challenge League",
    "categorySlug": "international-clubs",
    "categoryName": "International Clubs",
-   "futureFixtures": 9,
+   "futureFixtures": 8,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -15097,7 +15097,7 @@
    "tournamentName": "AFC Women's Champions League",
    "categorySlug": "international-clubs",
    "categoryName": "International Clubs",
-   "futureFixtures": 18,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -15107,7 +15107,7 @@
    "tournamentName": "Liga A1",
    "categorySlug": "malaysia",
    "categoryName": "Malaysia",
-   "futureFixtures": 140,
+   "futureFixtures": 111,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -15127,7 +15127,7 @@
    "tournamentName": "Nationale 1 VV",
    "categorySlug": "belgium",
    "categoryName": "Belgium",
-   "futureFixtures": 176,
+   "futureFixtures": 136,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -15137,7 +15137,7 @@
    "tournamentName": "Nationale 1 ACFF",
    "categorySlug": "belgium",
    "categoryName": "Belgium",
-   "futureFixtures": 79,
+   "futureFixtures": 48,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -15147,8 +15147,8 @@
    "tournamentName": "USL Super League, Women",
    "categorySlug": "usa",
    "categoryName": "USA",
-   "futureFixtures": 22,
-   "upcomingFixtures": 1,
+   "futureFixtures": 5,
+   "upcomingFixtures": 0,
    "liveFixtures": 0
   },
   {
@@ -15207,7 +15207,7 @@
    "tournamentName": "Niederosterreich, 1. Landesliga",
    "categorySlug": "austria-amateur",
    "categoryName": "Austria Amateur",
-   "futureFixtures": 152,
+   "futureFixtures": 120,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -15217,7 +15217,7 @@
    "tournamentName": "Burgenlandliga",
    "categorySlug": "austria-amateur",
    "categoryName": "Austria Amateur",
-   "futureFixtures": 152,
+   "futureFixtures": 120,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -15257,7 +15257,7 @@
    "tournamentName": "Karntner Liga",
    "categorySlug": "austria-amateur",
    "categoryName": "Austria Amateur",
-   "futureFixtures": 144,
+   "futureFixtures": 112,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -15297,7 +15297,7 @@
    "tournamentName": "Oberosterreich, OO Liga",
    "categorySlug": "austria-amateur",
    "categoryName": "Austria Amateur",
-   "futureFixtures": 144,
+   "futureFixtures": 120,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -15367,7 +15367,7 @@
    "tournamentName": "Steiermark, Landesliga",
    "categorySlug": "austria-amateur",
    "categoryName": "Austria Amateur",
-   "futureFixtures": 162,
+   "futureFixtures": 135,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -15417,7 +15417,7 @@
    "tournamentName": "Tiroler Liga",
    "categorySlug": "austria-amateur",
    "categoryName": "Austria Amateur",
-   "futureFixtures": 144,
+   "futureFixtures": 112,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -15507,7 +15507,7 @@
    "tournamentName": "Wiener Stadtliga",
    "categorySlug": "austria-amateur",
    "categoryName": "Austria Amateur",
-   "futureFixtures": 168,
+   "futureFixtures": 128,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -15757,7 +15757,7 @@
    "tournamentName": "FIFA Intercontinental Cup",
    "categorySlug": "international-clubs",
    "categoryName": "International Clubs",
-   "futureFixtures": 0,
+   "futureFixtures": 3,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -15867,7 +15867,7 @@
    "tournamentName": "Premier League 2, Women",
    "categorySlug": "scotland",
    "categoryName": "Scotland",
-   "futureFixtures": 50,
+   "futureFixtures": 35,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -15927,7 +15927,7 @@
    "tournamentName": "National League, Women",
    "categorySlug": "new-zealand",
    "categoryName": "New Zealand",
-   "futureFixtures": 20,
+   "futureFixtures": 1,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -15937,7 +15937,7 @@
    "tournamentName": "National League Cup",
    "categorySlug": "england",
    "categoryName": "England",
-   "futureFixtures": 14,
+   "futureFixtures": 4,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -16417,7 +16417,7 @@
    "tournamentName": "Liga de Ascenso",
    "categorySlug": "honduras",
    "categoryName": "Honduras",
-   "futureFixtures": 16,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -16427,7 +16427,7 @@
    "tournamentName": "Gamma Ethniki",
    "categorySlug": "greece",
    "categoryName": "Greece",
-   "futureFixtures": 972,
+   "futureFixtures": 716,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -16648,7 +16648,7 @@
    "categorySlug": "sweden-amateur",
    "categoryName": "Sweden Amateur",
    "futureFixtures": 0,
-   "upcomingFixtures": 0,
+   "upcomingFixtures": 1,
    "liveFixtures": 0
   },
   {
@@ -16677,7 +16677,7 @@
    "tournamentName": "II Liiga",
    "categorySlug": "estonia",
    "categoryName": "Estonia",
-   "futureFixtures": 3,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -16697,7 +16697,7 @@
    "tournamentName": "U20 Mineiro, 1. Divisao",
    "categorySlug": "brazil",
    "categoryName": "Brazil",
-   "futureFixtures": 1,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -16847,8 +16847,8 @@
    "tournamentName": "Primera Division, Women",
    "categorySlug": "uruguay",
    "categoryName": "Uruguay",
-   "futureFixtures": 2,
-   "upcomingFixtures": 0,
+   "futureFixtures": 1,
+   "upcomingFixtures": 1,
    "liveFixtures": 0
   },
   {
@@ -16948,7 +16948,7 @@
    "categorySlug": "brazil",
    "categoryName": "Brazil",
    "futureFixtures": 0,
-   "upcomingFixtures": 1,
+   "upcomingFixtures": 0,
    "liveFixtures": 0
   },
   {
@@ -16967,7 +16967,7 @@
    "tournamentName": "U20 Alagoano, Serie A1",
    "categorySlug": "brazil",
    "categoryName": "Brazil",
-   "futureFixtures": 1,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -17077,7 +17077,7 @@
    "tournamentName": "Catarinense, Women",
    "categorySlug": "brazil",
    "categoryName": "Brazil",
-   "futureFixtures": 6,
+   "futureFixtures": 1,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -17097,7 +17097,7 @@
    "tournamentName": "3. Liga",
    "categorySlug": "slovakia",
    "categoryName": "Slovakia",
-   "futureFixtures": 361,
+   "futureFixtures": 302,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -17107,7 +17107,7 @@
    "tournamentName": "Primera Federacion, Women",
    "categorySlug": "spain",
    "categoryName": "Spain",
-   "futureFixtures": 148,
+   "futureFixtures": 122,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -17257,9 +17257,9 @@
    "tournamentName": "Treta Liga",
    "categorySlug": "bulgaria",
    "categoryName": "Bulgaria",
-   "futureFixtures": 200,
-   "upcomingFixtures": 0,
-   "liveFixtures": 0
+   "futureFixtures": 35,
+   "upcomingFixtures": 1,
+   "liveFixtures": 1
   },
   {
    "tournamentId": 47658,
@@ -17317,7 +17317,7 @@
    "tournamentName": "NB III",
    "categorySlug": "hungary",
    "categoryName": "Hungary",
-   "futureFixtures": 575,
+   "futureFixtures": 417,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -17327,7 +17327,7 @@
    "tournamentName": "National 1",
    "categorySlug": "france",
    "categoryName": "France",
-   "futureFixtures": 716,
+   "futureFixtures": 617,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -17337,7 +17337,7 @@
    "tournamentName": "Derde Divisie",
    "categorySlug": "netherlands",
    "categoryName": "Netherlands",
-   "futureFixtures": 432,
+   "futureFixtures": 361,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -17357,7 +17357,7 @@
    "tournamentName": "Seconde Ligue, Women",
    "categorySlug": "france",
    "categoryName": "France",
-   "futureFixtures": 102,
+   "futureFixtures": 78,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -17367,7 +17367,7 @@
    "tournamentName": "2. Liga, Women",
    "categorySlug": "czechia",
    "categoryName": "Czechia",
-   "futureFixtures": 59,
+   "futureFixtures": 50,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -17377,7 +17377,7 @@
    "tournamentName": "B Liga, Women",
    "categorySlug": "denmark",
    "categoryName": "Denmark",
-   "futureFixtures": 20,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -17387,7 +17387,7 @@
    "tournamentName": "3. SNL",
    "categorySlug": "slovenia",
    "categoryName": "Slovenia",
-   "futureFixtures": 142,
+   "futureFixtures": 168,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -17397,7 +17397,7 @@
    "tournamentName": "Primera Division",
    "categorySlug": "guatemala",
    "categoryName": "Guatemala",
-   "futureFixtures": 10,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -17407,7 +17407,7 @@
    "tournamentName": "U21 Liga MX",
    "categorySlug": "mexico",
    "categoryName": "Mexico",
-   "futureFixtures": 37,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -17417,9 +17417,9 @@
    "tournamentName": "ASEAN Club Championship",
    "categorySlug": "international-clubs",
    "categoryName": "International Clubs",
-   "futureFixtures": 36,
+   "futureFixtures": 30,
    "upcomingFixtures": 0,
-   "liveFixtures": 0
+   "liveFixtures": 1
   },
   {
    "tournamentId": 48060,
@@ -17427,7 +17427,7 @@
    "tournamentName": "U19 Prva NL Juniori",
    "categorySlug": "croatia",
    "categoryName": "Croatia",
-   "futureFixtures": 171,
+   "futureFixtures": 147,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -17437,7 +17437,7 @@
    "tournamentName": "Candango, Serie B",
    "categorySlug": "brazil",
    "categoryName": "Brazil",
-   "futureFixtures": 2,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -17447,7 +17447,7 @@
    "tournamentName": "Mineiro, Segunda Divisao",
    "categorySlug": "brazil",
    "categoryName": "Brazil",
-   "futureFixtures": 15,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -17487,9 +17487,9 @@
    "tournamentName": "U19 Ligaen",
    "categorySlug": "denmark",
    "categoryName": "Denmark",
-   "futureFixtures": 37,
+   "futureFixtures": 9,
    "upcomingFixtures": 0,
-   "liveFixtures": 0
+   "liveFixtures": 1
   },
   {
    "tournamentId": 48183,
@@ -17497,7 +17497,7 @@
    "tournamentName": "U19 National",
    "categorySlug": "hungary",
    "categoryName": "Hungary",
-   "futureFixtures": 37,
+   "futureFixtures": 16,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -17507,7 +17507,7 @@
    "tournamentName": "Liga de Ascenso",
    "categorySlug": "nicaragua",
    "categoryName": "Nicaragua",
-   "futureFixtures": 4,
+   "futureFixtures": 1,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -17527,7 +17527,7 @@
    "tournamentName": "Srpska Liga",
    "categorySlug": "serbia",
    "categoryName": "Serbia",
-   "futureFixtures": 382,
+   "futureFixtures": 240,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -17537,7 +17537,7 @@
    "tournamentName": "Serie B, Women",
    "categorySlug": "italy",
    "categoryName": "Italy",
-   "futureFixtures": 167,
+   "futureFixtures": 128,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -17557,7 +17557,7 @@
    "tournamentName": "1. Liga, Women",
    "categorySlug": "poland",
    "categoryName": "Poland",
-   "futureFixtures": 19,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -17567,7 +17567,7 @@
    "tournamentName": "Superliga, Women",
    "categorySlug": "romania",
    "categoryName": "Romania",
-   "futureFixtures": 24,
+   "futureFixtures": 4,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -17577,7 +17577,7 @@
    "tournamentName": "U19 Elite",
    "categorySlug": "switzerland",
    "categoryName": "Switzerland",
-   "futureFixtures": 119,
+   "futureFixtures": 85,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -17587,7 +17587,7 @@
    "tournamentName": "U19 League",
    "categorySlug": "serbia",
    "categoryName": "Serbia",
-   "futureFixtures": 112,
+   "futureFixtures": 91,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -17597,7 +17597,7 @@
    "tournamentName": "U23 Pro League",
    "categorySlug": "united-arab-emirates",
    "categoryName": "United Arab Emirates",
-   "futureFixtures": 49,
+   "futureFixtures": 56,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -17607,7 +17607,7 @@
    "tournamentName": "Baiano, Women",
    "categorySlug": "brazil",
    "categoryName": "Brazil",
-   "futureFixtures": 3,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -17627,7 +17627,7 @@
    "tournamentName": "Goiano, 3. Divisao",
    "categorySlug": "brazil",
    "categoryName": "Brazil",
-   "futureFixtures": 15,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -17637,7 +17637,7 @@
    "tournamentName": "Copa Parana",
    "categorySlug": "brazil",
    "categoryName": "Brazil",
-   "futureFixtures": 2,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -17647,7 +17647,7 @@
    "tournamentName": "Carioca, Serie B2",
    "categorySlug": "brazil",
    "categoryName": "Brazil",
-   "futureFixtures": 12,
+   "futureFixtures": 1,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -17657,7 +17657,7 @@
    "tournamentName": "Alagoano, Women",
    "categorySlug": "brazil",
    "categoryName": "Brazil",
-   "futureFixtures": 15,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -17667,9 +17667,9 @@
    "tournamentName": "U19 Division de Honor Juvenil",
    "categorySlug": "spain",
    "categoryName": "Spain",
-   "futureFixtures": 1400,
+   "futureFixtures": 1161,
    "upcomingFixtures": 0,
-   "liveFixtures": 0
+   "liveFixtures": 1
   },
   {
    "tournamentId": 48413,
@@ -17727,7 +17727,7 @@
    "tournamentName": "Australian Championship",
    "categorySlug": "australia",
    "categoryName": "Australia",
-   "futureFixtures": 39,
+   "futureFixtures": 4,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -17747,7 +17747,7 @@
    "tournamentName": "Second Division",
    "categorySlug": "saudi-arabia",
    "categoryName": "Saudi Arabia",
-   "futureFixtures": 458,
+   "futureFixtures": 370,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -17757,9 +17757,9 @@
    "tournamentName": "U21 Elite League",
    "categorySlug": "saudi-arabia",
    "categoryName": "Saudi Arabia",
-   "futureFixtures": 170,
-   "upcomingFixtures": 0,
-   "liveFixtures": 0
+   "futureFixtures": 131,
+   "upcomingFixtures": 3,
+   "liveFixtures": 1
   },
   {
    "tournamentId": 48515,
@@ -17767,7 +17767,7 @@
    "tournamentName": "Premier League 2",
    "categorySlug": "singapore",
    "categoryName": "Singapore",
-   "futureFixtures": 65,
+   "futureFixtures": 62,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -17827,7 +17827,7 @@
    "tournamentName": "UEFA Europa Cup, Women",
    "categorySlug": "international-clubs",
    "categoryName": "International Clubs",
-   "futureFixtures": 16,
+   "futureFixtures": 8,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -17837,7 +17837,7 @@
    "tournamentName": "Premier League Cup, Women",
    "categorySlug": "scotland",
    "categoryName": "Scotland",
-   "futureFixtures": 4,
+   "futureFixtures": 2,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -17847,7 +17847,7 @@
    "tournamentName": "U20 Carioca, Serie A2",
    "categorySlug": "brazil",
    "categoryName": "Brazil",
-   "futureFixtures": 15,
+   "futureFixtures": 2,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -17857,7 +17857,7 @@
    "tournamentName": "Senior Shield",
    "categorySlug": "hong-kong-china",
    "categoryName": "Hong Kong, China",
-   "futureFixtures": 4,
+   "futureFixtures": 2,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -17867,8 +17867,8 @@
    "tournamentName": "Mizoram Premier League",
    "categorySlug": "india",
    "categoryName": "India",
-   "futureFixtures": 1,
-   "upcomingFixtures": 1,
+   "futureFixtures": 0,
+   "upcomingFixtures": 0,
    "liveFixtures": 0
   },
   {
@@ -17917,7 +17917,7 @@
    "tournamentName": "Diski Challenge, Reserves",
    "categorySlug": "south-africa",
    "categoryName": "South Africa",
-   "futureFixtures": 208,
+   "futureFixtures": 168,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -17927,7 +17927,7 @@
    "tournamentName": "II Divisao, Women",
    "categorySlug": "portugal",
    "categoryName": "Portugal",
-   "futureFixtures": 43,
+   "futureFixtures": 25,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -17937,7 +17937,7 @@
    "tournamentName": "U20 Pernambucano",
    "categorySlug": "brazil",
    "categoryName": "Brazil",
-   "futureFixtures": 4,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -17957,7 +17957,7 @@
    "tournamentName": "Super Lig, Women",
    "categorySlug": "turkiye",
    "categoryName": "Turkiye",
-   "futureFixtures": 193,
+   "futureFixtures": 152,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -17997,7 +17997,7 @@
    "tournamentName": "LPR Pro",
    "categorySlug": "puerto-rico",
    "categoryName": "Puerto Rico",
-   "futureFixtures": 4,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -18007,7 +18007,7 @@
    "tournamentName": "Potiguar, 2. Divisao",
    "categorySlug": "brazil",
    "categoryName": "Brazil",
-   "futureFixtures": 12,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -18027,7 +18027,7 @@
    "tournamentName": "Championship League",
    "categorySlug": "tanzania",
    "categoryName": "Tanzania",
-   "futureFixtures": 192,
+   "futureFixtures": 152,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -18037,9 +18037,9 @@
    "tournamentName": "Super League",
    "categorySlug": "kenya",
    "categoryName": "Kenya",
-   "futureFixtures": 10,
-   "upcomingFixtures": 0,
-   "liveFixtures": 0
+   "futureFixtures": 4,
+   "upcomingFixtures": 2,
+   "liveFixtures": 1
   },
   {
    "tournamentId": 48975,
@@ -18047,7 +18047,7 @@
    "tournamentName": "FIFA Champions Cup, Women",
    "categorySlug": "international-clubs",
    "categoryName": "International Clubs",
-   "futureFixtures": 1,
+   "futureFixtures": 2,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -18117,7 +18117,7 @@
    "tournamentName": "U20 Paulista, Women",
    "categorySlug": "brazil",
    "categoryName": "Brazil",
-   "futureFixtures": 1,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -18527,7 +18527,7 @@
    "tournamentName": "Higher League",
    "categorySlug": "ethiopia",
    "categoryName": "Ethiopia",
-   "futureFixtures": 0,
+   "futureFixtures": 5,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -18567,7 +18567,7 @@
    "tournamentName": "Premier League",
    "categorySlug": "sierra-leone",
    "categoryName": "Sierra Leone",
-   "futureFixtures": 1,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -18577,7 +18577,7 @@
    "tournamentName": "Major League",
    "categorySlug": "suriname",
    "categoryName": "Suriname",
-   "futureFixtures": 1,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -18597,7 +18597,7 @@
    "tournamentName": "Ligue 1",
    "categorySlug": "burkina-faso",
    "categoryName": "Burkina Faso",
-   "futureFixtures": 6,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -18917,7 +18917,7 @@
    "tournamentName": "Copa de la Liga",
    "categorySlug": "peru",
    "categoryName": "Peru",
-   "futureFixtures": 1,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -19087,7 +19087,7 @@
    "tournamentName": "2. Bundesliga, Women",
    "categorySlug": "austria-amateur",
    "categoryName": "Austria Amateur",
-   "futureFixtures": 1,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -19107,7 +19107,7 @@
    "tournamentName": "1. Nationale, Women",
    "categorySlug": "belgium",
    "categoryName": "Belgium",
-   "futureFixtures": 3,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -19127,7 +19127,7 @@
    "tournamentName": "Championship, Women",
    "categorySlug": "bulgaria",
    "categoryName": "Bulgaria",
-   "futureFixtures": 3,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -19139,7 +19139,7 @@
    "categoryName": "Denmark",
    "futureFixtures": 0,
    "upcomingFixtures": 0,
-   "liveFixtures": 0
+   "liveFixtures": 1
   },
   {
    "tournamentId": 52298,
@@ -19147,7 +19147,7 @@
    "tournamentName": "Regionalliga Nord",
    "categorySlug": "austria-amateur",
    "categoryName": "Austria Amateur",
-   "futureFixtures": 119,
+   "futureFixtures": 98,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -19157,7 +19157,7 @@
    "tournamentName": "Regionalliga Sud",
    "categorySlug": "austria-amateur",
    "categoryName": "Austria Amateur",
-   "futureFixtures": 19,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -19287,7 +19287,7 @@
    "tournamentName": "Liga e Dyte",
    "categorySlug": "kosovo",
    "categoryName": "Kosovo",
-   "futureFixtures": 1,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -19297,8 +19297,8 @@
    "tournamentName": "1. SZNL, Women",
    "categorySlug": "slovenia",
    "categoryName": "Slovenia",
-   "futureFixtures": 3,
-   "upcomingFixtures": 3,
+   "futureFixtures": 0,
+   "upcomingFixtures": 0,
    "liveFixtures": 0
   },
   {
@@ -19357,7 +19357,7 @@
    "tournamentName": "Prva Liga, Women",
    "categorySlug": "serbia",
    "categoryName": "Serbia",
-   "futureFixtures": 1,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -19387,7 +19387,7 @@
    "tournamentName": "Super League, Women",
    "categorySlug": "south-africa",
    "categoryName": "South Africa",
-   "futureFixtures": 4,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -19407,8 +19407,8 @@
    "tournamentName": "Liga Primera Premier",
    "categorySlug": "mexico",
    "categoryName": "Mexico",
-   "futureFixtures": 170,
-   "upcomingFixtures": 0,
+   "futureFixtures": 125,
+   "upcomingFixtures": 1,
    "liveFixtures": 0
   },
   {
@@ -19417,7 +19417,7 @@
    "tournamentName": "National League",
    "categorySlug": "ireland",
    "categoryName": "Ireland",
-   "futureFixtures": 12,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -19437,7 +19437,7 @@
    "tournamentName": "U20 Copa Goias, 1. Divisao",
    "categorySlug": "brazil",
    "categoryName": "Brazil",
-   "futureFixtures": 5,
+   "futureFixtures": 1,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -19487,7 +19487,7 @@
    "tournamentName": "U21 J League",
    "categorySlug": "japan",
    "categoryName": "Japan",
-   "futureFixtures": 55,
+   "futureFixtures": 44,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -19508,7 +19508,7 @@
    "categorySlug": "brazil",
    "categoryName": "Brazil",
    "futureFixtures": 0,
-   "upcomingFixtures": 2,
+   "upcomingFixtures": 0,
    "liveFixtures": 0
   },
   {
@@ -19667,7 +19667,7 @@
    "tournamentName": "Big League",
    "categorySlug": "uganda",
    "categoryName": "Uganda",
-   "futureFixtures": 4,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -19677,7 +19677,7 @@
    "tournamentName": "1. ZFL, Women",
    "categorySlug": "north-macedonia",
    "categoryName": "North Macedonia",
-   "futureFixtures": 1,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -19687,7 +19687,7 @@
    "tournamentName": "Taca de Portugal, Women",
    "categorySlug": "portugal",
    "categoryName": "Portugal",
-   "futureFixtures": 16,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -19707,7 +19707,7 @@
    "tournamentName": "U19 Gelisim Ligi",
    "categorySlug": "turkiye",
    "categoryName": "Turkiye",
-   "futureFixtures": 0,
+   "futureFixtures": 10,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -19727,7 +19727,7 @@
    "tournamentName": "Capixaba, Women",
    "categorySlug": "brazil",
    "categoryName": "Brazil",
-   "futureFixtures": 1,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -19737,8 +19737,8 @@
    "tournamentName": "Piauiense, Women",
    "categorySlug": "brazil",
    "categoryName": "Brazil",
-   "futureFixtures": 8,
-   "upcomingFixtures": 1,
+   "futureFixtures": 0,
+   "upcomingFixtures": 0,
    "liveFixtures": 0
   },
   {
@@ -19747,7 +19747,7 @@
    "tournamentName": "Potiguar, Women",
    "categorySlug": "brazil",
    "categoryName": "Brazil",
-   "futureFixtures": 0,
+   "futureFixtures": 3,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -19787,7 +19787,7 @@
    "tournamentName": "Mato-Grossense, Women",
    "categorySlug": "brazil",
    "categoryName": "Brazil",
-   "futureFixtures": 1,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -19817,7 +19817,7 @@
    "tournamentName": "Adran Premier, Women",
    "categorySlug": "wales",
    "categoryName": "Wales",
-   "futureFixtures": 3,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -19827,8 +19827,8 @@
    "tournamentName": "U20 Paraense",
    "categorySlug": "brazil",
    "categoryName": "Brazil",
-   "futureFixtures": 8,
-   "upcomingFixtures": 1,
+   "futureFixtures": 5,
+   "upcomingFixtures": 0,
    "liveFixtures": 0
   },
   {
@@ -19857,7 +19857,7 @@
    "tournamentName": "MFF League, Women",
    "categorySlug": "myanmar",
    "categoryName": "Myanmar",
-   "futureFixtures": 4,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -19867,7 +19867,7 @@
    "tournamentName": "Thai League 3",
    "categorySlug": "thailand",
    "categoryName": "Thailand",
-   "futureFixtures": 16,
+   "futureFixtures": 1,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -19897,7 +19897,7 @@
    "tournamentName": "Thai League 1, Women",
    "categorySlug": "thailand",
    "categoryName": "Thailand",
-   "futureFixtures": 1,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -19908,7 +19908,7 @@
    "categorySlug": "united-arab-emirates",
    "categoryName": "United Arab Emirates",
    "futureFixtures": 0,
-   "upcomingFixtures": 1,
+   "upcomingFixtures": 0,
    "liveFixtures": 0
   },
   {
@@ -19929,7 +19929,7 @@
    "categoryName": "United Arab Emirates",
    "futureFixtures": 0,
    "upcomingFixtures": 0,
-   "liveFixtures": 0
+   "liveFixtures": 4
   },
   {
    "tournamentId": 53718,
@@ -19957,7 +19957,7 @@
    "tournamentName": "U22 Premier League",
    "categorySlug": "hong-kong-china",
    "categoryName": "Hong Kong, China",
-   "futureFixtures": 0,
+   "futureFixtures": 2,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -19967,7 +19967,7 @@
    "tournamentName": "Division One",
    "categorySlug": "ghana",
    "categoryName": "Ghana",
-   "futureFixtures": 2,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -19997,7 +19997,7 @@
    "tournamentName": "U19 Liga MX",
    "categorySlug": "mexico",
    "categoryName": "Mexico",
-   "futureFixtures": 6,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -20007,7 +20007,7 @@
    "tournamentName": "U19 Liga MX, Women",
    "categorySlug": "mexico",
    "categoryName": "Mexico",
-   "futureFixtures": 5,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -20017,7 +20017,7 @@
    "tournamentName": "Second Division",
    "categorySlug": "united-arab-emirates",
    "categoryName": "United Arab Emirates",
-   "futureFixtures": 3,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -20027,7 +20027,7 @@
    "tournamentName": "SAFA Second Division",
    "categorySlug": "south-africa",
    "categoryName": "South Africa",
-   "futureFixtures": 13,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -20037,7 +20037,7 @@
    "tournamentName": "Paraibano, Women",
    "categorySlug": "brazil",
    "categoryName": "Brazil",
-   "futureFixtures": 2,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -20067,7 +20067,7 @@
    "tournamentName": "U20 Super League",
    "categorySlug": "indonesia",
    "categoryName": "Indonesia",
-   "futureFixtures": 9,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -20107,7 +20107,7 @@
    "tournamentName": "Pernambucano, Women",
    "categorySlug": "brazil",
    "categoryName": "Brazil",
-   "futureFixtures": 0,
+   "futureFixtures": 2,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -20117,6 +20117,86 @@
    "tournamentName": "National League",
    "categorySlug": "nigeria",
    "categoryName": "Nigeria",
+   "futureFixtures": 0,
+   "upcomingFixtures": 0,
+   "liveFixtures": 0
+  },
+  {
+   "tournamentId": 54002,
+   "tournamentSlug": "league-cup",
+   "tournamentName": "League Cup",
+   "categorySlug": "indonesia",
+   "categoryName": "Indonesia",
+   "futureFixtures": 24,
+   "upcomingFixtures": 0,
+   "liveFixtures": 0
+  },
+  {
+   "tournamentId": 54012,
+   "tournamentSlug": "acreano-women",
+   "tournamentName": "Acreano, Women",
+   "categorySlug": "brazil",
+   "categoryName": "Brazil",
+   "futureFixtures": 3,
+   "upcomingFixtures": 0,
+   "liveFixtures": 0
+  },
+  {
+   "tournamentId": 54014,
+   "tournamentSlug": "paraense-women",
+   "tournamentName": "Paraense, Women",
+   "categorySlug": "brazil",
+   "categoryName": "Brazil",
+   "futureFixtures": 0,
+   "upcomingFixtures": 1,
+   "liveFixtures": 0
+  },
+  {
+   "tournamentId": 54064,
+   "tournamentSlug": "2-liga-division-b-promotion-playoffs",
+   "tournamentName": "2. Liga, Division B, Promotion Playoffs",
+   "categorySlug": "russia",
+   "categoryName": "Russia",
+   "futureFixtures": 0,
+   "upcomingFixtures": 0,
+   "liveFixtures": 0
+  },
+  {
+   "tournamentId": 54132,
+   "tournamentSlug": "u21-development-league",
+   "tournamentName": "U21 Development League",
+   "categorySlug": "india",
+   "categoryName": "India",
+   "futureFixtures": 2,
+   "upcomingFixtures": 0,
+   "liveFixtures": 0
+  },
+  {
+   "tournamentId": 54162,
+   "tournamentSlug": "argentina-exhibition",
+   "tournamentName": "Argentina Exhibition",
+   "categorySlug": "soccerspecials",
+   "categoryName": "SoccerSpecials",
+   "futureFixtures": 0,
+   "upcomingFixtures": 0,
+   "liveFixtures": 0
+  },
+  {
+   "tournamentId": 54178,
+   "tournamentSlug": "qatar-uae-challenge-cup",
+   "tournamentName": "Qatar-UAE Challenge Cup",
+   "categorySlug": "international-clubs",
+   "categoryName": "International Clubs",
+   "futureFixtures": 0,
+   "upcomingFixtures": 0,
+   "liveFixtures": 0
+  },
+  {
+   "tournamentId": 54180,
+   "tournamentSlug": "qatar-uae-challenge-shield",
+   "tournamentName": "Qatar-UAE Challenge Shield",
+   "categorySlug": "international-clubs",
+   "categoryName": "International Clubs",
    "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
