@@ -1,6 +1,6 @@
 # BetLab — revue
 
-_Générée le 2026-12-01T10:45:22Z — simulation, aucun argent réel._
+_Générée le 2026-12-02T08:51:54Z — simulation, aucun argent réel._
 
 ## Stratégies
 
@@ -8,17 +8,17 @@ _Générée le 2026-12-01T10:45:22Z — simulation, aucun argent réel._
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
 | Valeur Pinnacle | 1000,00 € | 0,00 € | — | 0 (0) | — | — (0) | — | +0,0 % |
 | Valeur consensus | 1000,00 € | 0,00 € | — | 0 (0) | — | — (0) | — | +0,0 % |
-| Favoris prudents | 985,41 € | -14,59 € | -4,3 % | 39 (34) | 65 % | -6,8 % (35) | -8,2 | -4,1 % |
+| Favoris prudents | 973,69 € | -26,31 € | -7,0 % | 39 (38) | 63 % | -7,2 % (39) | -8,8 | -4,1 % |
 | Basket spécialiste | 1000,00 € | 0,00 € | — | 0 (0) | — | — (0) | — | +0,0 % |
 | Mouvement sharp | 1000,00 € | 0,00 € | — | 0 (0) | — | — (0) | — | +0,0 % |
-| Témoin | 1110,36 € | 110,36 € | +38,2 % | 35 (27) | 63 % | -8,6 % (29) | -8,0 | -2,6 % |
+| Témoin | 1065,96 € | 65,96 € | +19,8 % | 41 (31) | 55 % | -9,0 % (33) | -8,9 | -5,1 % |
 | Stats joueurs | 1000,00 € | 0,00 € | — | 0 (0) | — | — (0) | — | +0,0 % |
 
 ## Lecture
 
 - **Valeur Pinnacle** : 0 paris avec clôture — trop tôt pour conclure (objectif ≥ 200).
 - **Valeur consensus** : 0 paris avec clôture — trop tôt pour conclure (objectif ≥ 200).
-- **Favoris prudents** : CLV -6,8 % (z = -8,2) — paie la marge du bookmaker, pas d'avantage détectable.
+- **Favoris prudents** : CLV -7,2 % (z = -8,8) — paie la marge du bookmaker, pas d'avantage détectable.
 - **Basket spécialiste** : 0 paris avec clôture — trop tôt pour conclure (objectif ≥ 200).
 - **Mouvement sharp** : 0 paris avec clôture — trop tôt pour conclure (objectif ≥ 200).
 - **Stats joueurs** : 0 paris avec clôture — trop tôt pour conclure (objectif ≥ 200).
@@ -37,11 +37,11 @@ _Générée le 2026-12-01T10:45:22Z — simulation, aucun argent réel._
 - Athletic Bilbao – Real Sociedad San Sebastian → Real Sociedad San Sebastian @ 3.2 (control) : CLV -22,6 %
 - US Lecce – Genoa CFC → US Lecce @ 2.95 (control) : CLV -20,1 %
 - Villarreal CF – Espanyol Barcelona → Espanyol Barcelona @ 5.9 (control) : CLV -19,8 %
-- Levante UD – Atletico Madrid → Levante UD @ 4.5 (control) : CLV -15,0 %
+- Cleveland Cavaliers – Indiana Pacers → Cleveland Cavaliers @ 1.56 (favorites) : CLV -17,2 %
 
 ## Budget données
 
-- oddspapi : 7/250 ce mois (refus : 1)
+- oddspapi : 10/250 ce mois (refus : 1)
 - theoddsapi : 0/500 ce mois (refus : 0)
 
 ## Questions à se poser
