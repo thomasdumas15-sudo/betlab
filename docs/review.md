@@ -1,6 +1,6 @@
 # BetLab — revue
 
-_Générée le 2026-12-04T16:56:35Z — simulation, aucun argent réel._
+_Générée le 2026-12-04T23:52:01Z — simulation, aucun argent réel._
 
 ## Stratégies
 
@@ -8,28 +8,28 @@ _Générée le 2026-12-04T16:56:35Z — simulation, aucun argent réel._
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
 | Valeur Pinnacle | 1000,00 € | 0,00 € | — | 0 (0) | — | — (0) | — | +0,0 % |
 | Valeur consensus | 1000,00 € | 0,00 € | — | 0 (0) | — | — (0) | — | +0,0 % |
-| Favoris prudents | 973,69 € | -26,31 € | -7,0 % | 40 (38) | 63 % | -7,2 % (39) | -8,8 | -4,1 % |
+| Favoris prudents | 977,39 € | -22,61 € | -5,8 % | 40 (39) | 64 % | -7,1 % (40) | -8,7 | -4,1 % |
 | Basket spécialiste | 1000,00 € | 0,00 € | — | 0 (0) | — | — (0) | — | +0,0 % |
 | Mouvement sharp | 1000,00 € | 0,00 € | — | 0 (0) | — | — (0) | — | +0,0 % |
-| Témoin | 1047,52 € | 47,52 € | +13,0 % | 42 (34) | 53 % | -9,9 % (39) | -9,5 | -6,7 % |
+| Témoin | 1037,04 € | 37,04 € | +9,8 % | 42 (35) | 51 % | -9,4 % (40) | -8,5 | -7,7 % |
 | Stats joueurs | 1000,00 € | 0,00 € | — | 0 (0) | — | — (0) | — | +0,0 % |
 
 ## Lecture
 
 - **Valeur Pinnacle** : 0 paris avec clôture — trop tôt pour conclure (objectif ≥ 200).
 - **Valeur consensus** : 0 paris avec clôture — trop tôt pour conclure (objectif ≥ 200).
-- **Favoris prudents** : CLV -7,2 % (z = -8,8) — paie la marge du bookmaker, pas d'avantage détectable.
+- **Favoris prudents** : CLV -7,1 % (z = -8,7) — paie la marge du bookmaker, pas d'avantage détectable.
 - **Basket spécialiste** : 0 paris avec clôture — trop tôt pour conclure (objectif ≥ 200).
 - **Mouvement sharp** : 0 paris avec clôture — trop tôt pour conclure (objectif ≥ 200).
 - **Stats joueurs** : 0 paris avec clôture — trop tôt pour conclure (objectif ≥ 200).
 
 ## Meilleurs CLV récents
 
+- Bologna FC – AS Roma → Nul @ 3.9 (control) : CLV +7,9 %
 - Indiana Pacers – Philadelphia 76ers → Philadelphia 76ers @ 1.5 (favorites) : CLV +5,8 %
 - Dallas Mavericks – Oklahoma City Thunder → Dallas Mavericks @ 2.65 (control) : CLV +0,0 %
+- Toulouse FC – Paris Saint-Germain → Paris Saint-Germain @ 1.38 (favorites) : CLV -0,8 %
 - Indiana Pacers – Brooklyn Nets → Brooklyn Nets @ 2.35 (control) : CLV -1,7 %
-- Detroit Pistons – Charlotte Hornets → Detroit Pistons @ 1.38 (favorites) : CLV -2,0 %
-- Sassuolo Calcio – Lazio Rome → Lazio Rome @ 2.0 (control) : CLV -2,3 %
 
 ## Pires CLV récents
 
