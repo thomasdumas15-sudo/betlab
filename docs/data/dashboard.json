@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T11:22:10Z",
+ "generated_at": "2026-12-04T07:51:01Z",
  "bankroll_start": 1000.0,
  "bet_bookmaker": "Winamax",
  "reference_bookmaker": "Pinnacle",
@@ -383,11 +383,11 @@
    "staked": 365.4,
    "exposure": 42.46,
    "max_drawdown": -0.0674,
-   "clv": -0.094,
-   "clv_n": 36,
-   "clv_se": 0.0101,
-   "clv_z": -9.32,
-   "clv_book": -0.0082,
+   "clv": -0.0987,
+   "clv_n": 39,
+   "clv_se": 0.0104,
+   "clv_z": -9.5,
+   "clv_book": -0.0167,
    "by_sport": {
     "nba": {
      "n": 23,
@@ -611,12 +611,12 @@
  },
  "upcoming_events": {
   "nba": 9,
-  "euroleague": 10,
-  "premier_league": 21,
+  "euroleague": 3,
   "bundesliga": 18,
   "serie_a": 20,
   "ligue1": 18,
-  "laliga": 20
+  "laliga": 20,
+  "premier_league": 20
  },
  "events_tracked": 427,
  "bets_total": 82,
@@ -625,8 +625,8 @@
    "quota": 250,
    "used": 12,
    "remaining": 238,
-   "used_today": 2,
-   "daily_allowance": 7.3,
+   "used_today": 0,
+   "daily_allowance": 7.6,
    "reserve": 25,
    "denied": 1
   },
@@ -635,7 +635,7 @@
    "used": 0,
    "remaining": 500,
    "used_today": 0,
-   "daily_allowance": 14.5,
+   "daily_allowance": 15.0,
    "reserve": 80,
    "denied": 0
   }
@@ -763,23 +763,23 @@
    }
   ]
  },
- "last_run": "2026-12-03T11:22:10Z",
+ "last_run": "2026-12-04T07:51:01Z",
  "run": {
   "collect": {
    "slots": [
     {
-     "slot": "football:midi",
-     "events": 97,
-     "rows": 990,
-     "ok": true
+     "slot": "tennis:matin",
+     "events": 0,
+     "rows": 0,
+     "ok": false
     }
    ],
-   "events": 97,
-   "rows": 990
+   "events": 0,
+   "rows": 0
   },
   "closing": 3,
-  "settled": 3,
-  "placed": 2,
+  "settled": 0,
+  "placed": 0,
   "errors": []
  },
  "recent_bets": [
@@ -855,9 +855,9 @@
    "status": "open",
    "result": null,
    "pnl": null,
-   "clv": null,
-   "clv_book": null,
-   "closing_odds": null,
+   "clv": -0.1392,
+   "clv_book": -0.1034,
+   "closing_odds": 1.45,
    "note": "tirage au sort",
    "market": "h2h",
    "line": null,
@@ -883,9 +883,9 @@
    "status": "open",
    "result": null,
    "pnl": null,
-   "clv": null,
-   "clv_book": null,
-   "closing_odds": null,
+   "clv": -0.2656,
+   "clv_book": -0.2405,
+   "closing_odds": 3.95,
    "note": "tirage au sort",
    "market": "h2h",
    "line": null,
@@ -911,9 +911,9 @@
    "status": "open",
    "result": null,
    "pnl": null,
-   "clv": null,
-   "clv_book": null,
-   "closing_odds": null,
+   "clv": -0.0607,
+   "clv_book": -0.0326,
+   "closing_odds": 1.84,
    "note": "tirage au sort",
    "market": "h2h",
    "line": null,

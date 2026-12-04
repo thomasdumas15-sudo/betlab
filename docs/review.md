@@ -1,6 +1,6 @@
 # BetLab — revue
 
-_Générée le 2026-12-03T11:22:10Z — simulation, aucun argent réel._
+_Générée le 2026-12-04T07:51:01Z — simulation, aucun argent réel._
 
 ## Stratégies
 
@@ -11,7 +11,7 @@ _Générée le 2026-12-03T11:22:10Z — simulation, aucun argent réel._
 | Favoris prudents | 973,69 € | -26,31 € | -7,0 % | 40 (38) | 63 % | -7,2 % (39) | -8,8 | -4,1 % |
 | Basket spécialiste | 1000,00 € | 0,00 € | — | 0 (0) | — | — (0) | — | +0,0 % |
 | Mouvement sharp | 1000,00 € | 0,00 € | — | 0 (0) | — | — (0) | — | +0,0 % |
-| Témoin | 1047,52 € | 47,52 € | +13,0 % | 42 (34) | 53 % | -9,4 % (36) | -9,3 | -6,7 % |
+| Témoin | 1047,52 € | 47,52 € | +13,0 % | 42 (34) | 53 % | -9,9 % (39) | -9,5 | -6,7 % |
 | Stats joueurs | 1000,00 € | 0,00 € | — | 0 (0) | — | — (0) | — | +0,0 % |
 
 ## Lecture
@@ -33,11 +33,11 @@ _Générée le 2026-12-03T11:22:10Z — simulation, aucun argent réel._
 
 ## Pires CLV récents
 
+- Real Madrid – FC Barcelona → FC Barcelona @ 3.0 (control) : CLV -26,6 %
 - LA Clippers – Los Angeles Lakers → Los Angeles Lakers @ 1.5 (favorites) : CLV -25,4 %
 - Detroit Pistons – Memphis Grizzlies → Detroit Pistons @ 1.27 (control) : CLV -23,4 %
 - Athletic Bilbao – Real Sociedad San Sebastian → Real Sociedad San Sebastian @ 3.2 (control) : CLV -22,6 %
 - US Lecce – Genoa CFC → US Lecce @ 2.95 (control) : CLV -20,1 %
-- Villarreal CF – Espanyol Barcelona → Espanyol Barcelona @ 5.9 (control) : CLV -19,8 %
 
 ## Budget données
 

@@ -2984,11 +2984,14 @@
   "pnl": null,
   "settled_at": null,
   "result": null,
-  "closing_odds": null,
-  "closing_ref": null,
-  "clv": null,
-  "clv_book": null,
-  "closing_source": null
+  "closing_odds": 1.45,
+  "closing_ref": {
+   "home": 1.454,
+   "away": 2.85
+  },
+  "clv": -0.1392,
+  "clv_book": -0.1034,
+  "closing_source": "oddspapi_history"
  },
  {
   "id": "d87fa7a0c202",
@@ -3017,11 +3020,14 @@
   "pnl": null,
   "settled_at": null,
   "result": null,
-  "closing_odds": null,
-  "closing_ref": null,
-  "clv": null,
-  "clv_book": null,
-  "closing_source": null
+  "closing_odds": 3.95,
+  "closing_ref": {
+   "home": 1.274,
+   "away": 3.93
+  },
+  "clv": -0.2656,
+  "clv_book": -0.2405,
+  "closing_source": "oddspapi_history"
  },
  {
   "id": "e322b969f2cd",
@@ -3050,11 +3056,14 @@
   "pnl": null,
   "settled_at": null,
   "result": null,
-  "closing_odds": null,
-  "closing_ref": null,
-  "clv": null,
-  "clv_book": null,
-  "closing_source": null
+  "closing_odds": 1.84,
+  "closing_ref": {
+   "home": 2.04,
+   "away": 1.826
+  },
+  "clv": -0.0607,
+  "clv_book": -0.0326,
+  "closing_source": "oddspapi_history"
  },
  {
   "id": "95caca106b80",
