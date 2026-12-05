@@ -1,6 +1,6 @@
 # BetLab — revue
 
-_Générée le 2026-12-05T07:32:10Z — simulation, aucun argent réel._
+_Générée le 2026-12-05T17:07:34Z — simulation, aucun argent réel._
 
 ## Stratégies
 
@@ -41,7 +41,7 @@ _Générée le 2026-12-05T07:32:10Z — simulation, aucun argent réel._
 
 ## Budget données
 
-- oddspapi : 12/250 ce mois (refus : 1)
+- oddspapi : 16/250 ce mois (refus : 1)
 - theoddsapi : 0/500 ce mois (refus : 0)
 
 ## Questions à se poser

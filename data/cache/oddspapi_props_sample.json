@@ -1,43 +1,295 @@
 {
- "fetched_at": "2026-12-02T08:51:19Z",
+ "fetched_at": "2026-12-05T17:05:41Z",
  "data": {
   "pinnacle": {
-   "marketId": "111718",
+   "marketId": "15118",
    "raw": {
-    "bookmakerMarketId": "1641144158/6692826031/1641535046",
+    "bookmakerMarketId": "1641364796/6700448818/1641737944",
     "marketActive": true,
     "outcomes": {
-     "111719": {
+     "15119": {
       "players": {
-       "1141196": {
+       "266577": {
         "active": true,
         "betslip": null,
-        "bookmakerOutcomeId": "1641535048",
+        "bookmakerOutcomeId": "1641738003",
         "bookmakerChangedAt": null,
-        "changedAt": "2026-12-02T06:20:09.967Z",
-        "limit": 187.0,
-        "playerName": "Tatum, Jayson",
-        "price": 2.0,
-        "priceAmerican": "100",
-        "priceFractional": "1/1",
+        "changedAt": "2026-12-05T05:43:26.969Z",
+        "limit": 302.0,
+        "playerName": "Arvidsson, Viktor",
+        "price": 1.413,
+        "priceAmerican": "-242",
+        "priceFractional": "19/46",
+        "mainLine": false,
+        "exchangeMeta": null
+       },
+       "983633": {
+        "active": true,
+        "betslip": null,
+        "bookmakerOutcomeId": "1641737823",
+        "bookmakerChangedAt": null,
+        "changedAt": "2026-12-05T06:14:40.545Z",
+        "limit": 201.0,
+        "playerName": "McAvoy, Charlie",
+        "price": 1.621,
+        "priceAmerican": "-161",
+        "priceFractional": "59/95",
+        "mainLine": false,
+        "exchangeMeta": null
+       },
+       "1598328": {
+        "active": true,
+        "betslip": null,
+        "bookmakerOutcomeId": "1641737976",
+        "bookmakerChangedAt": null,
+        "changedAt": "2026-12-05T05:43:26.969Z",
+        "limit": 217.0,
+        "playerName": "Seider, Moritz",
+        "price": 1.574,
+        "priceAmerican": "-174",
+        "priceFractional": "31/54",
+        "mainLine": false,
+        "exchangeMeta": null
+       },
+       "2067113": {
+        "active": true,
+        "betslip": null,
+        "bookmakerOutcomeId": "1641737871",
+        "bookmakerChangedAt": null,
+        "changedAt": "2026-12-05T05:43:26.969Z",
+        "limit": 210.0,
+        "playerName": "Peterka, JJ",
+        "price": 1.595,
+        "priceAmerican": "-168",
+        "priceFractional": "47/79",
+        "mainLine": false,
+        "exchangeMeta": null
+       },
+       "2520555": {
+        "active": true,
+        "betslip": null,
+        "bookmakerOutcomeId": "1641737847",
+        "bookmakerChangedAt": null,
+        "changedAt": "2026-12-05T06:15:12.764Z",
+        "limit": 285.0,
+        "playerName": "Finnie, Emmitt",
+        "price": 1.438,
+        "priceAmerican": "-228",
+        "priceFractional": "39/89",
+        "mainLine": false,
+        "exchangeMeta": null
+       },
+       "983761": {
+        "active": true,
+        "betslip": null,
+        "bookmakerOutcomeId": "1641737805",
+        "bookmakerChangedAt": null,
+        "changedAt": "2026-12-05T05:27:16.882Z",
+        "limit": 280.0,
+        "playerName": "DeBrincat, Alex",
+        "price": 1.446,
+        "priceAmerican": "-224",
+        "priceFractional": "33/74",
+        "mainLine": false,
+        "exchangeMeta": null
+       },
+       "1117775": {
+        "active": true,
+        "betslip": null,
+        "bookmakerOutcomeId": "1641737946",
+        "bookmakerChangedAt": null,
+        "changedAt": "2026-12-05T06:15:19.232Z",
+        "limit": 289.0,
+        "playerName": "Geekie, Morgan",
+        "price": 1.432,
+        "priceAmerican": "-231",
+        "priceFractional": "35/81",
+        "mainLine": false,
+        "exchangeMeta": null
+       },
+       "350310": {
+        "active": true,
+        "betslip": null,
+        "bookmakerOutcomeId": "1641737985",
+        "bookmakerChangedAt": null,
+        "changedAt": "2026-12-05T05:43:26.969Z",
+        "limit": 190.0,
+        "playerName": "Zacha, Pavel",
+        "price": 1.657,
+        "priceAmerican": "-152",
+        "priceFractional": "23/35",
+        "mainLine": false,
+        "exchangeMeta": null
+       },
+       "821600": {
+        "active": true,
+        "betslip": null,
+        "bookmakerOutcomeId": "1641737814",
+        "bookmakerChangedAt": null,
+        "changedAt": "2026-12-05T05:27:16.882Z",
+        "limit": 330.0,
+        "playerName": "Copp, Andrew",
+        "price": 1.378,
+        "priceAmerican": "-265",
+        "priceFractional": "31/82",
+        "mainLine": false,
+        "exchangeMeta": null
+       },
+       "1590860": {
+        "active": true,
+        "betslip": null,
+        "bookmakerOutcomeId": "1641737910",
+        "bookmakerChangedAt": null,
+        "changedAt": "2026-12-05T05:43:26.969Z",
+        "limit": 203.0,
+        "playerName": "Raymond, Lucas",
+        "price": 1.613,
+        "priceAmerican": "-163",
+        "priceFractional": "19/31",
         "mainLine": false,
         "exchangeMeta": null
        }
       }
      },
-     "111718": {
+     "15118": {
       "players": {
-       "1141196": {
+       "1117775": {
         "active": true,
         "betslip": null,
-        "bookmakerOutcomeId": "1641535047",
+        "bookmakerOutcomeId": "1641737945",
         "bookmakerChangedAt": null,
-        "changedAt": "2026-12-02T06:20:09.967Z",
-        "limit": 249.0,
-        "playerName": "Tatum, Jayson",
-        "price": 1.751,
-        "priceAmerican": "-133",
-        "priceFractional": "3/4",
+        "changedAt": "2026-12-05T06:15:19.232Z",
+        "limit": 125.0,
+        "playerName": "Geekie, Morgan",
+        "price": 2.69,
+        "priceAmerican": "169",
+        "priceFractional": "169/100",
+        "mainLine": false,
+        "exchangeMeta": null
+       },
+       "1590860": {
+        "active": true,
+        "betslip": null,
+        "bookmakerOutcomeId": "1641737909",
+        "bookmakerChangedAt": null,
+        "changedAt": "2026-12-05T05:43:26.969Z",
+        "limit": 125.0,
+        "playerName": "Raymond, Lucas",
+        "price": 2.22,
+        "priceAmerican": "122",
+        "priceFractional": "61/50",
+        "mainLine": false,
+        "exchangeMeta": null
+       },
+       "983633": {
+        "active": true,
+        "betslip": null,
+        "bookmakerOutcomeId": "1641737822",
+        "bookmakerChangedAt": null,
+        "changedAt": "2026-12-05T06:14:40.545Z",
+        "limit": 125.0,
+        "playerName": "McAvoy, Charlie",
+        "price": 2.21,
+        "priceAmerican": "121",
+        "priceFractional": "121/100",
+        "mainLine": false,
+        "exchangeMeta": null
+       },
+       "983761": {
+        "active": true,
+        "betslip": null,
+        "bookmakerOutcomeId": "1641737804",
+        "bookmakerChangedAt": null,
+        "changedAt": "2026-12-05T05:27:16.882Z",
+        "limit": 125.0,
+        "playerName": "DeBrincat, Alex",
+        "price": 2.64,
+        "priceAmerican": "164",
+        "priceFractional": "41/25",
+        "mainLine": false,
+        "exchangeMeta": null
+       },
+       "350310": {
+        "active": true,
+        "betslip": null,
+        "bookmakerOutcomeId": "1641737984",
+        "bookmakerChangedAt": null,
+        "changedAt": "2026-12-05T05:43:26.969Z",
+        "limit": 125.0,
+        "playerName": "Zacha, Pavel",
+        "price": 2.14,
+        "priceAmerican": "114",
+        "priceFractional": "57/50",
+        "mainLine": false,
+        "exchangeMeta": null
+       },
+       "1598328": {
+        "active": true,
+        "betslip": null,
+        "bookmakerOutcomeId": "1641737975",
+        "bookmakerChangedAt": null,
+        "changedAt": "2026-12-05T05:43:26.969Z",
+        "limit": 125.0,
+        "playerName": "Seider, Moritz",
+        "price": 2.3,
+        "priceAmerican": "130",
+        "priceFractional": "13/10",
+        "mainLine": false,
+        "exchangeMeta": null
+       },
+       "2067113": {
+        "active": true,
+        "betslip": null,
+        "bookmakerOutcomeId": "1641737870",
+        "bookmakerChangedAt": null,
+        "changedAt": "2026-12-05T05:43:26.969Z",
+        "limit": 125.0,
+        "playerName": "Peterka, JJ",
+        "price": 2.26,
+        "priceAmerican": "126",
+        "priceFractional": "63/50",
+        "mainLine": false,
+        "exchangeMeta": null
+       },
+       "266577": {
+        "active": true,
+        "betslip": null,
+        "bookmakerOutcomeId": "1641738002",
+        "bookmakerChangedAt": null,
+        "changedAt": "2026-12-05T05:43:26.969Z",
+        "limit": 125.0,
+        "playerName": "Arvidsson, Viktor",
+        "price": 2.76,
+        "priceAmerican": "176",
+        "priceFractional": "44/25",
+        "mainLine": false,
+        "exchangeMeta": null
+       },
+       "821600": {
+        "active": true,
+        "betslip": null,
+        "bookmakerOutcomeId": "1641737813",
+        "bookmakerChangedAt": null,
+        "changedAt": "2026-12-05T05:27:16.882Z",
+        "limit": 125.0,
+        "playerName": "Copp, Andrew",
+        "price": 2.9,
+        "priceAmerican": "190",
+        "priceFractional": "19/10",
+        "mainLine": false,
+        "exchangeMeta": null
+       },
+       "2520555": {
+        "active": true,
+        "betslip": null,
+        "bookmakerOutcomeId": "1641737846",
+        "bookmakerChangedAt": null,
+        "changedAt": "2026-12-05T06:15:12.764Z",
+        "limit": 125.0,
+        "playerName": "Finnie, Emmitt",
+        "price": 2.67,
+        "priceAmerican": "167",
+        "priceFractional": "167/100",
         "mainLine": false,
         "exchangeMeta": null
        }
@@ -46,79 +298,19 @@
     }
    },
    "parsed": {
-    "ts": "2026-12-02T08:51:12Z",
-    "event_id": "op:id1100013273719832",
+    "ts": "2026-12-05T17:05:33Z",
+    "event_id": "op:id1500023472909784",
     "provider": "oddspapi",
     "book": "pinnacle",
-    "market": "prop:points:1141196:24.5",
-    "line": 24.5,
+    "market": "prop:assists:266577:0.5",
+    "line": 0.5,
     "prices": {
-     "under": 2.0,
-     "over": 1.751
+     "under": 1.413,
+     "over": 2.76
     },
-    "player": "Jayson Tatum",
-    "player_id": "1141196",
-    "stat": "points"
-   }
-  },
-  "winamax": {
-   "marketId": "111798",
-   "raw": {
-    "bookmakerMarketId": "756713224",
-    "marketActive": true,
-    "outcomes": {
-     "111798": {
-      "players": {
-       "1307780": {
-        "active": true,
-        "betslip": null,
-        "bookmakerOutcomeId": "2341355463",
-        "bookmakerChangedAt": null,
-        "changedAt": "2026-12-02T08:33:28.359Z",
-        "limit": null,
-        "playerName": "Alexander-Walker, Nickeil",
-        "price": 1.82,
-        "priceAmerican": "-122",
-        "priceFractional": "41/50",
-        "mainLine": false,
-        "exchangeMeta": null
-       }
-      }
-     },
-     "111799": {
-      "players": {
-       "1307780": {
-        "active": true,
-        "betslip": null,
-        "bookmakerOutcomeId": "2341355464",
-        "bookmakerChangedAt": null,
-        "changedAt": "2026-12-02T08:33:28.359Z",
-        "limit": null,
-        "playerName": "Alexander-Walker, Nickeil",
-        "price": 1.64,
-        "priceAmerican": "-156",
-        "priceFractional": "16/25",
-        "mainLine": false,
-        "exchangeMeta": null
-       }
-      }
-     }
-    }
-   },
-   "parsed": {
-    "ts": "2026-12-02T08:51:12Z",
-    "event_id": "op:id1100013273719846",
-    "provider": "oddspapi",
-    "book": "winamax",
-    "market": "prop:threes:1307780:3.5",
-    "line": 3.5,
-    "prices": {
-     "over": 1.82,
-     "under": 1.64
-    },
-    "player": "Nickeil Alexander-Walker",
-    "player_id": "1307780",
-    "stat": "threes"
+    "player": "Viktor Arvidsson",
+    "player_id": "266577",
+    "stat": "assists"
    }
   }
  }

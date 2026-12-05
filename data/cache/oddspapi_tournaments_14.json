@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-10-26T20:33:54Z",
+ "fetched_at": "2026-12-05T17:05:33Z",
  "data": [
   {
    "tournamentId": 31,
@@ -7,7 +7,7 @@
    "tournamentName": "NFL",
    "categorySlug": "usa",
    "categoryName": "USA",
-   "futureFixtures": 178,
+   "futureFixtures": 109,
    "upcomingFixtures": 1,
    "liveFixtures": 0
   },
@@ -37,7 +37,7 @@
    "tournamentName": "CFL",
    "categorySlug": "canada",
    "categoryName": "Canada",
-   "futureFixtures": 4,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -127,7 +127,7 @@
    "tournamentName": "NCAA Division I, FBS Post Season",
    "categorySlug": "usa",
    "categoryName": "USA",
-   "futureFixtures": 0,
+   "futureFixtures": 48,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -137,7 +137,7 @@
    "tournamentName": "NCAA Division I, FCS National Championship",
    "categorySlug": "usa",
    "categoryName": "USA",
-   "futureFixtures": 0,
+   "futureFixtures": 6,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -147,7 +147,7 @@
    "tournamentName": "NCAA Division II National Championship",
    "categorySlug": "usa",
    "categoryName": "USA",
-   "futureFixtures": 0,
+   "futureFixtures": 8,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -157,7 +157,7 @@
    "tournamentName": "NCAA Division III National Championship",
    "categorySlug": "usa",
    "categoryName": "USA",
-   "futureFixtures": 0,
+   "futureFixtures": 16,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -177,8 +177,8 @@
    "tournamentName": "NCAA, Regular Season",
    "categorySlug": "usa",
    "categoryName": "USA",
-   "futureFixtures": 1436,
-   "upcomingFixtures": 4,
+   "futureFixtures": 74,
+   "upcomingFixtures": 0,
    "liveFixtures": 0
   },
   {
