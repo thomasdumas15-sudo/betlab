@@ -9879,5 +9879,107 @@
   },
   "status": "scheduled",
   "names_resolved": true
+ },
+ "op:id1500023472909802": {
+  "id": "op:id1500023472909802",
+  "sport": "nhl",
+  "kind": "ice_hockey",
+  "home": "Pittsburgh Penguins",
+  "away": "San Jose Sharks",
+  "start": "2026-12-06T20:00:00Z",
+  "ids": {
+   "oddspapi": "id1500023472909802",
+   "oddspapi_p1": "3697",
+   "oddspapi_p2": "3696",
+   "oddspapi_tournament": 234,
+   "oddspapi_sport_id": 15
+  },
+  "status": "scheduled",
+  "names_resolved": true
+ },
+ "op:id1500023472909804": {
+  "id": "op:id1500023472909804",
+  "sport": "nhl",
+  "kind": "ice_hockey",
+  "home": "St. Louis Blues",
+  "away": "Nashville Predators",
+  "start": "2026-12-06T22:00:00Z",
+  "ids": {
+   "oddspapi": "id1500023472909804",
+   "oddspapi_p1": "3695",
+   "oddspapi_p2": "3705",
+   "oddspapi_tournament": 234,
+   "oddspapi_sport_id": 15
+  },
+  "status": "scheduled",
+  "names_resolved": true
+ },
+ "op:id1500023472909794": {
+  "id": "op:id1500023472909794",
+  "sport": "nhl",
+  "kind": "ice_hockey",
+  "home": "Montreal Canadiens",
+  "away": "Ottawa Senators",
+  "start": "2026-12-07T00:00:00Z",
+  "ids": {
+   "oddspapi": "id1500023472909794",
+   "oddspapi_p1": "3690",
+   "oddspapi_p2": "3700",
+   "oddspapi_tournament": 234,
+   "oddspapi_sport_id": 15
+  },
+  "status": "scheduled",
+  "names_resolved": true
+ },
+ "op:id1500023472909796": {
+  "id": "op:id1500023472909796",
+  "sport": "nhl",
+  "kind": "ice_hockey",
+  "home": "Chicago Blackhawks",
+  "away": "Edmonton Oilers",
+  "start": "2026-12-07T00:00:00Z",
+  "ids": {
+   "oddspapi": "id1500023472909796",
+   "oddspapi_p1": "3681",
+   "oddspapi_p2": "3686",
+   "oddspapi_tournament": 234,
+   "oddspapi_sport_id": 15
+  },
+  "status": "scheduled",
+  "names_resolved": true
+ },
+ "op:id1500023472909798": {
+  "id": "op:id1500023472909798",
+  "sport": "nhl",
+  "kind": "ice_hockey",
+  "home": "Anaheim Ducks",
+  "away": "Winnipeg Jets",
+  "start": "2026-12-07T01:00:00Z",
+  "ids": {
+   "oddspapi": "id1500023472909798",
+   "oddspapi_p1": "3675",
+   "oddspapi_p2": "3676",
+   "oddspapi_tournament": 234,
+   "oddspapi_sport_id": 15
+  },
+  "status": "scheduled",
+  "names_resolved": true
+ },
+ "op:id1500023472909800": {
+  "id": "op:id1500023472909800",
+  "sport": "nhl",
+  "kind": "ice_hockey",
+  "home": "Seattle Kraken",
+  "away": "Buffalo Sabres",
+  "start": "2026-12-07T01:00:00Z",
+  "ids": {
+   "oddspapi": "id1500023472909800",
+   "oddspapi_p1": "794340",
+   "oddspapi_p2": "3678",
+   "oddspapi_tournament": 234,
+   "oddspapi_sport_id": 15
+  },
+  "status": "scheduled",
+  "names_resolved": true
  }
 }
