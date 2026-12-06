@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-02T08:51:20Z",
+ "fetched_at": "2026-12-06T07:18:19Z",
  "data": [
   {
    "tournamentId": 591,
@@ -102257,6 +102257,46 @@
    "tournamentName": "UTR PTT Fort Worth Women 01",
    "categorySlug": "utr-women",
    "categoryName": "UTR Women",
+   "futureFixtures": 0,
+   "upcomingFixtures": 0,
+   "liveFixtures": 0
+  },
+  {
+   "tournamentId": 54360,
+   "tournamentSlug": "utr-ptt-carvoeiro-women-11",
+   "tournamentName": "UTR PTT Carvoeiro Women 11",
+   "categorySlug": "utr-women",
+   "categoryName": "UTR Women",
+   "futureFixtures": 0,
+   "upcomingFixtures": 0,
+   "liveFixtures": 0
+  },
+  {
+   "tournamentId": 54362,
+   "tournamentSlug": "utr-ptt-nashville-women-02",
+   "tournamentName": "UTR PTT Nashville Women 02",
+   "categorySlug": "utr-women",
+   "categoryName": "UTR Women",
+   "futureFixtures": 0,
+   "upcomingFixtures": 0,
+   "liveFixtures": 0
+  },
+  {
+   "tournamentId": 54366,
+   "tournamentSlug": "srl-fall-invitational-kawasaki-jpn",
+   "tournamentName": "SRL Fall Invitational Kawasaki, JPN",
+   "categorySlug": "simulated-reality",
+   "categoryName": "Simulated Reality",
+   "futureFixtures": 0,
+   "upcomingFixtures": 0,
+   "liveFixtures": 0
+  },
+  {
+   "tournamentId": 54368,
+   "tournamentSlug": "srl-fall-invitational-timisoara-rom-women",
+   "tournamentName": "SRL Fall Invitational Timisoara, ROM, Women",
+   "categorySlug": "simulated-reality-women",
+   "categoryName": "Simulated Reality Women",
    "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
