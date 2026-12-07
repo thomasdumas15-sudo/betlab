@@ -2980,10 +2980,10 @@
   "quote_ts": "2026-12-02T08:51:12Z",
   "ref_prices": null,
   "note": "tirage au sort",
-  "status": "open",
-  "pnl": null,
-  "settled_at": null,
-  "result": null,
+  "status": "lost",
+  "pnl": -10.66,
+  "settled_at": "2026-12-07T21:46:06Z",
+  "result": "perdu",
   "closing_odds": 1.45,
   "closing_ref": {
    "home": 1.454,
@@ -2991,7 +2991,8 @@
   },
   "clv": -0.1392,
   "clv_book": -0.1034,
-  "closing_source": "oddspapi_history"
+  "closing_source": "oddspapi_history",
+  "bankroll_after": 1005.06
  },
  {
   "id": "d87fa7a0c202",
@@ -3016,10 +3017,10 @@
   "quote_ts": "2026-12-02T08:51:12Z",
   "ref_prices": null,
   "note": "tirage au sort",
-  "status": "open",
-  "pnl": null,
-  "settled_at": null,
-  "result": null,
+  "status": "lost",
+  "pnl": -10.66,
+  "settled_at": "2026-12-07T21:46:04Z",
+  "result": "perdu",
   "closing_odds": 3.95,
   "closing_ref": {
    "home": 1.274,
@@ -3027,7 +3028,8 @@
   },
   "clv": -0.2656,
   "clv_book": -0.2405,
-  "closing_source": "oddspapi_history"
+  "closing_source": "oddspapi_history",
+  "bankroll_after": 1015.72
  },
  {
   "id": "e322b969f2cd",
@@ -3052,10 +3054,10 @@
   "quote_ts": "2026-12-02T08:51:12Z",
   "ref_prices": null,
   "note": "tirage au sort",
-  "status": "open",
-  "pnl": null,
-  "settled_at": null,
-  "result": null,
+  "status": "lost",
+  "pnl": -10.66,
+  "settled_at": "2026-12-07T21:45:57Z",
+  "result": "perdu",
   "closing_odds": 1.84,
   "closing_ref": {
    "home": 2.04,
@@ -3063,7 +3065,8 @@
   },
   "clv": -0.0607,
   "clv_book": -0.0326,
-  "closing_source": "oddspapi_history"
+  "closing_source": "oddspapi_history",
+  "bankroll_after": 1026.38
  },
  {
   "id": "95caca106b80",
@@ -3262,5 +3265,77 @@
   "clv_book": 0.0299,
   "closing_source": "oddspapi_history",
   "bankroll_after": 977.39
+ },
+ {
+  "id": "7f51ba803ca2",
+  "strategy": "favorites",
+  "event_id": "op:id1100013277265456",
+  "sport": "nba",
+  "match": "Toronto Raptors – Charlotte Hornets",
+  "start": "2026-12-08T00:30:00Z",
+  "market": "h2h",
+  "line": null,
+  "player": null,
+  "stat": null,
+  "selection": "home",
+  "selection_name": "Toronto Raptors",
+  "book": "winamax",
+  "odds": 1.36,
+  "fair_prob": 0.687,
+  "edge": -0.0657,
+  "stake": 9.77,
+  "bankroll_before": 977.39,
+  "placed_at": "2026-12-07T21:46:06Z",
+  "quote_ts": "2026-12-07T21:45:50Z",
+  "ref_prices": {
+   "away": 3.09,
+   "home": 1.408
+  },
+  "note": "favori p=0.687",
+  "status": "open",
+  "pnl": null,
+  "settled_at": null,
+  "result": null,
+  "closing_odds": null,
+  "closing_ref": null,
+  "clv": null,
+  "clv_book": null,
+  "closing_source": null
+ },
+ {
+  "id": "fcef404ef572",
+  "strategy": "favorites",
+  "event_id": "op:id1100013277536118",
+  "sport": "nba",
+  "match": "Atlanta Hawks – Boston Celtics",
+  "start": "2026-12-09T00:00:00Z",
+  "market": "h2h",
+  "line": null,
+  "player": null,
+  "stat": null,
+  "selection": "away",
+  "selection_name": "Boston Celtics",
+  "book": "winamax",
+  "odds": 1.47,
+  "fair_prob": 0.6076,
+  "edge": -0.1068,
+  "stake": 9.77,
+  "bankroll_before": 977.39,
+  "placed_at": "2026-12-07T21:46:06Z",
+  "quote_ts": "2026-12-07T21:45:50Z",
+  "ref_prices": {
+   "away": 1.595,
+   "home": 2.47
+  },
+  "note": "favori p=0.608",
+  "status": "open",
+  "pnl": null,
+  "settled_at": null,
+  "result": null,
+  "closing_odds": null,
+  "closing_ref": null,
+  "clv": null,
+  "clv_book": null,
+  "closing_source": null
  }
 ]
