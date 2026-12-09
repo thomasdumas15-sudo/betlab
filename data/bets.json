@@ -3332,14 +3332,18 @@
    "home": 2.47
   },
   "note": "favori p=0.608",
-  "status": "open",
-  "pnl": null,
-  "settled_at": null,
-  "result": null,
-  "closing_odds": null,
-  "closing_ref": null,
-  "clv": null,
-  "clv_book": null,
-  "closing_source": null
+  "status": "won",
+  "pnl": 4.59,
+  "settled_at": "2026-12-09T05:35:56Z",
+  "result": "gagné",
+  "closing_odds": 1.46,
+  "closing_ref": {
+   "home": 2.73,
+   "away": 1.526
+  },
+  "clv": -0.0571,
+  "clv_book": 0.0068,
+  "closing_source": "oddspapi_history",
+  "bankroll_after": 985.5
  }
 ]

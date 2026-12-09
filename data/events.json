@@ -10113,8 +10113,39 @@
    "oddspapi_tournament": 132,
    "oddspapi_sport_id": 11
   },
-  "status": "scheduled",
-  "names_resolved": true
+  "status": "finished",
+  "names_resolved": true,
+  "closing": {
+   "pinnacle": {
+    "home": 2.73,
+    "away": 1.526,
+    "ts": "2026-12-08T23:58:12Z",
+    "open": {
+     "home": 2.39,
+     "away": 1.632
+    }
+   },
+   "winamax": {
+    "home": 2.5,
+    "away": 1.46,
+    "ts": "2026-12-08T20:31:23Z",
+    "open": {
+     "home": 2.0,
+     "away": 1.5
+    }
+   }
+  },
+  "closing_source": "oddspapi_history",
+  "closing_fetched": "2026-12-09T05:35:55Z",
+  "result": {
+   "winner": "away",
+   "status": "settled",
+   "home_score": 97,
+   "away_score": 111,
+   "source": "espn",
+   "espn_id": "401937079",
+   "at": "2026-12-09T05:35:56Z"
+  }
  },
  "op:id1100013277539210": {
   "id": "op:id1100013277539210",
