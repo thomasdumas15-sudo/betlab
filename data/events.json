@@ -10333,5 +10333,328 @@
   },
   "status": "scheduled",
   "names_resolved": true
+ },
+ "op:id1100013277265462": {
+  "id": "op:id1100013277265462",
+  "sport": "nba",
+  "kind": "basketball",
+  "home": "Charlotte Hornets",
+  "away": "New York Knicks",
+  "start": "2026-12-11T00:00:00Z",
+  "ids": {
+   "oddspapi": "id1100013277265462",
+   "oddspapi_p1": "3430",
+   "oddspapi_p2": "3421",
+   "oddspapi_tournament": 132,
+   "oddspapi_sport_id": 11
+  },
+  "status": "scheduled",
+  "names_resolved": true
+ },
+ "op:id1100013277265464": {
+  "id": "op:id1100013277265464",
+  "sport": "nba",
+  "kind": "basketball",
+  "home": "Orlando Magic",
+  "away": "Chicago Bulls",
+  "start": "2026-12-11T00:00:00Z",
+  "ids": {
+   "oddspapi": "id1100013277265464",
+   "oddspapi_p1": "3437",
+   "oddspapi_p2": "3409",
+   "oddspapi_tournament": 132,
+   "oddspapi_sport_id": 11
+  },
+  "status": "scheduled",
+  "names_resolved": true
+ },
+ "op:id1100013277265466": {
+  "id": "op:id1100013277265466",
+  "sport": "nba",
+  "kind": "basketball",
+  "home": "Washington Wizards",
+  "away": "Indiana Pacers",
+  "start": "2026-12-11T00:00:00Z",
+  "ids": {
+   "oddspapi": "id1100013277265466",
+   "oddspapi_p1": "3431",
+   "oddspapi_p2": "3419",
+   "oddspapi_tournament": 132,
+   "oddspapi_sport_id": 11
+  },
+  "status": "scheduled",
+  "names_resolved": true
+ },
+ "op:id1100013277535930": {
+  "id": "op:id1100013277535930",
+  "sport": "nba",
+  "kind": "basketball",
+  "home": "Philadelphia 76ers",
+  "away": "Detroit Pistons",
+  "start": "2026-12-11T00:00:00Z",
+  "ids": {
+   "oddspapi": "id1100013277535930",
+   "oddspapi_p1": "3420",
+   "oddspapi_p2": "3424",
+   "oddspapi_tournament": 132,
+   "oddspapi_sport_id": 11
+  },
+  "status": "scheduled",
+  "names_resolved": true
+ },
+ "op:id1100013277265468": {
+  "id": "op:id1100013277265468",
+  "sport": "nba",
+  "kind": "basketball",
+  "home": "Brooklyn Nets",
+  "away": "New Orleans Pelicans",
+  "start": "2026-12-11T00:30:00Z",
+  "ids": {
+   "oddspapi": "id1100013277265468",
+   "oddspapi_p1": "3436",
+   "oddspapi_p2": "5539",
+   "oddspapi_tournament": 132,
+   "oddspapi_sport_id": 11
+  },
+  "status": "scheduled",
+  "names_resolved": true
+ },
+ "op:id1100013277265470": {
+  "id": "op:id1100013277265470",
+  "sport": "nba",
+  "kind": "basketball",
+  "home": "Miami Heat",
+  "away": "Cleveland Cavaliers",
+  "start": "2026-12-11T00:30:00Z",
+  "ids": {
+   "oddspapi": "id1100013277265470",
+   "oddspapi_p1": "3435",
+   "oddspapi_p2": "3432",
+   "oddspapi_tournament": 132,
+   "oddspapi_sport_id": 11
+  },
+  "status": "scheduled",
+  "names_resolved": true
+ },
+ "op:id1100013277265472": {
+  "id": "op:id1100013277265472",
+  "sport": "nba",
+  "kind": "basketball",
+  "home": "Milwaukee Bucks",
+  "away": "Toronto Raptors",
+  "start": "2026-12-11T01:00:00Z",
+  "ids": {
+   "oddspapi": "id1100013277265472",
+   "oddspapi_p1": "3410",
+   "oddspapi_p2": "3433",
+   "oddspapi_tournament": 132,
+   "oddspapi_sport_id": 11
+  },
+  "status": "scheduled",
+  "names_resolved": true
+ },
+ "op:id1100013277539224": {
+  "id": "op:id1100013277539224",
+  "sport": "nba",
+  "kind": "basketball",
+  "home": "Dallas Mavericks",
+  "away": "Portland Trail Blazers",
+  "start": "2026-12-11T01:00:00Z",
+  "ids": {
+   "oddspapi": "id1100013277539224",
+   "oddspapi_p1": "3411",
+   "oddspapi_p2": "3414",
+   "oddspapi_tournament": 132,
+   "oddspapi_sport_id": 11
+  },
+  "status": "scheduled",
+  "names_resolved": true
+ },
+ "op:id1100013277265474": {
+  "id": "op:id1100013277265474",
+  "sport": "nba",
+  "kind": "basketball",
+  "home": "Phoenix Suns",
+  "away": "Oklahoma City Thunder",
+  "start": "2026-12-11T02:00:00Z",
+  "ids": {
+   "oddspapi": "id1100013277265474",
+   "oddspapi_p1": "3416",
+   "oddspapi_p2": "3418",
+   "oddspapi_tournament": 132,
+   "oddspapi_sport_id": 11
+  },
+  "status": "scheduled",
+  "names_resolved": true
+ },
+ "op:id1100013277265476": {
+  "id": "op:id1100013277265476",
+  "sport": "nba",
+  "kind": "basketball",
+  "home": "Golden State Warriors",
+  "away": "Denver Nuggets",
+  "start": "2026-12-11T03:00:00Z",
+  "ids": {
+   "oddspapi": "id1100013277265476",
+   "oddspapi_p1": "3428",
+   "oddspapi_p2": "3417",
+   "oddspapi_tournament": 132,
+   "oddspapi_sport_id": 11
+  },
+  "status": "scheduled",
+  "names_resolved": true
+ },
+ "op:id1100013277265478": {
+  "id": "op:id1100013277265478",
+  "sport": "nba",
+  "kind": "basketball",
+  "home": "Los Angeles Lakers",
+  "away": "Utah Jazz",
+  "start": "2026-12-11T03:00:00Z",
+  "ids": {
+   "oddspapi": "id1100013277265478",
+   "oddspapi_p1": "3427",
+   "oddspapi_p2": "3434",
+   "oddspapi_tournament": 132,
+   "oddspapi_sport_id": 11
+  },
+  "status": "scheduled",
+  "names_resolved": true
+ },
+ "op:id1100013277265480": {
+  "id": "op:id1100013277265480",
+  "sport": "nba",
+  "kind": "basketball",
+  "home": "Sacramento Kings",
+  "away": "Minnesota Timberwolves",
+  "start": "2026-12-11T03:00:00Z",
+  "ids": {
+   "oddspapi": "id1100013277265480",
+   "oddspapi_p1": "3413",
+   "oddspapi_p2": "3426",
+   "oddspapi_tournament": 132,
+   "oddspapi_sport_id": 11
+  },
+  "status": "scheduled",
+  "names_resolved": true
+ },
+ "op:id1100013277265482": {
+  "id": "op:id1100013277265482",
+  "sport": "nba",
+  "kind": "basketball",
+  "home": "LA Clippers",
+  "away": "Houston Rockets",
+  "start": "2026-12-11T03:30:00Z",
+  "ids": {
+   "oddspapi": "id1100013277265482",
+   "oddspapi_p1": "3425",
+   "oddspapi_p2": "3412",
+   "oddspapi_tournament": 132,
+   "oddspapi_sport_id": 11
+  },
+  "status": "scheduled",
+  "names_resolved": true
+ },
+ "op:id1100015674295794": {
+  "id": "op:id1100015674295794",
+  "sport": "lnb",
+  "kind": "basketball",
+  "home": "Roanne Chorale",
+  "away": "Elan Bearnais Pau-Lacq-Orthez",
+  "start": "2026-12-11T19:00:00Z",
+  "ids": {
+   "oddspapi": "id1100015674295794",
+   "oddspapi_p1": "5631",
+   "oddspapi_p2": "3533",
+   "oddspapi_tournament": 156,
+   "oddspapi_sport_id": 11
+  },
+  "status": "scheduled",
+  "names_resolved": true
+ },
+ "op:id1100015674295786": {
+  "id": "op:id1100015674295786",
+  "sport": "lnb",
+  "kind": "basketball",
+  "home": "Cholet Basket",
+  "away": "JL Bourg Basket",
+  "start": "2026-12-12T17:00:00Z",
+  "ids": {
+   "oddspapi": "id1100015674295786",
+   "oddspapi_p1": "3539",
+   "oddspapi_p2": "5628",
+   "oddspapi_tournament": 156,
+   "oddspapi_sport_id": 11
+  },
+  "status": "scheduled",
+  "names_resolved": true
+ },
+ "op:id1100015674295796": {
+  "id": "op:id1100015674295796",
+  "sport": "lnb",
+  "kind": "basketball",
+  "home": "SIG Strasbourg",
+  "away": "BCM Gravelines Dunkerque",
+  "start": "2026-12-12T17:00:00Z",
+  "ids": {
+   "oddspapi": "id1100015674295796",
+   "oddspapi_p1": "3535",
+   "oddspapi_p2": "3532",
+   "oddspapi_tournament": 156,
+   "oddspapi_sport_id": 11
+  },
+  "status": "scheduled",
+  "names_resolved": true
+ },
+ "op:id1100015674295784": {
+  "id": "op:id1100015674295784",
+  "sport": "lnb",
+  "kind": "basketball",
+  "home": "Elan Chalon",
+  "away": "Le Mans Sarthe Basket",
+  "start": "2026-12-12T17:30:00Z",
+  "ids": {
+   "oddspapi": "id1100015674295784",
+   "oddspapi_p1": "3538",
+   "oddspapi_p2": "3537",
+   "oddspapi_tournament": 156,
+   "oddspapi_sport_id": 11
+  },
+  "status": "scheduled",
+  "names_resolved": true
+ },
+ "op:id1100015674295790": {
+  "id": "op:id1100015674295790",
+  "sport": "lnb",
+  "kind": "basketball",
+  "home": "Sluc Nancy Basket",
+  "away": "Saint Quentin",
+  "start": "2026-12-12T17:30:00Z",
+  "ids": {
+   "oddspapi": "id1100015674295790",
+   "oddspapi_p1": "5632",
+   "oddspapi_p2": "81901",
+   "oddspapi_tournament": 156,
+   "oddspapi_sport_id": 11
+  },
+  "status": "scheduled",
+  "names_resolved": true
+ },
+ "op:id1100015674295792": {
+  "id": "op:id1100015674295792",
+  "sport": "lnb",
+  "kind": "basketball",
+  "home": "Nanterre 92",
+  "away": "Limoges CSP",
+  "start": "2026-12-12T19:30:00Z",
+  "ids": {
+   "oddspapi": "id1100015674295792",
+   "oddspapi_p1": "53125",
+   "oddspapi_p2": "44238",
+   "oddspapi_tournament": 156,
+   "oddspapi_sport_id": 11
+  },
+  "status": "scheduled",
+  "names_resolved": true
  }
 }

@@ -1,103 +1,155 @@
 {
- "fetched_at": "2026-12-07T21:45:57Z",
+ "fetched_at": "2026-12-10T09:27:03Z",
  "data": {
-  "pinnacle": {
-   "marketId": "111780",
-   "raw": {
-    "bookmakerMarketId": "1641427436/6713187882/1641854203",
-    "marketActive": true,
-    "outcomes": {
-     "111780": {
-      "players": {
-       "1124727": {
-        "active": true,
-        "betslip": null,
-        "bookmakerOutcomeId": "1641854204",
-        "bookmakerChangedAt": null,
-        "changedAt": "2026-12-07T13:42:38.446Z",
-        "limit": 202.0,
-        "playerName": "Adebayo, Bam",
-        "price": 1.925,
-        "priceAmerican": "-108",
-        "priceFractional": "37/40",
-        "mainLine": false,
-        "exchangeMeta": null
-       }
-      }
-     },
-     "111781": {
-      "players": {
-       "1124727": {
-        "active": true,
-        "betslip": null,
-        "bookmakerOutcomeId": "1641854205",
-        "bookmakerChangedAt": null,
-        "changedAt": "2026-12-07T13:42:38.446Z",
-        "limit": 228.0,
-        "playerName": "Adebayo, Bam",
-        "price": 1.819,
-        "priceAmerican": "-122",
-        "priceFractional": "77/94",
-        "mainLine": false,
-        "exchangeMeta": null
-       }
-      }
-     }
-    }
-   },
-   "parsed": {
-    "ts": "2026-12-07T21:45:50Z",
-    "event_id": "op:id1100013277265454",
-    "provider": "oddspapi",
-    "book": "pinnacle",
-    "market": "prop:rebounds:1124727:9.5",
-    "line": 9.5,
-    "prices": {
-     "over": 1.925,
-     "under": 1.819
-    },
-    "player": "Bam Adebayo",
-    "player_id": "1124727",
-    "stat": "rebounds"
-   }
-  },
   "winamax": {
-   "marketId": "111774",
+   "marketId": "111794",
    "raw": {
-    "bookmakerMarketId": "760620036",
+    "bookmakerMarketId": "762308086",
     "marketActive": true,
     "outcomes": {
-     "111775": {
+     "111794": {
       "players": {
-       "1070990": {
+       "1930150": {
         "active": true,
         "betslip": null,
-        "bookmakerOutcomeId": "2353113398",
+        "bookmakerOutcomeId": "2358156386",
         "bookmakerChangedAt": null,
-        "changedAt": "2026-12-07T05:50:55.911Z",
+        "changedAt": "2026-12-09T16:17:07.398Z",
         "limit": null,
-        "playerName": "Siakam, Pascal",
-        "price": 1.62,
-        "priceAmerican": "-161",
-        "priceFractional": "31/50",
+        "playerName": "Strazel, Matthew",
+        "price": 2.25,
+        "priceAmerican": "125",
+        "priceFractional": "5/4",
+        "mainLine": false,
+        "exchangeMeta": null
+       },
+       "607568": {
+        "active": true,
+        "betslip": null,
+        "bookmakerOutcomeId": "2358155772",
+        "bookmakerChangedAt": null,
+        "changedAt": "2026-12-09T16:16:38.537Z",
+        "limit": null,
+        "playerName": "Larkin, Shane",
+        "price": 1.44,
+        "priceAmerican": "-227",
+        "priceFractional": "11/25",
+        "mainLine": false,
+        "exchangeMeta": null
+       },
+       "1559012": {
+        "active": true,
+        "betslip": null,
+        "bookmakerOutcomeId": "2358156255",
+        "bookmakerChangedAt": null,
+        "changedAt": "2026-12-09T16:16:57.460Z",
+        "limit": null,
+        "playerName": "Loyd, Jordan",
+        "price": 1.58,
+        "priceAmerican": "-172",
+        "priceFractional": "29/50",
+        "mainLine": false,
+        "exchangeMeta": null
+       },
+       "1611210": {
+        "active": true,
+        "betslip": null,
+        "bookmakerOutcomeId": "2358154985",
+        "bookmakerChangedAt": null,
+        "changedAt": "2026-12-09T16:16:28.750Z",
+        "limit": null,
+        "playerName": "Clyburn, William",
+        "price": 1.78,
+        "priceAmerican": "-128",
+        "priceFractional": "39/50",
+        "mainLine": false,
+        "exchangeMeta": null
+       },
+       "1608032": {
+        "active": true,
+        "betslip": null,
+        "bookmakerOutcomeId": "2358156067",
+        "bookmakerChangedAt": null,
+        "changedAt": "2026-12-09T16:16:51.539Z",
+        "limit": null,
+        "playerName": "Shields, Shavon",
+        "price": 1.58,
+        "priceAmerican": "-172",
+        "priceFractional": "29/50",
         "mainLine": false,
         "exchangeMeta": null
        }
       }
      },
-     "111774": {
+     "111795": {
       "players": {
-       "1070990": {
+       "1559012": {
         "active": true,
         "betslip": null,
-        "bookmakerOutcomeId": "2353113397",
+        "bookmakerOutcomeId": "2358156256",
         "bookmakerChangedAt": null,
-        "changedAt": "2026-12-07T05:50:55.911Z",
+        "changedAt": "2026-12-09T16:16:57.460Z",
         "limit": null,
-        "playerName": "Siakam, Pascal",
-        "price": 1.84,
-        "priceAmerican": "-119",
-        "priceFractional": "21/25",
+        "playerName": "Loyd, Jordan",
+        "price": 1.9,
+        "priceAmerican": "-111",
+        "priceFractional": "9/10",
+        "mainLine": false,
+        "exchangeMeta": null
+       },
+       "1930150": {
+        "active": true,
+        "betslip": null,
+        "bookmakerOutcomeId": "2358156387",
+        "bookmakerChangedAt": null,
+        "changedAt": "2026-12-09T16:17:07.398Z",
+        "limit": null,
+        "playerName": "Strazel, Matthew",
+        "price": 1.39,
+        "priceAmerican": "-256",
+        "priceFractional": "39/100",
+        "mainLine": false,
+        "exchangeMeta": null
+       },
+       "607568": {
+        "active": true,
+        "betslip": null,
+        "bookmakerOutcomeId": "2358155773",
+        "bookmakerChangedAt": null,
+        "changedAt": "2026-12-09T16:16:38.537Z",
+        "limit": null,
+        "playerName": "Larkin, Shane",
+        "price": 2.1,
+        "priceAmerican": "110",
+        "priceFractional": "11/10",
+        "mainLine": false,
+        "exchangeMeta": null
+       },
+       "1611210": {
+        "active": true,
+        "betslip": null,
+        "bookmakerOutcomeId": "2358154986",
+        "bookmakerChangedAt": null,
+        "changedAt": "2026-12-09T16:16:28.750Z",
+        "limit": null,
+        "playerName": "Clyburn, William",
+        "price": 1.68,
+        "priceAmerican": "-147",
+        "priceFractional": "17/25",
+        "mainLine": false,
+        "exchangeMeta": null
+       },
+       "1608032": {
+        "active": true,
+        "betslip": null,
+        "bookmakerOutcomeId": "2358156068",
+        "bookmakerChangedAt": null,
+        "changedAt": "2026-12-09T16:16:51.539Z",
+        "limit": null,
+        "playerName": "Shields, Shavon",
+        "price": 1.9,
+        "priceAmerican": "-111",
+        "priceFractional": "9/10",
         "mainLine": false,
         "exchangeMeta": null
        }
@@ -106,19 +158,79 @@
     }
    },
    "parsed": {
-    "ts": "2026-12-07T21:45:50Z",
-    "event_id": "op:id1100013277265454",
+    "ts": "2026-12-10T09:26:56Z",
+    "event_id": "op:id1100013873263238",
     "provider": "oddspapi",
     "book": "winamax",
-    "market": "prop:rebounds:1070990:6.5",
-    "line": 6.5,
+    "market": "prop:threes:1930150:1.5",
+    "line": 1.5,
     "prices": {
-     "under": 1.62,
-     "over": 1.84
+     "over": 2.25,
+     "under": 1.39
     },
-    "player": "Pascal Siakam",
-    "player_id": "1070990",
-    "stat": "rebounds"
+    "player": "Matthew Strazel",
+    "player_id": "1930150",
+    "stat": "threes"
+   }
+  },
+  "pinnacle": {
+   "marketId": "111840",
+   "raw": {
+    "bookmakerMarketId": "1641423816/6718916846/1642000866",
+    "marketActive": true,
+    "outcomes": {
+     "111840": {
+      "players": {
+       "1582800": {
+        "active": true,
+        "betslip": null,
+        "bookmakerOutcomeId": "1642000867",
+        "bookmakerChangedAt": null,
+        "changedAt": "2026-12-10T07:27:58.046Z",
+        "limit": 210.0,
+        "playerName": "White, Coby",
+        "price": 1.892,
+        "priceAmerican": "-112",
+        "priceFractional": "33/37",
+        "mainLine": false,
+        "exchangeMeta": null
+       }
+      }
+     },
+     "111841": {
+      "players": {
+       "1582800": {
+        "active": true,
+        "betslip": null,
+        "bookmakerOutcomeId": "1642000868",
+        "bookmakerChangedAt": null,
+        "changedAt": "2026-12-10T07:27:58.046Z",
+        "limit": 221.0,
+        "playerName": "White, Coby",
+        "price": 1.847,
+        "priceAmerican": "-118",
+        "priceFractional": "72/85",
+        "mainLine": false,
+        "exchangeMeta": null
+       }
+      }
+     }
+    }
+   },
+   "parsed": {
+    "ts": "2026-12-10T09:26:56Z",
+    "event_id": "op:id1100013277265462",
+    "provider": "oddspapi",
+    "book": "pinnacle",
+    "market": "prop:pts_reb_ast:1582800:26.5",
+    "line": 26.5,
+    "prices": {
+     "over": 1.892,
+     "under": 1.847
+    },
+    "player": "Coby White",
+    "player_id": "1582800",
+    "stat": "pts_reb_ast"
    }
   }
  }
