@@ -287,74 +287,6 @@
    "at": "2026-10-27T05:35:50Z"
   }
  },
- "op:id1100013873263078": {
-  "id": "op:id1100013873263078",
-  "sport": "euroleague",
-  "kind": "basketball",
-  "home": "Dubai Basketball",
-  "away": "Paris Basketball",
-  "start": "2026-10-27T16:00:00Z",
-  "ids": {
-   "oddspapi": "id1100013873263078",
-   "oddspapi_p1": "1149035",
-   "oddspapi_p2": "476414",
-   "oddspapi_tournament": 138,
-   "oddspapi_sport_id": 11
-  },
-  "status": "scheduled",
-  "names_resolved": true
- },
- "op:id1100013873263080": {
-  "id": "op:id1100013873263080",
-  "sport": "euroleague",
-  "kind": "basketball",
-  "home": "KK Crvena zvezda Belgrade",
-  "away": "Maccabi Tel-Aviv",
-  "start": "2026-10-27T19:00:00Z",
-  "ids": {
-   "oddspapi": "id1100013873263080",
-   "oddspapi_p1": "57183",
-   "oddspapi_p2": "6655",
-   "oddspapi_tournament": 138,
-   "oddspapi_sport_id": 11
-  },
-  "status": "scheduled",
-  "names_resolved": true
- },
- "op:id1100013873263084": {
-  "id": "op:id1100013873263084",
-  "sport": "euroleague",
-  "kind": "basketball",
-  "home": "Bayern Munich",
-  "away": "FC Barcelona",
-  "start": "2026-10-27T19:00:00Z",
-  "ids": {
-   "oddspapi": "id1100013873263084",
-   "oddspapi_p1": "26071",
-   "oddspapi_p2": "3543",
-   "oddspapi_tournament": 138,
-   "oddspapi_sport_id": 11
-  },
-  "status": "scheduled",
-  "names_resolved": true
- },
- "op:id1100015674295880": {
-  "id": "op:id1100015674295880",
-  "sport": "lnb",
-  "kind": "basketball",
-  "home": "Saint Quentin",
-  "away": "SIG Strasbourg",
-  "start": "2026-10-27T19:00:00Z",
-  "ids": {
-   "oddspapi": "id1100015674295880",
-   "oddspapi_p1": "81901",
-   "oddspapi_p2": "3535",
-   "oddspapi_tournament": 156,
-   "oddspapi_sport_id": 11
-  },
-  "status": "scheduled",
-  "names_resolved": true
- },
  "op:id1100013873263082": {
   "id": "op:id1100013873263082",
   "sport": "euroleague",
@@ -393,40 +325,6 @@
   },
   "closing_source": "oddspapi_history",
   "closing_fetched": "2026-10-27T19:41:45Z"
- },
- "op:id1100013873263086": {
-  "id": "op:id1100013873263086",
-  "sport": "euroleague",
-  "kind": "basketball",
-  "home": "Valencia Basket",
-  "away": "Fenerbahce Istanbul",
-  "start": "2026-10-27T19:30:00Z",
-  "ids": {
-   "oddspapi": "id1100013873263086",
-   "oddspapi_p1": "3545",
-   "oddspapi_p2": "3514",
-   "oddspapi_tournament": 138,
-   "oddspapi_sport_id": 11
-  },
-  "status": "scheduled",
-  "names_resolved": true
- },
- "op:id1100013873263088": {
-  "id": "op:id1100013873263088",
-  "sport": "euroleague",
-  "kind": "basketball",
-  "home": "Baskonia Vitoria-Gasteiz",
-  "away": "Real Madrid",
-  "start": "2026-10-27T20:00:00Z",
-  "ids": {
-   "oddspapi": "id1100013873263088",
-   "oddspapi_p1": "3553",
-   "oddspapi_p2": "3540",
-   "oddspapi_tournament": 138,
-   "oddspapi_sport_id": 11
-  },
-  "status": "scheduled",
-  "names_resolved": true
  },
  "op:id1100013873263092": {
   "id": "op:id1100013873263092",
@@ -999,40 +897,6 @@
    "espn_id": "401874980",
    "at": "2026-10-27T19:41:45Z"
   }
- },
- "op:id1000002371945358": {
-  "id": "op:id1000002371945358",
-  "sport": "serie_a",
-  "kind": "soccer",
-  "home": "AS Roma",
-  "away": "Cagliari Calcio",
-  "start": "2026-10-27T19:45:00Z",
-  "ids": {
-   "oddspapi": "id1000002371945358",
-   "oddspapi_p1": "2702",
-   "oddspapi_p2": "2719",
-   "oddspapi_tournament": 23,
-   "oddspapi_sport_id": 10
-  },
-  "status": "scheduled",
-  "names_resolved": true
- },
- "op:id1000002371945362": {
-  "id": "op:id1000002371945362",
-  "sport": "serie_a",
-  "kind": "soccer",
-  "home": "Torino FC",
-  "away": "Como 1907",
-  "start": "2026-10-27T19:45:00Z",
-  "ids": {
-   "oddspapi": "id1000002371945362",
-   "oddspapi_p1": "2696",
-   "oddspapi_p2": "2704",
-   "oddspapi_tournament": 23,
-   "oddspapi_sport_id": 10
-  },
-  "status": "scheduled",
-  "names_resolved": true
  },
  "op:id1000002371945352": {
   "id": "op:id1000002371945352",
@@ -10542,7 +10406,7 @@
    "oddspapi_tournament": 132,
    "oddspapi_sport_id": 11
   },
-  "status": "scheduled",
+  "status": "finished",
   "names_resolved": true,
   "closing": {
    "pinnacle": {
@@ -10565,7 +10429,16 @@
    }
   },
   "closing_source": "oddspapi_history",
-  "closing_fetched": "2026-12-11T03:19:41Z"
+  "closing_fetched": "2026-12-11T03:19:41Z",
+  "result": {
+   "winner": "home",
+   "status": "settled",
+   "home_score": 121,
+   "away_score": 116,
+   "source": "espn",
+   "espn_id": "401937110",
+   "at": "2026-12-11T20:44:29Z"
+  }
  },
  "op:id1100013277265470": {
   "id": "op:id1100013277265470",
@@ -10598,7 +10471,7 @@
    "oddspapi_tournament": 132,
    "oddspapi_sport_id": 11
   },
-  "status": "scheduled",
+  "status": "finished",
   "names_resolved": true,
   "closing": {
    "pinnacle": {
@@ -10613,7 +10486,16 @@
    }
   },
   "closing_source": "snapshot",
-  "closing_fetched": "2026-12-11T03:19:45Z"
+  "closing_fetched": "2026-12-11T03:19:45Z",
+  "result": {
+   "winner": "away",
+   "status": "settled",
+   "home_score": 119,
+   "away_score": 130,
+   "source": "espn",
+   "espn_id": "401937112",
+   "at": "2026-12-11T20:44:29Z"
+  }
  },
  "op:id1100013277539224": {
   "id": "op:id1100013277539224",
@@ -10646,7 +10528,7 @@
    "oddspapi_tournament": 132,
    "oddspapi_sport_id": 11
   },
-  "status": "scheduled",
+  "status": "finished",
   "names_resolved": true,
   "closing": {
    "pinnacle": {
@@ -10661,7 +10543,16 @@
    }
   },
   "closing_source": "snapshot",
-  "closing_fetched": "2026-12-11T03:19:51Z"
+  "closing_fetched": "2026-12-11T03:19:51Z",
+  "result": {
+   "winner": "away",
+   "status": "settled",
+   "home_score": 104,
+   "away_score": 123,
+   "source": "espn",
+   "espn_id": "401937113",
+   "at": "2026-12-11T20:44:29Z"
+  }
  },
  "op:id1100013277265476": {
   "id": "op:id1100013277265476",
