@@ -2,9 +2,9 @@
  "budget": {
   "oddspapi": {
    "month": "2026-12",
-   "used": 30,
-   "today": "2026-12-11",
-   "used_today": 3,
+   "used": 35,
+   "today": "2026-12-12",
+   "used_today": 5,
    "reported_remaining": null,
    "denied": 1
   }
@@ -16,11 +16,11 @@
    "winamax.fr"
   ]
  },
- "last_saved": "2026-12-11T20:44:29Z",
+ "last_saved": "2026-12-12T10:59:11Z",
  "slots": {
   "basketball:soir": "2026-12-07",
-  "basketball:matin": "2026-12-10",
-  "football:midi": "2026-12-03",
+  "basketball:matin": "2026-12-12",
+  "football:midi": "2026-12-12",
   "us:soir": "2026-12-06",
   "tennis:matin": "2026-11-30"
  },
@@ -94,35 +94,35 @@
    {
     "id": 34,
     "name": "Ligue 1",
-    "future": 211
+    "future": 192
    }
   ],
   "premier_league": [
    {
     "id": 17,
     "name": "Premier League",
-    "future": 270
+    "future": 240
    }
   ],
   "laliga": [
    {
     "id": 8,
     "name": "LaLiga",
-    "future": 250
+    "future": 227
    }
   ],
   "serie_a": [
    {
     "id": 23,
     "name": "Serie A",
-    "future": 260
+    "future": 239
    }
   ],
   "bundesliga": [
    {
     "id": 35,
     "name": "Bundesliga",
-    "future": 216
+    "future": 197
    }
   ],
   "nfl": [
@@ -140,16 +140,29 @@
    }
   ]
  },
- "last_run": "2026-12-11T20:44:29Z",
+ "last_run": "2026-12-12T10:59:11Z",
  "last_run_summary": {
   "collect": {
-   "slots": [],
-   "events": 0,
-   "rows": 0
+   "slots": [
+    {
+     "slot": "basketball:matin",
+     "events": 20,
+     "rows": 490,
+     "ok": true
+    },
+    {
+     "slot": "football:midi",
+     "events": 92,
+     "rows": 1072,
+     "ok": true
+    }
+   ],
+   "events": 112,
+   "rows": 1562
   },
   "closing": 0,
-  "settled": 3,
-  "placed": 0,
+  "settled": 0,
+  "placed": 25,
   "errors": []
  }
 }
