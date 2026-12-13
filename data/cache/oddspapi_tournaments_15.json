@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-05T17:05:38Z",
+ "fetched_at": "2026-12-13T17:26:34Z",
  "data": [
   {
    "tournamentId": 3,
@@ -17,7 +17,7 @@
    "tournamentName": "National League",
    "categorySlug": "switzerland",
    "categoryName": "Switzerland",
-   "futureFixtures": 209,
+   "futureFixtures": 172,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -27,7 +27,7 @@
    "tournamentName": "Swiss League",
    "categorySlug": "switzerland",
    "categoryName": "Switzerland",
-   "futureFixtures": 131,
+   "futureFixtures": 106,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -47,8 +47,8 @@
    "tournamentName": "Liiga",
    "categorySlug": "finland",
    "categoryName": "Finland",
-   "futureFixtures": 342,
-   "upcomingFixtures": 0,
+   "futureFixtures": 284,
+   "upcomingFixtures": 6,
    "liveFixtures": 0
   },
   {
@@ -57,8 +57,8 @@
    "tournamentName": "DEL",
    "categorySlug": "germany",
    "categoryName": "Germany",
-   "futureFixtures": 234,
-   "upcomingFixtures": 0,
+   "futureFixtures": 185,
+   "upcomingFixtures": 6,
    "liveFixtures": 0
   },
   {
@@ -67,8 +67,8 @@
    "tournamentName": "NHL",
    "categorySlug": "usa",
    "categoryName": "USA",
-   "futureFixtures": 960,
-   "upcomingFixtures": 7,
+   "futureFixtures": 831,
+   "upcomingFixtures": 4,
    "liveFixtures": 0
   },
   {
@@ -77,7 +77,7 @@
    "tournamentName": "Extraliga",
    "categorySlug": "slovakia",
    "categoryName": "Slovakia",
-   "futureFixtures": 199,
+   "futureFixtures": 171,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -85,9 +85,9 @@
    "tournamentId": 237,
    "tournamentSlug": "extraliga",
    "tournamentName": "Extraliga",
-   "categorySlug": "czech-republic",
+   "categorySlug": "czechia",
    "categoryName": "Czechia",
-   "futureFixtures": 219,
+   "futureFixtures": 183,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -97,7 +97,7 @@
    "tournamentName": "Polska Hokej Liga",
    "categorySlug": "poland",
    "categoryName": "Poland",
-   "futureFixtures": 75,
+   "futureFixtures": 49,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -107,8 +107,8 @@
    "tournamentName": "ICE Hockey League",
    "categorySlug": "austria",
    "categoryName": "Austria",
-   "futureFixtures": 214,
-   "upcomingFixtures": 0,
+   "futureFixtures": 170,
+   "upcomingFixtures": 2,
    "liveFixtures": 0
   },
   {
@@ -117,8 +117,8 @@
    "tournamentName": "Superisligaen",
    "categorySlug": "denmark",
    "categoryName": "Denmark",
-   "futureFixtures": 127,
-   "upcomingFixtures": 0,
+   "futureFixtures": 99,
+   "upcomingFixtures": 4,
    "liveFixtures": 0
   },
   {
@@ -127,17 +127,17 @@
    "tournamentName": "Mestis",
    "categorySlug": "finland",
    "categoryName": "Finland",
-   "futureFixtures": 132,
-   "upcomingFixtures": 0,
+   "futureFixtures": 110,
+   "upcomingFixtures": 3,
    "liveFixtures": 0
   },
   {
    "tournamentId": 260,
-   "tournamentSlug": "eliteserien",
+   "tournamentSlug": "ehl",
    "tournamentName": "EHL",
    "categorySlug": "norway",
    "categoryName": "Norway",
-   "futureFixtures": 107,
+   "futureFixtures": 89,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -147,7 +147,7 @@
    "tournamentName": "SHL",
    "categorySlug": "sweden",
    "categoryName": "Sweden",
-   "futureFixtures": 236,
+   "futureFixtures": 207,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -157,8 +157,8 @@
    "tournamentName": "DEL 2",
    "categorySlug": "germany",
    "categoryName": "Germany",
-   "futureFixtures": 231,
-   "upcomingFixtures": 0,
+   "futureFixtures": 194,
+   "upcomingFixtures": 7,
    "liveFixtures": 0
   },
   {
@@ -167,9 +167,9 @@
    "tournamentName": "KHL",
    "categorySlug": "russia",
    "categoryName": "Russia",
-   "futureFixtures": 431,
+   "futureFixtures": 376,
    "upcomingFixtures": 0,
-   "liveFixtures": 1
+   "liveFixtures": 0
   },
   {
    "tournamentId": 272,
@@ -227,8 +227,8 @@
    "tournamentName": "Allsvenskan",
    "categorySlug": "sweden",
    "categoryName": "Sweden",
-   "futureFixtures": 212,
-   "upcomingFixtures": 0,
+   "futureFixtures": 167,
+   "upcomingFixtures": 6,
    "liveFixtures": 0
   },
   {
@@ -257,7 +257,7 @@
    "tournamentName": "Euro Hockey Tour",
    "categorySlug": "international",
    "categoryName": "International",
-   "futureFixtures": 12,
+   "futureFixtures": 10,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -267,7 +267,7 @@
    "tournamentName": "Spengler Cup",
    "categorySlug": "international",
    "categoryName": "International",
-   "futureFixtures": 0,
+   "futureFixtures": 2,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -277,7 +277,7 @@
    "tournamentName": "Champions Hockey League",
    "categorySlug": "international",
    "categoryName": "International",
-   "futureFixtures": 8,
+   "futureFixtures": 4,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -297,7 +297,7 @@
    "tournamentName": "Ligue Magnus",
    "categorySlug": "france",
    "categoryName": "France",
-   "futureFixtures": 159,
+   "futureFixtures": 134,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -317,18 +317,18 @@
    "tournamentName": "HockeyEttan",
    "categorySlug": "sweden",
    "categoryName": "Sweden",
-   "futureFixtures": 445,
-   "upcomingFixtures": 0,
+   "futureFixtures": 365,
+   "upcomingFixtures": 11,
    "liveFixtures": 0
   },
   {
    "tournamentId": 735,
    "tournamentSlug": "1-liga",
    "tournamentName": "1. Liga",
-   "categorySlug": "czech-republic",
+   "categorySlug": "czechia",
    "categoryName": "Czechia",
-   "futureFixtures": 189,
-   "upcomingFixtures": 0,
+   "futureFixtures": 153,
+   "upcomingFixtures": 1,
    "liveFixtures": 0
   },
   {
@@ -337,7 +337,7 @@
    "tournamentName": "U20 World Championship",
    "categorySlug": "international",
    "categoryName": "International",
-   "futureFixtures": 0,
+   "futureFixtures": 29,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -377,8 +377,8 @@
    "tournamentName": "1st Division",
    "categorySlug": "norway",
    "categoryName": "Norway",
-   "futureFixtures": 76,
-   "upcomingFixtures": 0,
+   "futureFixtures": 61,
+   "upcomingFixtures": 1,
    "liveFixtures": 0
   },
   {
@@ -397,8 +397,8 @@
    "tournamentName": "AHL",
    "categorySlug": "usa",
    "categoryName": "USA",
-   "futureFixtures": 850,
-   "upcomingFixtures": 0,
+   "futureFixtures": 739,
+   "upcomingFixtures": 11,
    "liveFixtures": 0
   },
   {
@@ -413,7 +413,7 @@
   },
   {
    "tournamentId": 863,
-   "tournamentSlug": "germany-cup",
+   "tournamentSlug": "deutschland-cup",
    "tournamentName": "Deutschland Cup",
    "categorySlug": "international",
    "categoryName": "International",
@@ -457,8 +457,8 @@
    "tournamentName": "Int. Friendly Games",
    "categorySlug": "international",
    "categoryName": "International",
-   "futureFixtures": 0,
-   "upcomingFixtures": 0,
+   "futureFixtures": 2,
+   "upcomingFixtures": 1,
    "liveFixtures": 0
   },
   {
@@ -547,9 +547,9 @@
    "tournamentName": "VHL",
    "categorySlug": "russia",
    "categoryName": "Russia",
-   "futureFixtures": 489,
-   "upcomingFixtures": 1,
-   "liveFixtures": 4
+   "futureFixtures": 407,
+   "upcomingFixtures": 8,
+   "liveFixtures": 0
   },
   {
    "tournamentId": 1159,
@@ -557,9 +557,9 @@
    "tournamentName": "MHL",
    "categorySlug": "russia",
    "categoryName": "Russia",
-   "futureFixtures": 546,
-   "upcomingFixtures": 3,
-   "liveFixtures": 1
+   "futureFixtures": 464,
+   "upcomingFixtures": 2,
+   "liveFixtures": 0
   },
   {
    "tournamentId": 1213,
@@ -567,8 +567,8 @@
    "tournamentName": "U20 World Championship, Division I, Group A",
    "categorySlug": "international",
    "categoryName": "International",
-   "futureFixtures": 9,
-   "upcomingFixtures": 0,
+   "futureFixtures": 1,
+   "upcomingFixtures": 3,
    "liveFixtures": 0
   },
   {
@@ -577,8 +577,8 @@
    "tournamentName": "U20 World Championship, Division I, Group B",
    "categorySlug": "international",
    "categoryName": "International",
-   "futureFixtures": 9,
-   "upcomingFixtures": 0,
+   "futureFixtures": 0,
+   "upcomingFixtures": 3,
    "liveFixtures": 0
   },
   {
@@ -597,8 +597,8 @@
    "tournamentName": "Extraliga",
    "categorySlug": "belarus",
    "categoryName": "Belarus",
-   "futureFixtures": 182,
-   "upcomingFixtures": 3,
+   "futureFixtures": 154,
+   "upcomingFixtures": 0,
    "liveFixtures": 0
   },
   {
@@ -607,8 +607,8 @@
    "tournamentName": "Elite League",
    "categorySlug": "england",
    "categoryName": "England",
-   "futureFixtures": 207,
-   "upcomingFixtures": 0,
+   "futureFixtures": 182,
+   "upcomingFixtures": 1,
    "liveFixtures": 0
   },
   {
@@ -617,8 +617,8 @@
    "tournamentName": "OHL",
    "categorySlug": "canada",
    "categoryName": "Canada",
-   "futureFixtures": 438,
-   "upcomingFixtures": 0,
+   "futureFixtures": 370,
+   "upcomingFixtures": 8,
    "liveFixtures": 0
   },
   {
@@ -627,8 +627,8 @@
    "tournamentName": "SHL",
    "categorySlug": "slovakia",
    "categoryName": "Slovakia",
-   "futureFixtures": 170,
-   "upcomingFixtures": 0,
+   "futureFixtures": 137,
+   "upcomingFixtures": 6,
    "liveFixtures": 0
   },
   {
@@ -637,7 +637,7 @@
    "tournamentName": "Coupe de France",
    "categorySlug": "france",
    "categoryName": "France",
-   "futureFixtures": 8,
+   "futureFixtures": 4,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -667,8 +667,8 @@
    "tournamentName": "Suomi Sarja",
    "categorySlug": "finland",
    "categoryName": "Finland",
-   "futureFixtures": 159,
-   "upcomingFixtures": 0,
+   "futureFixtures": 136,
+   "upcomingFixtures": 2,
    "liveFixtures": 0
   },
   {
@@ -677,8 +677,8 @@
    "tournamentName": "SDHL",
    "categorySlug": "sweden",
    "categoryName": "Sweden",
-   "futureFixtures": 128,
-   "upcomingFixtures": 0,
+   "futureFixtures": 102,
+   "upcomingFixtures": 2,
    "liveFixtures": 0
   },
   {
@@ -693,12 +693,12 @@
   },
   {
    "tournamentId": 2118,
-   "tournamentSlug": "young-stars-league",
+   "tournamentSlug": "u20i-league",
    "tournamentName": "U20i League",
    "categorySlug": "austria",
    "categoryName": "Austria",
-   "futureFixtures": 134,
-   "upcomingFixtures": 0,
+   "futureFixtures": 101,
+   "upcomingFixtures": 1,
    "liveFixtures": 0
   },
   {
@@ -717,8 +717,8 @@
    "tournamentName": "Alps Hockey League",
    "categorySlug": "international",
    "categoryName": "International",
-   "futureFixtures": 115,
-   "upcomingFixtures": 0,
+   "futureFixtures": 87,
+   "upcomingFixtures": 1,
    "liveFixtures": 0
   },
   {
@@ -727,7 +727,7 @@
    "tournamentName": "Erste Liga",
    "categorySlug": "international",
    "categoryName": "International",
-   "futureFixtures": 93,
+   "futureFixtures": 74,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -737,8 +737,8 @@
    "tournamentName": "WHL",
    "categorySlug": "canada",
    "categoryName": "Canada",
-   "futureFixtures": 527,
-   "upcomingFixtures": 0,
+   "futureFixtures": 450,
+   "upcomingFixtures": 11,
    "liveFixtures": 0
   },
   {
@@ -767,7 +767,7 @@
    "tournamentName": "Asia League",
    "categorySlug": "international",
    "categoryName": "International",
-   "futureFixtures": 76,
+   "futureFixtures": 63,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -777,7 +777,7 @@
    "tournamentName": "Latvian Hockey League",
    "categorySlug": "latvia",
    "categoryName": "Latvia",
-   "futureFixtures": 78,
+   "futureFixtures": 63,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -797,8 +797,8 @@
    "tournamentName": "NCAA Women, Regular Season",
    "categorySlug": "usa",
    "categoryName": "USA",
-   "futureFixtures": 398,
-   "upcomingFixtures": 0,
+   "futureFixtures": 317,
+   "upcomingFixtures": 3,
    "liveFixtures": 0
   },
   {
@@ -837,7 +837,7 @@
    "tournamentName": "U20 World Championship, Division II, Group A",
    "categorySlug": "international",
    "categoryName": "International",
-   "futureFixtures": 0,
+   "futureFixtures": 9,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -853,7 +853,7 @@
   },
   {
    "tournamentId": 27805,
-   "tournamentSlug": "u20-world-championship-division-iii-a",
+   "tournamentSlug": "u20-world-championship-division-iii-group-a",
    "tournamentName": "U20 World Championship, Division III, Group A",
    "categorySlug": "international",
    "categoryName": "International",
@@ -917,8 +917,8 @@
    "tournamentName": "ECHL",
    "categorySlug": "usa",
    "categoryName": "USA",
-   "futureFixtures": 860,
-   "upcomingFixtures": 1,
+   "futureFixtures": 743,
+   "upcomingFixtures": 14,
    "liveFixtures": 0
   },
   {
@@ -927,8 +927,8 @@
    "tournamentName": "SPHL",
    "categorySlug": "usa",
    "categoryName": "USA",
-   "futureFixtures": 285,
-   "upcomingFixtures": 0,
+   "futureFixtures": 250,
+   "upcomingFixtures": 5,
    "liveFixtures": 0
   },
   {
@@ -937,18 +937,18 @@
    "tournamentName": "Pro Hockey League",
    "categorySlug": "kazakhstan",
    "categoryName": "Kazakhstan",
-   "futureFixtures": 118,
-   "upcomingFixtures": 2,
-   "liveFixtures": 2
+   "futureFixtures": 97,
+   "upcomingFixtures": 1,
+   "liveFixtures": 0
   },
   {
    "tournamentId": 30398,
-   "tournamentSlug": "quebec-major-junior-hockey-league",
+   "tournamentSlug": "qmjhl",
    "tournamentName": "QMJHL",
    "categorySlug": "canada",
    "categoryName": "Canada",
-   "futureFixtures": 373,
-   "upcomingFixtures": 0,
+   "futureFixtures": 318,
+   "upcomingFixtures": 6,
    "liveFixtures": 0
   },
   {
@@ -957,8 +957,8 @@
    "tournamentName": "NCAA, Regular Season",
    "categorySlug": "usa",
    "categoryName": "USA",
-   "futureFixtures": 650,
-   "upcomingFixtures": 0,
+   "futureFixtures": 524,
+   "upcomingFixtures": 16,
    "liveFixtures": 0
   },
   {
@@ -988,7 +988,7 @@
    "categorySlug": "ukraine",
    "categoryName": "Ukraine",
    "futureFixtures": 0,
-   "upcomingFixtures": 0,
+   "upcomingFixtures": 1,
    "liveFixtures": 0
   },
   {
@@ -1073,11 +1073,11 @@
   },
   {
    "tournamentId": 34596,
-   "tournamentSlug": "naisten-liiga-women",
+   "tournamentSlug": "auroraliiga",
    "tournamentName": "Auroraliiga",
    "categorySlug": "finland",
    "categoryName": "Finland",
-   "futureFixtures": 74,
+   "futureFixtures": 57,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -1117,8 +1117,8 @@
    "tournamentName": "WHL, Women",
    "categorySlug": "russia",
    "categoryName": "Russia",
-   "futureFixtures": 87,
-   "upcomingFixtures": 1,
+   "futureFixtures": 69,
+   "upcomingFixtures": 0,
    "liveFixtures": 0
   },
   {
@@ -1162,18 +1162,8 @@
    "liveFixtures": 0
   },
   {
-   "tournamentId": 38127,
-   "tournamentSlug": "myhockey-league",
-   "tournamentName": "MyHockey League",
-   "categorySlug": "switzerland",
-   "categoryName": "Switzerland",
-   "futureFixtures": 0,
-   "upcomingFixtures": 0,
-   "liveFixtures": 0
-  },
-  {
    "tournamentId": 38129,
-   "tournamentSlug": "swiss-womens-league",
+   "tournamentSlug": "swiss-league-women",
    "tournamentName": "Swiss League, Women",
    "categorySlug": "switzerland",
    "categoryName": "Switzerland",
@@ -1227,8 +1217,8 @@
    "tournamentName": "Oberliga",
    "categorySlug": "germany",
    "categoryName": "Germany",
-   "futureFixtures": 412,
-   "upcomingFixtures": 0,
+   "futureFixtures": 307,
+   "upcomingFixtures": 13,
    "liveFixtures": 0
   },
   {
@@ -1257,7 +1247,7 @@
    "tournamentName": "U21 Elit",
    "categorySlug": "switzerland",
    "categoryName": "Switzerland",
-   "futureFixtures": 151,
+   "futureFixtures": 121,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -1517,7 +1507,7 @@
    "tournamentName": "PWHL, Women",
    "categorySlug": "usa",
    "categoryName": "USA",
-   "futureFixtures": 180,
+   "futureFixtures": 170,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -2107,8 +2097,8 @@
    "tournamentName": "FPHL",
    "categorySlug": "usa",
    "categoryName": "USA",
-   "futureFixtures": 367,
-   "upcomingFixtures": 0,
+   "futureFixtures": 319,
+   "upcomingFixtures": 6,
    "liveFixtures": 0
   },
   {
@@ -2227,8 +2217,8 @@
    "tournamentName": "U20 Nationell",
    "categorySlug": "sweden",
    "categoryName": "Sweden",
-   "futureFixtures": 264,
-   "upcomingFixtures": 0,
+   "futureFixtures": 214,
+   "upcomingFixtures": 1,
    "liveFixtures": 0
   },
   {
@@ -2367,7 +2357,7 @@
    "tournamentName": "Division 1",
    "categorySlug": "france",
    "categoryName": "France",
-   "futureFixtures": 161,
+   "futureFixtures": 137,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -3145,9 +3135,9 @@
    "tournamentId": 48295,
    "tournamentSlug": "2-liga",
    "tournamentName": "2. Liga",
-   "categorySlug": "czech-republic",
+   "categorySlug": "czechia",
    "categoryName": "Czechia",
-   "futureFixtures": 309,
+   "futureFixtures": 247,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -3155,10 +3145,10 @@
    "tournamentId": 48297,
    "tournamentSlug": "u20-extraliga-junioru",
    "tournamentName": "U20 Extraliga Junioru",
-   "categorySlug": "czech-republic",
+   "categorySlug": "czechia",
    "categoryName": "Czechia",
-   "futureFixtures": 172,
-   "upcomingFixtures": 2,
+   "futureFixtures": 137,
+   "upcomingFixtures": 1,
    "liveFixtures": 0
   },
   {
@@ -3167,7 +3157,7 @@
    "tournamentName": "Challenge Cup",
    "categorySlug": "england",
    "categoryName": "England",
-   "futureFixtures": 3,
+   "futureFixtures": 2,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -3187,8 +3177,8 @@
    "tournamentName": "U20 SM Sarja",
    "categorySlug": "finland",
    "categoryName": "Finland",
-   "futureFixtures": 210,
-   "upcomingFixtures": 0,
+   "futureFixtures": 169,
+   "upcomingFixtures": 5,
    "liveFixtures": 0
   },
   {
@@ -3197,7 +3187,7 @@
    "tournamentName": "U20 Extraliga Juniorov",
    "categorySlug": "slovakia",
    "categoryName": "Slovakia",
-   "futureFixtures": 134,
+   "futureFixtures": 109,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -3207,7 +3197,7 @@
    "tournamentName": "U20 Elite",
    "categorySlug": "norway",
    "categoryName": "Norway",
-   "futureFixtures": 20,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -3217,7 +3207,7 @@
    "tournamentName": "IHL",
    "categorySlug": "italy",
    "categoryName": "Italy",
-   "futureFixtures": 50,
+   "futureFixtures": 35,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -3247,7 +3237,7 @@
    "tournamentName": "2. SHL",
    "categorySlug": "slovakia",
    "categoryName": "Slovakia",
-   "futureFixtures": 66,
+   "futureFixtures": 55,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -3257,7 +3247,7 @@
    "tournamentName": "Hokiliiga",
    "categorySlug": "estonia",
    "categoryName": "Estonia",
-   "futureFixtures": 24,
+   "futureFixtures": 19,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -3425,10 +3415,10 @@
    "tournamentId": 49318,
    "tournamentSlug": "university-league",
    "tournamentName": "University League",
-   "categorySlug": "czech-republic",
+   "categorySlug": "czechia",
    "categoryName": "Czechia",
-   "futureFixtures": 96,
-   "upcomingFixtures": 2,
+   "futureFixtures": 77,
+   "upcomingFixtures": 0,
    "liveFixtures": 0
   },
   {
@@ -3437,8 +3427,8 @@
    "tournamentName": "European Cup of Nations",
    "categorySlug": "international",
    "categoryName": "International",
-   "futureFixtures": 0,
-   "upcomingFixtures": 0,
+   "futureFixtures": 5,
+   "upcomingFixtures": 3,
    "liveFixtures": 0
   },
   {
@@ -3687,7 +3677,7 @@
    "tournamentName": "Superpuchar Polski",
    "categorySlug": "poland",
    "categoryName": "Poland",
-   "futureFixtures": 1,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -3897,7 +3887,7 @@
    "tournamentName": "Vysshaya Liga",
    "categorySlug": "belarus",
    "categoryName": "Belarus",
-   "futureFixtures": 1,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
