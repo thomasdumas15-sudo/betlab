@@ -2,9 +2,9 @@
  "budget": {
   "oddspapi": {
    "month": "2026-12",
-   "used": 40,
-   "today": "2026-12-13",
-   "used_today": 5,
+   "used": 42,
+   "today": "2026-12-14",
+   "used_today": 2,
    "reported_remaining": null,
    "denied": 1
   }
@@ -16,7 +16,7 @@
    "winamax.fr"
   ]
  },
- "last_saved": "2026-12-13T17:27:03Z",
+ "last_saved": "2026-12-14T07:44:08Z",
  "slots": {
   "basketball:soir": "2026-12-07",
   "basketball:matin": "2026-12-12",
@@ -140,22 +140,22 @@
    }
   ]
  },
- "last_run": "2026-12-13T17:27:03Z",
+ "last_run": "2026-12-14T07:44:08Z",
  "last_run_summary": {
   "collect": {
    "slots": [
     {
-     "slot": "us:soir",
-     "events": 34,
-     "rows": 402,
-     "ok": true
+     "slot": "tennis:matin",
+     "events": 0,
+     "rows": 0,
+     "ok": false
     }
    ],
-   "events": 34,
-   "rows": 402
+   "events": 0,
+   "rows": 0
   },
-  "closing": 6,
-  "settled": 6,
+  "closing": 4,
+  "settled": 9,
   "placed": 0,
   "errors": []
  }
