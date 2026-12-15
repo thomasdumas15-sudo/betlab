@@ -444,108 +444,6 @@
   "closing_source": "snapshot",
   "closing_fetched": "2026-10-29T19:51:48Z"
  },
- "op:id1100013873263106": {
-  "id": "op:id1100013873263106",
-  "sport": "euroleague",
-  "kind": "basketball",
-  "home": "Anadolu Efes SK",
-  "away": "Panathinaikos BC",
-  "start": "2026-10-30T17:30:00Z",
-  "ids": {
-   "oddspapi": "id1100013873263106",
-   "oddspapi_p1": "3515",
-   "oddspapi_p2": "3508",
-   "oddspapi_tournament": 138,
-   "oddspapi_sport_id": 11
-  },
-  "status": "scheduled",
-  "names_resolved": true
- },
- "op:id1100013873263110": {
-  "id": "op:id1100013873263110",
-  "sport": "euroleague",
-  "kind": "basketball",
-  "home": "ASVEL Lyon-Villeurbanne",
-  "away": "Baskonia Vitoria-Gasteiz",
-  "start": "2026-10-30T19:00:00Z",
-  "ids": {
-   "oddspapi": "id1100013873263110",
-   "oddspapi_p1": "3536",
-   "oddspapi_p2": "3553",
-   "oddspapi_tournament": 138,
-   "oddspapi_sport_id": 11
-  },
-  "status": "scheduled",
-  "names_resolved": true
- },
- "op:id1100013873263112": {
-  "id": "op:id1100013873263112",
-  "sport": "euroleague",
-  "kind": "basketball",
-  "home": "BC Olympiakos Piraeus",
-  "away": "Olimpia Milano",
-  "start": "2026-10-30T19:15:00Z",
-  "ids": {
-   "oddspapi": "id1100013873263112",
-   "oddspapi_p1": "3501",
-   "oddspapi_p2": "3580",
-   "oddspapi_tournament": 138,
-   "oddspapi_sport_id": 11
-  },
-  "status": "scheduled",
-  "names_resolved": true
- },
- "op:id1100013273696960": {
-  "id": "op:id1100013273696960",
-  "sport": "nba",
-  "kind": "basketball",
-  "home": "Miami Heat",
-  "away": "Indiana Pacers",
-  "start": "2026-10-31T00:00:00Z",
-  "ids": {
-   "oddspapi": "id1100013273696960",
-   "oddspapi_p1": "3435",
-   "oddspapi_p2": "3419",
-   "oddspapi_tournament": 132,
-   "oddspapi_sport_id": 11
-  },
-  "status": "scheduled",
-  "names_resolved": true
- },
- "op:id1100013273696962": {
-  "id": "op:id1100013273696962",
-  "sport": "nba",
-  "kind": "basketball",
-  "home": "Phoenix Suns",
-  "away": "Denver Nuggets",
-  "start": "2026-10-31T02:00:00Z",
-  "ids": {
-   "oddspapi": "id1100013273696962",
-   "oddspapi_p1": "3416",
-   "oddspapi_p2": "3417",
-   "oddspapi_tournament": 132,
-   "oddspapi_sport_id": 11
-  },
-  "status": "scheduled",
-  "names_resolved": true
- },
- "op:id1100013273696964": {
-  "id": "op:id1100013273696964",
-  "sport": "nba",
-  "kind": "basketball",
-  "home": "Golden State Warriors",
-  "away": "Los Angeles Lakers",
-  "start": "2026-10-31T02:00:00Z",
-  "ids": {
-   "oddspapi": "id1100013273696964",
-   "oddspapi_p1": "3428",
-   "oddspapi_p2": "3427",
-   "oddspapi_tournament": 132,
-   "oddspapi_sport_id": 11
-  },
-  "status": "scheduled",
-  "names_resolved": true
- },
  "op:id1100013273682600": {
   "id": "op:id1100013273682600",
   "sport": "nba",
@@ -873,23 +771,6 @@
    "at": "2026-10-29T22:44:01Z"
   }
  },
- "op:id1000003472036256": {
-  "id": "op:id1000003472036256",
-  "sport": "ligue1",
-  "kind": "soccer",
-  "home": "Le Havre AC",
-  "away": "Paris Saint-Germain",
-  "start": "2026-10-30T18:00:00Z",
-  "ids": {
-   "oddspapi": "id1000003472036256",
-   "oddspapi_p1": "1662",
-   "oddspapi_p2": "1644",
-   "oddspapi_tournament": 34,
-   "oddspapi_sport_id": 10
-  },
-  "status": "scheduled",
-  "names_resolved": true
- },
  "op:id1000003572513290": {
   "id": "op:id1000003572513290",
   "sport": "bundesliga",
@@ -973,23 +854,6 @@
    "espn_id": "401882817",
    "at": "2026-10-30T22:40:48Z"
   }
- },
- "op:id1000003472036258": {
-  "id": "op:id1000003472036258",
-  "sport": "ligue1",
-  "kind": "soccer",
-  "home": "Lille OSC",
-  "away": "Racing Club De Lens",
-  "start": "2026-10-30T20:05:00Z",
-  "ids": {
-   "oddspapi": "id1000003472036258",
-   "oddspapi_p1": "1643",
-   "oddspapi_p2": "1648",
-   "oddspapi_tournament": 34,
-   "oddspapi_sport_id": 10
-  },
-  "status": "scheduled",
-  "names_resolved": true
  },
  "op:id1000001772221358": {
   "id": "op:id1000001772221358",
@@ -2923,23 +2787,6 @@
   "status": "scheduled",
   "names_resolved": true
  },
- "op:id1100015674295704": {
-  "id": "op:id1100015674295704",
-  "sport": "lnb",
-  "kind": "basketball",
-  "home": "JDA Dijon Basket",
-  "away": "Sluc Nancy Basket",
-  "start": "2026-10-30T19:00:00Z",
-  "ids": {
-   "oddspapi": "id1100015674295704",
-   "oddspapi_p1": "5627",
-   "oddspapi_p2": "5632",
-   "oddspapi_tournament": 156,
-   "oddspapi_sport_id": 11
-  },
-  "status": "scheduled",
-  "names_resolved": true
- },
  "op:id1100015674295706": {
   "id": "op:id1100015674295706",
   "sport": "lnb",
@@ -3734,40 +3581,6 @@
    "oddspapi_p2": "4376",
    "oddspapi_tournament": 31,
    "oddspapi_sport_id": 14
-  },
-  "status": "scheduled",
-  "names_resolved": true
- },
- "op:id1100013873263104": {
-  "id": "op:id1100013873263104",
-  "sport": "euroleague",
-  "kind": "basketball",
-  "home": "Dubai Basketball",
-  "away": "Hapoel Tel-Aviv",
-  "start": "2026-10-30T16:00:00Z",
-  "ids": {
-   "oddspapi": "id1100013873263104",
-   "oddspapi_p1": "1149035",
-   "oddspapi_p2": "82179",
-   "oddspapi_tournament": 138,
-   "oddspapi_sport_id": 11
-  },
-  "status": "scheduled",
-  "names_resolved": true
- },
- "op:id1100013873263108": {
-  "id": "op:id1100013873263108",
-  "sport": "euroleague",
-  "kind": "basketball",
-  "home": "BC Zalgiris Kaunas",
-  "away": "KK Partizan Belgrade",
-  "start": "2026-10-30T18:00:00Z",
-  "ids": {
-   "oddspapi": "id1100013873263108",
-   "oddspapi_p1": "6662",
-   "oddspapi_p2": "6637",
-   "oddspapi_tournament": 138,
-   "oddspapi_sport_id": 11
   },
   "status": "scheduled",
   "names_resolved": true
