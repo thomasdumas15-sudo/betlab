@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T04:57:52Z",
+ "generated_at": "2026-12-16T01:02:46Z",
  "bankroll_start": 1000.0,
  "bet_bookmaker": "Winamax",
  "reference_bookmaker": "Pinnacle",
@@ -810,7 +810,7 @@
   "ligue1": 9,
   "nfl": 16
  },
- "events_tracked": 523,
+ "events_tracked": 497,
  "bets_total": 119,
  "budget": {
   "oddspapi": {
@@ -818,7 +818,7 @@
    "used": 42,
    "remaining": 208,
    "used_today": 0,
-   "daily_allowance": 10.8,
+   "daily_allowance": 11.4,
    "reserve": 25,
    "denied": 1
   },
@@ -827,7 +827,7 @@
    "used": 0,
    "remaining": 500,
    "used_today": 0,
-   "daily_allowance": 24.7,
+   "daily_allowance": 26.2,
    "reserve": 80,
    "denied": 0
   }
@@ -955,7 +955,7 @@
    }
   ]
  },
- "last_run": "2026-12-15T04:57:52Z",
+ "last_run": "2026-12-16T01:02:46Z",
  "run": {
   "collect": {
    "slots": [],
