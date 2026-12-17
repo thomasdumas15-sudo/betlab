@@ -11779,7 +11779,7 @@
    "oddspapi_tournament": 132,
    "oddspapi_sport_id": 11
   },
-  "status": "scheduled",
+  "status": "finished",
   "names_resolved": true,
   "closing": {
    "pinnacle": {
@@ -11802,7 +11802,16 @@
    }
   },
   "closing_source": "oddspapi_history",
-  "closing_fetched": "2026-12-17T02:16:09Z"
+  "closing_fetched": "2026-12-17T02:16:09Z",
+  "result": {
+   "winner": "home",
+   "status": "settled",
+   "home_score": 109,
+   "away_score": 86,
+   "source": "espn",
+   "espn_id": "401910118",
+   "at": "2026-12-17T09:38:14Z"
+  }
  },
  "op:id1100013273719916": {
   "id": "op:id1100013273719916",
@@ -11818,7 +11827,7 @@
    "oddspapi_tournament": 132,
    "oddspapi_sport_id": 11
   },
-  "status": "scheduled",
+  "status": "finished",
   "names_resolved": true,
   "closing": {
    "winamax": {
@@ -11833,7 +11842,16 @@
    }
   },
   "closing_source": "snapshot",
-  "closing_fetched": "2026-12-17T02:16:18Z"
+  "closing_fetched": "2026-12-17T02:16:18Z",
+  "result": {
+   "winner": "away",
+   "status": "settled",
+   "home_score": 108,
+   "away_score": 120,
+   "source": "espn",
+   "espn_id": "401910119",
+   "at": "2026-12-17T09:38:14Z"
+  }
  },
  "op:id1100013273719922": {
   "id": "op:id1100013273719922",
@@ -11849,7 +11867,7 @@
    "oddspapi_tournament": 132,
    "oddspapi_sport_id": 11
   },
-  "status": "scheduled",
+  "status": "finished",
   "names_resolved": true,
   "closing": {
    "winamax": {
@@ -11864,7 +11882,16 @@
    }
   },
   "closing_source": "snapshot",
-  "closing_fetched": "2026-12-17T02:16:12Z"
+  "closing_fetched": "2026-12-17T02:16:12Z",
+  "result": {
+   "winner": "home",
+   "status": "settled",
+   "home_score": 129,
+   "away_score": 106,
+   "source": "espn",
+   "espn_id": "401910120",
+   "at": "2026-12-17T09:38:14Z"
+  }
  },
  "op:id1100013273719924": {
   "id": "op:id1100013273719924",
@@ -11880,7 +11907,7 @@
    "oddspapi_tournament": 132,
    "oddspapi_sport_id": 11
   },
-  "status": "scheduled",
+  "status": "finished",
   "names_resolved": true,
   "closing": {
    "winamax": {
@@ -11895,7 +11922,16 @@
    }
   },
   "closing_source": "snapshot",
-  "closing_fetched": "2026-12-17T02:16:02Z"
+  "closing_fetched": "2026-12-17T02:16:02Z",
+  "result": {
+   "winner": "away",
+   "status": "settled",
+   "home_score": 112,
+   "away_score": 130,
+   "source": "espn",
+   "espn_id": "401910121",
+   "at": "2026-12-17T09:38:14Z"
+  }
  },
  "op:id1100013273719926": {
   "id": "op:id1100013273719926",
@@ -11911,7 +11947,7 @@
    "oddspapi_tournament": 132,
    "oddspapi_sport_id": 11
   },
-  "status": "scheduled",
+  "status": "finished",
   "names_resolved": true,
   "closing": {
    "winamax": {
@@ -11926,7 +11962,16 @@
    }
   },
   "closing_source": "snapshot",
-  "closing_fetched": "2026-12-17T02:16:23Z"
+  "closing_fetched": "2026-12-17T02:16:23Z",
+  "result": {
+   "winner": "away",
+   "status": "settled",
+   "home_score": 118,
+   "away_score": 124,
+   "source": "espn",
+   "espn_id": "401910122",
+   "at": "2026-12-17T09:38:14Z"
+  }
  },
  "op:id1100013273719928": {
   "id": "op:id1100013273719928",
@@ -11942,7 +11987,7 @@
    "oddspapi_tournament": 132,
    "oddspapi_sport_id": 11
   },
-  "status": "scheduled",
+  "status": "finished",
   "names_resolved": true,
   "closing": {
    "winamax": {
@@ -11957,7 +12002,16 @@
    }
   },
   "closing_source": "snapshot",
-  "closing_fetched": "2026-12-17T02:16:28Z"
+  "closing_fetched": "2026-12-17T02:16:28Z",
+  "result": {
+   "winner": "away",
+   "status": "settled",
+   "home_score": 93,
+   "away_score": 106,
+   "source": "espn",
+   "espn_id": "401910123",
+   "at": "2026-12-17T09:38:14Z"
+  }
  },
  "op:id1100013273719930": {
   "id": "op:id1100013273719930",
@@ -12007,7 +12061,7 @@
    "oddspapi_tournament": 132,
    "oddspapi_sport_id": 11
   },
-  "status": "scheduled",
+  "status": "finished",
   "names_resolved": true,
   "closing": {
    "winamax": {
@@ -12022,7 +12076,16 @@
    }
   },
   "closing_source": "snapshot",
-  "closing_fetched": "2026-12-17T02:16:38Z"
+  "closing_fetched": "2026-12-17T02:16:38Z",
+  "result": {
+   "winner": "away",
+   "status": "settled",
+   "home_score": 113,
+   "away_score": 114,
+   "source": "espn",
+   "espn_id": "401910126",
+   "at": "2026-12-17T09:38:14Z"
+  }
  },
  "op:id1100013273719936": {
   "id": "op:id1100013273719936",
@@ -12038,7 +12101,7 @@
    "oddspapi_tournament": 132,
    "oddspapi_sport_id": 11
   },
-  "status": "scheduled",
+  "status": "finished",
   "names_resolved": true,
   "closing": {
    "winamax": {
@@ -12053,7 +12116,16 @@
    }
   },
   "closing_source": "snapshot",
-  "closing_fetched": "2026-12-17T02:16:33Z"
+  "closing_fetched": "2026-12-17T02:16:33Z",
+  "result": {
+   "winner": "home",
+   "status": "settled",
+   "home_score": 113,
+   "away_score": 102,
+   "source": "espn",
+   "espn_id": "401910127",
+   "at": "2026-12-17T09:38:14Z"
+  }
  },
  "op:id1100013273719938": {
   "id": "op:id1100013273719938",
@@ -12069,7 +12141,7 @@
    "oddspapi_tournament": 132,
    "oddspapi_sport_id": 11
   },
-  "status": "scheduled",
+  "status": "finished",
   "names_resolved": true,
   "closing": {
    "winamax": {
@@ -12084,7 +12156,16 @@
    }
   },
   "closing_source": "snapshot",
-  "closing_fetched": "2026-12-17T02:16:43Z"
+  "closing_fetched": "2026-12-17T02:16:43Z",
+  "result": {
+   "winner": "home",
+   "status": "settled",
+   "home_score": 122,
+   "away_score": 111,
+   "source": "espn",
+   "espn_id": "401910128",
+   "at": "2026-12-17T09:38:14Z"
+  }
  },
  "op:id1100013273719940": {
   "id": "op:id1100013273719940",
@@ -12370,6 +12451,57 @@
    "oddspapi_p1": "5628",
    "oddspapi_p2": "3535",
    "oddspapi_tournament": 156,
+   "oddspapi_sport_id": 11
+  },
+  "status": "scheduled",
+  "names_resolved": true
+ },
+ "op:id1100013273719942": {
+  "id": "op:id1100013273719942",
+  "sport": "nba",
+  "kind": "basketball",
+  "home": "Indiana Pacers",
+  "away": "Portland Trail Blazers",
+  "start": "2026-12-18T00:00:00Z",
+  "ids": {
+   "oddspapi": "id1100013273719942",
+   "oddspapi_p1": "3419",
+   "oddspapi_p2": "3414",
+   "oddspapi_tournament": 132,
+   "oddspapi_sport_id": 11
+  },
+  "status": "scheduled",
+  "names_resolved": true
+ },
+ "op:id1100013273719944": {
+  "id": "op:id1100013273719944",
+  "sport": "nba",
+  "kind": "basketball",
+  "home": "Philadelphia 76ers",
+  "away": "Dallas Mavericks",
+  "start": "2026-12-18T00:00:00Z",
+  "ids": {
+   "oddspapi": "id1100013273719944",
+   "oddspapi_p1": "3420",
+   "oddspapi_p2": "3411",
+   "oddspapi_tournament": 132,
+   "oddspapi_sport_id": 11
+  },
+  "status": "scheduled",
+  "names_resolved": true
+ },
+ "op:id1100013273719946": {
+  "id": "op:id1100013273719946",
+  "sport": "nba",
+  "kind": "basketball",
+  "home": "Denver Nuggets",
+  "away": "Atlanta Hawks",
+  "start": "2026-12-18T02:00:00Z",
+  "ids": {
+   "oddspapi": "id1100013273719946",
+   "oddspapi_p1": "3417",
+   "oddspapi_p2": "3423",
+   "oddspapi_tournament": 132,
    "oddspapi_sport_id": 11
   },
   "status": "scheduled",
