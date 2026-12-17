@@ -1,6 +1,6 @@
 # BetLab — revue
 
-_Générée le 2026-12-17T16:28:05Z — simulation, aucun argent réel._
+_Générée le 2026-12-17T21:08:33Z — simulation, aucun argent réel._
 
 ## Stratégies
 
@@ -8,10 +8,10 @@ _Générée le 2026-12-17T16:28:05Z — simulation, aucun argent réel._
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
 | Valeur Pinnacle | 1000,00 € | 0,00 € | — | 0 (0) | — | — (0) | — | +0,0 % |
 | Valeur consensus | 1000,00 € | 0,00 € | — | 0 (0) | — | — (0) | — | +0,0 % |
-| Favoris prudents | 973,30 € | -26,70 € | -4,5 % | 61 (60) | 65 % | -7,4 % (61) | -12,5 | -4,2 % |
+| Favoris prudents | 973,30 € | -26,70 € | -4,5 % | 63 (60) | 65 % | -7,4 % (61) | -12,5 | -4,2 % |
 | Basket spécialiste | 1000,00 € | 0,00 € | — | 0 (0) | — | — (0) | — | +0,0 % |
 | Mouvement sharp | 1000,00 € | 0,00 € | — | 0 (0) | — | — (0) | — | +0,0 % |
-| Témoin | 1063,96 € | 63,96 € | +9,2 % | 74 (66) | 52 % | -9,5 % (68) | -12,4 | -10,5 % |
+| Témoin | 1063,96 € | 63,96 € | +9,2 % | 76 (66) | 52 % | -9,9 % (70) | -11,9 | -10,5 % |
 | Stats joueurs | 1000,00 € | 0,00 € | — | 0 (0) | — | — (0) | — | +0,0 % |
 
 ## Lecture
@@ -34,15 +34,15 @@ _Générée le 2026-12-17T16:28:05Z — simulation, aucun argent réel._
 
 ## Pires CLV récents
 
+- Nanterre 92 – Le Mans Sarthe Basket → Le Mans Sarthe Basket @ 1.92 (control) : CLV -35,9 %
 - Real Madrid – FC Barcelona → FC Barcelona @ 3.0 (control) : CLV -26,6 %
 - LA Clippers – Los Angeles Lakers → Los Angeles Lakers @ 1.5 (favorites) : CLV -25,4 %
 - Detroit Pistons – Memphis Grizzlies → Detroit Pistons @ 1.27 (control) : CLV -23,4 %
 - Athletic Bilbao – Real Sociedad San Sebastian → Real Sociedad San Sebastian @ 3.2 (control) : CLV -22,6 %
-- Real Madrid – CA Osasuna → CA Osasuna @ 15.0 (control) : CLV -21,3 %
 
 ## Budget données
 
-- oddspapi : 49/250 ce mois (refus : 1)
+- oddspapi : 51/250 ce mois (refus : 1)
 - theoddsapi : 0/500 ce mois (refus : 0)
 
 ## Questions à se poser

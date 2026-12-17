@@ -1,243 +1,43 @@
 {
- "fetched_at": "2026-12-17T09:38:13Z",
+ "fetched_at": "2026-12-17T21:08:27Z",
  "data": {
-  "winamax": {
-   "marketId": "111768",
-   "raw": {
-    "bookmakerMarketId": "767926863",
-    "marketActive": true,
-    "outcomes": {
-     "111768": {
-      "players": {
-       "1588382": {
-        "active": true,
-        "betslip": null,
-        "bookmakerOutcomeId": "2374459427",
-        "bookmakerChangedAt": null,
-        "changedAt": "2026-12-17T08:02:46.198Z",
-        "limit": null,
-        "playerName": "Gach, Both",
-        "price": 1.82,
-        "priceAmerican": "-122",
-        "priceFractional": "41/50",
-        "mainLine": false,
-        "exchangeMeta": null
-       },
-       "1124125": {
-        "active": true,
-        "betslip": null,
-        "bookmakerOutcomeId": "2374459429",
-        "bookmakerChangedAt": null,
-        "changedAt": "2026-12-17T08:02:46.198Z",
-        "limit": null,
-        "playerName": "Bacon, Dwayne",
-        "price": 1.94,
-        "priceAmerican": "-106",
-        "priceFractional": "47/50",
-        "mainLine": false,
-        "exchangeMeta": null
-       },
-       "925918": {
-        "active": true,
-        "betslip": null,
-        "bookmakerOutcomeId": "2374459431",
-        "bookmakerChangedAt": null,
-        "changedAt": "2026-12-17T08:02:46.198Z",
-        "limit": null,
-        "playerName": "Shengelia, Tornike",
-        "price": 1.94,
-        "priceAmerican": "-106",
-        "priceFractional": "47/50",
-        "mainLine": false,
-        "exchangeMeta": null
-       },
-       "1607924": {
-        "active": true,
-        "betslip": null,
-        "bookmakerOutcomeId": "2374459425",
-        "bookmakerChangedAt": null,
-        "changedAt": "2026-12-17T08:02:46.198Z",
-        "limit": null,
-        "playerName": "Dossou-Yovo, Mathis",
-        "price": 1.7,
-        "priceAmerican": "-143",
-        "priceFractional": "7/10",
-        "mainLine": false,
-        "exchangeMeta": null
-       }
-      }
-     },
-     "111769": {
-      "players": {
-       "1124125": {
-        "active": true,
-        "betslip": null,
-        "bookmakerOutcomeId": "2374459430",
-        "bookmakerChangedAt": null,
-        "changedAt": "2026-12-17T08:02:46.198Z",
-        "limit": null,
-        "playerName": "Bacon, Dwayne",
-        "price": 1.54,
-        "priceAmerican": "-185",
-        "priceFractional": "27/50",
-        "mainLine": false,
-        "exchangeMeta": null
-       },
-       "925918": {
-        "active": true,
-        "betslip": null,
-        "bookmakerOutcomeId": "2374459432",
-        "bookmakerChangedAt": null,
-        "changedAt": "2026-12-17T08:02:46.198Z",
-        "limit": null,
-        "playerName": "Shengelia, Tornike",
-        "price": 1.54,
-        "priceAmerican": "-185",
-        "priceFractional": "27/50",
-        "mainLine": false,
-        "exchangeMeta": null
-       },
-       "1607924": {
-        "active": true,
-        "betslip": null,
-        "bookmakerOutcomeId": "2374459426",
-        "bookmakerChangedAt": null,
-        "changedAt": "2026-12-17T08:02:46.198Z",
-        "limit": null,
-        "playerName": "Dossou-Yovo, Mathis",
-        "price": 1.74,
-        "priceAmerican": "-135",
-        "priceFractional": "37/50",
-        "mainLine": false,
-        "exchangeMeta": null
-       },
-       "1588382": {
-        "active": true,
-        "betslip": null,
-        "bookmakerOutcomeId": "2374459428",
-        "bookmakerChangedAt": null,
-        "changedAt": "2026-12-17T08:02:46.198Z",
-        "limit": null,
-        "playerName": "Gach, Both",
-        "price": 1.64,
-        "priceAmerican": "-156",
-        "priceFractional": "16/25",
-        "mainLine": false,
-        "exchangeMeta": null
-       }
-      }
-     }
-    }
-   },
-   "parsed": {
-    "ts": "2026-12-17T09:38:10Z",
-    "event_id": "op:id1100013873263282",
-    "provider": "oddspapi",
-    "book": "winamax",
-    "market": "prop:rebounds:1588382:3.5",
-    "line": 3.5,
-    "prices": {
-     "over": 1.82,
-     "under": 1.64
-    },
-    "player": "Both Gach",
-    "player_id": "1588382",
-    "stat": "rebounds"
-   }
-  },
   "pinnacle": {
-   "marketId": "111770",
+   "marketId": "111684",
    "raw": {
-    "bookmakerMarketId": "1642008723/6740343868/1642339150",
+    "bookmakerMarketId": "1642008723/6741745792/1642339141",
     "marketActive": true,
     "outcomes": {
-     "111771": {
+     "111685": {
       "players": {
-       "852166": {
+       "2228634": {
         "active": true,
         "betslip": null,
-        "bookmakerOutcomeId": "1642339155",
+        "bookmakerOutcomeId": "1642339143",
         "bookmakerChangedAt": null,
-        "changedAt": "2026-12-17T06:03:20.443Z",
-        "limit": 285.0,
-        "playerName": "Oubre Jr., Kelly",
-        "price": 1.657,
-        "priceAmerican": "-152",
-        "priceFractional": "23/35",
-        "mainLine": false,
-        "exchangeMeta": null
-       },
-       "1315510": {
-        "active": true,
-        "betslip": null,
-        "bookmakerOutcomeId": "1642339116",
-        "bookmakerChangedAt": null,
-        "changedAt": "2026-12-17T06:03:20.443Z",
-        "limit": 311.0,
-        "playerName": "Toppin, Obi",
-        "price": 1.602,
-        "priceAmerican": "-166",
-        "priceFractional": "59/98",
-        "mainLine": false,
-        "exchangeMeta": null
-       },
-       "1876124": {
-        "active": true,
-        "betslip": null,
-        "bookmakerOutcomeId": "1642339152",
-        "bookmakerChangedAt": null,
-        "changedAt": "2026-12-17T07:42:26.280Z",
-        "limit": 191.0,
-        "playerName": "Camara, Toumani",
-        "price": 1.98,
-        "priceAmerican": "-102",
-        "priceFractional": "49/50",
+        "changedAt": "2026-12-17T21:03:31.106Z",
+        "limit": 495.0,
+        "playerName": "Cissoko, Sidy",
+        "price": 1.757,
+        "priceAmerican": "-132",
+        "priceFractional": "53/70",
         "mainLine": false,
         "exchangeMeta": null
        }
       }
      },
-     "111770": {
+     "111684": {
       "players": {
-       "1315510": {
+       "2228634": {
         "active": true,
         "betslip": null,
-        "bookmakerOutcomeId": "1642339115",
+        "bookmakerOutcomeId": "1642339142",
         "bookmakerChangedAt": null,
-        "changedAt": "2026-12-17T06:03:20.443Z",
-        "limit": 187.0,
-        "playerName": "Toppin, Obi",
-        "price": 2.24,
-        "priceAmerican": "124",
-        "priceFractional": "31/25",
-        "mainLine": false,
-        "exchangeMeta": null
-       },
-       "1876124": {
-        "active": true,
-        "betslip": null,
-        "bookmakerOutcomeId": "1642339151",
-        "bookmakerChangedAt": null,
-        "changedAt": "2026-12-17T07:42:26.280Z",
-        "limit": 243.0,
-        "playerName": "Camara, Toumani",
-        "price": 1.769,
-        "priceAmerican": "-130",
-        "priceFractional": "10/13",
-        "mainLine": false,
-        "exchangeMeta": null
-       },
-       "852166": {
-        "active": true,
-        "betslip": null,
-        "bookmakerOutcomeId": "1642339154",
-        "bookmakerChangedAt": null,
-        "changedAt": "2026-12-17T06:03:20.443Z",
-        "limit": 187.0,
-        "playerName": "Oubre Jr., Kelly",
-        "price": 2.14,
-        "priceAmerican": "114",
-        "priceFractional": "57/50",
+        "changedAt": "2026-12-17T21:03:31.106Z",
+        "limit": 375.0,
+        "playerName": "Cissoko, Sidy",
+        "price": 2.0,
+        "priceAmerican": "100",
+        "priceFractional": "1/1",
         "mainLine": false,
         "exchangeMeta": null
        }
@@ -246,18 +46,78 @@
     }
    },
    "parsed": {
-    "ts": "2026-12-17T09:38:10Z",
+    "ts": "2026-12-17T21:08:24Z",
     "event_id": "op:id1100013273719942",
     "provider": "oddspapi",
     "book": "pinnacle",
-    "market": "prop:rebounds:852166:4.5",
-    "line": 4.5,
+    "market": "prop:points:2228634:7.5",
+    "line": 7.5,
     "prices": {
-     "under": 1.657,
-     "over": 2.14
+     "under": 1.757,
+     "over": 2.0
     },
-    "player": "Kelly Oubre Jr.",
-    "player_id": "852166",
+    "player": "Sidy Cissoko",
+    "player_id": "2228634",
+    "stat": "points"
+   }
+  },
+  "winamax": {
+   "marketId": "111784",
+   "raw": {
+    "bookmakerMarketId": "768264458",
+    "marketActive": true,
+    "outcomes": {
+     "111785": {
+      "players": {
+       "607468": {
+        "active": true,
+        "betslip": null,
+        "bookmakerOutcomeId": "2375378648",
+        "bookmakerChangedAt": null,
+        "changedAt": "2026-12-17T17:03:37.440Z",
+        "limit": null,
+        "playerName": "Jokic, Nikola",
+        "price": 1.84,
+        "priceAmerican": "-119",
+        "priceFractional": "21/25",
+        "mainLine": false,
+        "exchangeMeta": null
+       }
+      }
+     },
+     "111784": {
+      "players": {
+       "607468": {
+        "active": true,
+        "betslip": null,
+        "bookmakerOutcomeId": "2375378647",
+        "bookmakerChangedAt": null,
+        "changedAt": "2026-12-17T17:03:37.440Z",
+        "limit": null,
+        "playerName": "Jokic, Nikola",
+        "price": 1.62,
+        "priceAmerican": "-161",
+        "priceFractional": "31/50",
+        "mainLine": false,
+        "exchangeMeta": null
+       }
+      }
+     }
+    }
+   },
+   "parsed": {
+    "ts": "2026-12-17T21:08:24Z",
+    "event_id": "op:id1100013273719946",
+    "provider": "oddspapi",
+    "book": "winamax",
+    "market": "prop:rebounds:607468:11.5",
+    "line": 11.5,
+    "prices": {
+     "under": 1.84,
+     "over": 1.62
+    },
+    "player": "Nikola Jokic",
+    "player_id": "607468",
     "stat": "rebounds"
    }
   }

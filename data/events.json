@@ -939,23 +939,6 @@
    "at": "2026-10-30T20:40:51Z"
   }
  },
- "op:id1000003472036260": {
-  "id": "op:id1000003472036260",
-  "sport": "ligue1",
-  "kind": "soccer",
-  "home": "FC Lorient",
-  "away": "Stade Brest 29",
-  "start": "2026-11-02T19:45:00Z",
-  "ids": {
-   "oddspapi": "id1000003472036260",
-   "oddspapi_p1": "1656",
-   "oddspapi_p2": "1715",
-   "oddspapi_tournament": 34,
-   "oddspapi_sport_id": 10
-  },
-  "status": "scheduled",
-  "names_resolved": true
- },
  "op:id1000003472036262": {
   "id": "op:id1000003472036262",
   "sport": "ligue1",
@@ -1317,23 +1300,6 @@
    "at": "2026-11-01T22:37:29Z"
   }
  },
- "op:id1000002371945382": {
-  "id": "op:id1000002371945382",
-  "sport": "serie_a",
-  "kind": "soccer",
-  "home": "Sassuolo Calcio",
-  "away": "ACF Fiorentina",
-  "start": "2026-11-02T17:30:00Z",
-  "ids": {
-   "oddspapi": "id1000002371945382",
-   "oddspapi_p1": "2793",
-   "oddspapi_p2": "2693",
-   "oddspapi_tournament": 23,
-   "oddspapi_sport_id": 10
-  },
-  "status": "scheduled",
-  "names_resolved": true
- },
  "op:id1000002371945366": {
   "id": "op:id1000002371945366",
   "sport": "serie_a",
@@ -1375,40 +1341,6 @@
    "espn_id": "401874971",
    "at": "2026-11-02T22:42:28Z"
   }
- },
- "op:id1000000872478670": {
-  "id": "op:id1000000872478670",
-  "sport": "laliga",
-  "kind": "soccer",
-  "home": "RC Deportivo de A Coruna",
-  "away": "CA Osasuna",
-  "start": "2026-11-02T20:00:00Z",
-  "ids": {
-   "oddspapi": "id1000000872478670",
-   "oddspapi_p1": "2832",
-   "oddspapi_p2": "2820",
-   "oddspapi_tournament": 8,
-   "oddspapi_sport_id": 10
-  },
-  "status": "scheduled",
-  "names_resolved": true
- },
- "op:id1000001772221368": {
-  "id": "op:id1000001772221368",
-  "sport": "premier_league",
-  "kind": "soccer",
-  "home": "Newcastle United",
-  "away": "Everton FC",
-  "start": "2026-11-02T20:00:00Z",
-  "ids": {
-   "oddspapi": "id1000001772221368",
-   "oddspapi_p1": "39",
-   "oddspapi_p2": "48",
-   "oddspapi_tournament": 17,
-   "oddspapi_sport_id": 10
-  },
-  "status": "scheduled",
-  "names_resolved": true
  },
  "op:id1000003572513304": {
   "id": "op:id1000003572513304",
@@ -12216,7 +12148,29 @@
    "oddspapi_sport_id": 11
   },
   "status": "scheduled",
-  "names_resolved": true
+  "names_resolved": true,
+  "closing": {
+   "pinnacle": {
+    "home": 1.193,
+    "away": 4.99,
+    "ts": "2026-12-17T18:46:09Z",
+    "open": {
+     "home": 1.129,
+     "away": 6.64
+    }
+   },
+   "winamax": {
+    "home": 1.1,
+    "away": 4.2,
+    "ts": "2026-12-17T18:49:44Z",
+    "open": {
+     "home": 1.06,
+     "away": 4.8
+    }
+   }
+  },
+  "closing_source": "oddspapi_history",
+  "closing_fetched": "2026-12-17T21:08:33Z"
  },
  "op:id1100013873263282": {
   "id": "op:id1100013873263282",
@@ -12250,7 +12204,29 @@
    "oddspapi_sport_id": 11
   },
   "status": "scheduled",
-  "names_resolved": true
+  "names_resolved": true,
+  "closing": {
+   "pinnacle": {
+    "home": 1.44,
+    "away": 2.87,
+    "ts": "2026-12-17T16:58:57Z",
+    "open": {
+     "home": 1.775,
+     "away": 2.09
+    }
+   },
+   "winamax": {
+    "home": 1.37,
+    "away": 2.4,
+    "ts": "2026-12-17T17:18:36Z",
+    "open": {
+     "home": 1.62,
+     "away": 1.9
+    }
+   }
+  },
+  "closing_source": "oddspapi_history",
+  "closing_fetched": "2026-12-17T21:08:28Z"
  },
  "op:id1100013873263284": {
   "id": "op:id1100013873263284",
@@ -12502,6 +12478,40 @@
    "oddspapi_p1": "3417",
    "oddspapi_p2": "3423",
    "oddspapi_tournament": 132,
+   "oddspapi_sport_id": 11
+  },
+  "status": "scheduled",
+  "names_resolved": true
+ },
+ "op:id1100013273719966": {
+  "id": "op:id1100013273719966",
+  "sport": "nba",
+  "kind": "basketball",
+  "home": "Minnesota Timberwolves",
+  "away": "Los Angeles Lakers",
+  "start": "2026-12-19T01:00:00Z",
+  "ids": {
+   "oddspapi": "id1100013273719966",
+   "oddspapi_p1": "3426",
+   "oddspapi_p2": "3427",
+   "oddspapi_tournament": 132,
+   "oddspapi_sport_id": 11
+  },
+  "status": "scheduled",
+  "names_resolved": true
+ },
+ "op:id1100015674295864": {
+  "id": "op:id1100015674295864",
+  "sport": "lnb",
+  "kind": "basketball",
+  "home": "Paris Basketball",
+  "away": "JDA Dijon Basket",
+  "start": "2026-12-20T18:00:00Z",
+  "ids": {
+   "oddspapi": "id1100015674295864",
+   "oddspapi_p1": "476414",
+   "oddspapi_p2": "5627",
+   "oddspapi_tournament": 156,
    "oddspapi_sport_id": 11
   },
   "status": "scheduled",
