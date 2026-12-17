@@ -1,6 +1,6 @@
 # BetLab — revue
 
-_Générée le 2026-12-17T09:38:14Z — simulation, aucun argent réel._
+_Générée le 2026-12-17T16:28:05Z — simulation, aucun argent réel._
 
 ## Stratégies
 
