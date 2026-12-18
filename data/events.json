@@ -12153,7 +12153,21 @@
    "oddspapi_sport_id": 11
   },
   "status": "scheduled",
-  "names_resolved": true
+  "names_resolved": true,
+  "closing": {
+   "pinnacle": {
+    "home": 1.561,
+    "away": 2.51,
+    "ts": "2026-12-18T08:03:17Z"
+   },
+   "winamax": {
+    "away": 2.1,
+    "home": 1.48,
+    "ts": "2026-12-17T21:08:24Z"
+   }
+  },
+  "closing_source": "snapshot",
+  "closing_fetched": "2026-12-18T19:41:38Z"
  },
  "op:id1100013873263288": {
   "id": "op:id1100013873263288",
@@ -12170,7 +12184,21 @@
    "oddspapi_sport_id": 11
   },
   "status": "scheduled",
-  "names_resolved": true
+  "names_resolved": true,
+  "closing": {
+   "pinnacle": {
+    "home": 1.173,
+    "away": 5.38,
+    "ts": "2026-12-18T08:03:17Z"
+   },
+   "winamax": {
+    "home": 1.14,
+    "away": 3.75,
+    "ts": "2026-12-18T08:03:17Z"
+   }
+  },
+  "closing_source": "snapshot",
+  "closing_fetched": "2026-12-18T19:41:43Z"
  },
  "op:id1100013873263294": {
   "id": "op:id1100013873263294",
@@ -12221,7 +12249,21 @@
    "oddspapi_sport_id": 11
   },
   "status": "scheduled",
-  "names_resolved": true
+  "names_resolved": true,
+  "closing": {
+   "pinnacle": {
+    "home": 1.163,
+    "away": 5.62,
+    "ts": "2026-12-18T08:03:17Z"
+   },
+   "winamax": {
+    "away": 3.1,
+    "home": 1.21,
+    "ts": "2026-12-17T09:38:10Z"
+   }
+  },
+  "closing_source": "snapshot",
+  "closing_fetched": "2026-12-18T19:41:48Z"
  },
  "op:id1100013873263292": {
   "id": "op:id1100013873263292",
@@ -12624,6 +12666,482 @@
    "oddspapi_p2": "3409",
    "oddspapi_tournament": 132,
    "oddspapi_sport_id": 11
+  },
+  "status": "scheduled",
+  "names_resolved": true
+ },
+ "op:id1500023472909962": {
+  "id": "op:id1500023472909962",
+  "sport": "nhl",
+  "kind": "ice_hockey",
+  "home": "New York Rangers",
+  "away": "Nashville Predators",
+  "start": "2026-12-19T00:00:00Z",
+  "ids": {
+   "oddspapi": "id1500023472909962",
+   "oddspapi_p1": "3701",
+   "oddspapi_p2": "3705",
+   "oddspapi_tournament": 234,
+   "oddspapi_sport_id": 15
+  },
+  "status": "scheduled",
+  "names_resolved": true
+ },
+ "op:id1500023472909964": {
+  "id": "op:id1500023472909964",
+  "sport": "nhl",
+  "kind": "ice_hockey",
+  "home": "Philadelphia Flyers",
+  "away": "Detroit Red Wings",
+  "start": "2026-12-19T00:00:00Z",
+  "ids": {
+   "oddspapi": "id1500023472909964",
+   "oddspapi_p1": "3699",
+   "oddspapi_p2": "3685",
+   "oddspapi_tournament": 234,
+   "oddspapi_sport_id": 15
+  },
+  "status": "scheduled",
+  "names_resolved": true
+ },
+ "op:id1500023472909966": {
+  "id": "op:id1500023472909966",
+  "sport": "nhl",
+  "kind": "ice_hockey",
+  "home": "Pittsburgh Penguins",
+  "away": "Seattle Kraken",
+  "start": "2026-12-19T00:00:00Z",
+  "ids": {
+   "oddspapi": "id1500023472909966",
+   "oddspapi_p1": "3697",
+   "oddspapi_p2": "794340",
+   "oddspapi_tournament": 234,
+   "oddspapi_sport_id": 15
+  },
+  "status": "scheduled",
+  "names_resolved": true
+ },
+ "op:id1500023472909960": {
+  "id": "op:id1500023472909960",
+  "sport": "nhl",
+  "kind": "ice_hockey",
+  "home": "Buffalo Sabres",
+  "away": "Montreal Canadiens",
+  "start": "2026-12-19T00:30:00Z",
+  "ids": {
+   "oddspapi": "id1500023472909960",
+   "oddspapi_p1": "3678",
+   "oddspapi_p2": "3690",
+   "oddspapi_tournament": 234,
+   "oddspapi_sport_id": 15
+  },
+  "status": "scheduled",
+  "names_resolved": true
+ },
+ "op:id1500023472909968": {
+  "id": "op:id1500023472909968",
+  "sport": "nhl",
+  "kind": "ice_hockey",
+  "home": "Minnesota Wild",
+  "away": "Anaheim Ducks",
+  "start": "2026-12-19T01:00:00Z",
+  "ids": {
+   "oddspapi": "id1500023472909968",
+   "oddspapi_p1": "3689",
+   "oddspapi_p2": "3675",
+   "oddspapi_tournament": 234,
+   "oddspapi_sport_id": 15
+  },
+  "status": "scheduled",
+  "names_resolved": true
+ },
+ "op:id1500023472909970": {
+  "id": "op:id1500023472909970",
+  "sport": "nhl",
+  "kind": "ice_hockey",
+  "home": "Colorado Avalanche",
+  "away": "Carolina Hurricanes",
+  "start": "2026-12-19T02:00:00Z",
+  "ids": {
+   "oddspapi": "id1500023472909970",
+   "oddspapi_p1": "3682",
+   "oddspapi_p2": "3680",
+   "oddspapi_tournament": 234,
+   "oddspapi_sport_id": 15
+  },
+  "status": "scheduled",
+  "names_resolved": true
+ },
+ "op:id1500023472909972": {
+  "id": "op:id1500023472909972",
+  "sport": "nhl",
+  "kind": "ice_hockey",
+  "home": "Vegas Golden Knights",
+  "away": "New York Islanders",
+  "start": "2026-12-19T03:00:00Z",
+  "ids": {
+   "oddspapi": "id1500023472909972",
+   "oddspapi_p1": "344158",
+   "oddspapi_p2": "3703",
+   "oddspapi_tournament": 234,
+   "oddspapi_sport_id": 15
+  },
+  "status": "scheduled",
+  "names_resolved": true
+ },
+ "op:id1500023472909988": {
+  "id": "op:id1500023472909988",
+  "sport": "nhl",
+  "kind": "ice_hockey",
+  "home": "New Jersey Devils",
+  "away": "Boston Bruins",
+  "start": "2026-12-19T17:00:00Z",
+  "ids": {
+   "oddspapi": "id1500023472909988",
+   "oddspapi_p1": "3704",
+   "oddspapi_p2": "3677",
+   "oddspapi_tournament": 234,
+   "oddspapi_sport_id": 15
+  },
+  "status": "scheduled",
+  "names_resolved": true
+ },
+ "op:id1500023472909990": {
+  "id": "op:id1500023472909990",
+  "sport": "nhl",
+  "kind": "ice_hockey",
+  "home": "Florida Panthers",
+  "away": "Calgary Flames",
+  "start": "2026-12-19T18:00:00Z",
+  "ids": {
+   "oddspapi": "id1500023472909990",
+   "oddspapi_p1": "3687",
+   "oddspapi_p2": "3679",
+   "oddspapi_tournament": 234,
+   "oddspapi_sport_id": 15
+  },
+  "status": "scheduled",
+  "names_resolved": true
+ },
+ "op:id1500023472909992": {
+  "id": "op:id1500023472909992",
+  "sport": "nhl",
+  "kind": "ice_hockey",
+  "home": "Edmonton Oilers",
+  "away": "Utah Mammoth",
+  "start": "2026-12-19T20:30:00Z",
+  "ids": {
+   "oddspapi": "id1500023472909992",
+   "oddspapi_p1": "3686",
+   "oddspapi_p2": "1148725",
+   "oddspapi_tournament": 234,
+   "oddspapi_sport_id": 15
+  },
+  "status": "scheduled",
+  "names_resolved": true
+ },
+ "op:id1500023472909976": {
+  "id": "op:id1500023472909976",
+  "sport": "nhl",
+  "kind": "ice_hockey",
+  "home": "Toronto Maple Leafs",
+  "away": "Tampa Bay Lightning",
+  "start": "2026-12-20T00:00:00Z",
+  "ids": {
+   "oddspapi": "id1500023472909976",
+   "oddspapi_p1": "3693",
+   "oddspapi_p2": "3694",
+   "oddspapi_tournament": 234,
+   "oddspapi_sport_id": 15
+  },
+  "status": "scheduled",
+  "names_resolved": true
+ },
+ "op:id1500023472909978": {
+  "id": "op:id1500023472909978",
+  "sport": "nhl",
+  "kind": "ice_hockey",
+  "home": "Washington Capitals",
+  "away": "St. Louis Blues",
+  "start": "2026-12-20T00:00:00Z",
+  "ids": {
+   "oddspapi": "id1500023472909978",
+   "oddspapi_p1": "3691",
+   "oddspapi_p2": "3695",
+   "oddspapi_tournament": 234,
+   "oddspapi_sport_id": 15
+  },
+  "status": "scheduled",
+  "names_resolved": true
+ },
+ "op:id1500023472909980": {
+  "id": "op:id1500023472909980",
+  "sport": "nhl",
+  "kind": "ice_hockey",
+  "home": "Columbus Blue Jackets",
+  "away": "Los Angeles Kings",
+  "start": "2026-12-20T00:00:00Z",
+  "ids": {
+   "oddspapi": "id1500023472909980",
+   "oddspapi_p1": "3683",
+   "oddspapi_p2": "3688",
+   "oddspapi_tournament": 234,
+   "oddspapi_sport_id": 15
+  },
+  "status": "scheduled",
+  "names_resolved": true
+ },
+ "op:id1500023472909984": {
+  "id": "op:id1500023472909984",
+  "sport": "nhl",
+  "kind": "ice_hockey",
+  "home": "Winnipeg Jets",
+  "away": "Dallas Stars",
+  "start": "2026-12-20T00:00:00Z",
+  "ids": {
+   "oddspapi": "id1500023472909984",
+   "oddspapi_p1": "3676",
+   "oddspapi_p2": "3684",
+   "oddspapi_tournament": 234,
+   "oddspapi_sport_id": 15
+  },
+  "status": "scheduled",
+  "names_resolved": true
+ },
+ "op:id1500023472909986": {
+  "id": "op:id1500023472909986",
+  "sport": "nhl",
+  "kind": "ice_hockey",
+  "home": "Vancouver Canucks",
+  "away": "San Jose Sharks",
+  "start": "2026-12-20T03:00:00Z",
+  "ids": {
+   "oddspapi": "id1500023472909986",
+   "oddspapi_p1": "3692",
+   "oddspapi_p2": "3696",
+   "oddspapi_tournament": 234,
+   "oddspapi_sport_id": 15
+  },
+  "status": "scheduled",
+  "names_resolved": true
+ },
+ "op:id1500023472909982": {
+  "id": "op:id1500023472909982",
+  "sport": "nhl",
+  "kind": "ice_hockey",
+  "home": "Minnesota Wild",
+  "away": "Montreal Canadiens",
+  "start": "2026-12-20T00:00:00Z",
+  "ids": {
+   "oddspapi": "id1500023472909982",
+   "oddspapi_p1": "3689",
+   "oddspapi_p2": "3690",
+   "oddspapi_tournament": 234,
+   "oddspapi_sport_id": 15
+  },
+  "status": "scheduled",
+  "names_resolved": true
+ },
+ "op:id1400003171516200": {
+  "id": "op:id1400003171516200",
+  "sport": "nfl",
+  "kind": "american_football",
+  "home": "Indianapolis Colts",
+  "away": "Cincinnati Bengals",
+  "start": "2026-12-26T21:30:00Z",
+  "ids": {
+   "oddspapi": "id1400003171516200",
+   "oddspapi_p1": "4421",
+   "oddspapi_p2": "4416",
+   "oddspapi_tournament": 31,
+   "oddspapi_sport_id": 14
+  },
+  "status": "scheduled",
+  "names_resolved": true
+ },
+ "op:id1400003171516202": {
+  "id": "op:id1400003171516202",
+  "sport": "nfl",
+  "kind": "american_football",
+  "home": "Minnesota Vikings",
+  "away": "Washington Commanders",
+  "start": "2026-12-27T01:00:00Z",
+  "ids": {
+   "oddspapi": "id1400003171516202",
+   "oddspapi_p1": "4423",
+   "oddspapi_p2": "4432",
+   "oddspapi_tournament": 31,
+   "oddspapi_sport_id": 14
+  },
+  "status": "scheduled",
+  "names_resolved": true
+ },
+ "op:id1400003171516182": {
+  "id": "op:id1400003171516182",
+  "sport": "nfl",
+  "kind": "american_football",
+  "home": "Baltimore Ravens",
+  "away": "Cleveland Browns",
+  "start": "2026-12-27T18:00:00Z",
+  "ids": {
+   "oddspapi": "id1400003171516182",
+   "oddspapi_p1": "4413",
+   "oddspapi_p2": "4417",
+   "oddspapi_tournament": 31,
+   "oddspapi_sport_id": 14
+  },
+  "status": "scheduled",
+  "names_resolved": true
+ },
+ "op:id1400003171516184": {
+  "id": "op:id1400003171516184",
+  "sport": "nfl",
+  "kind": "american_football",
+  "home": "Miami Dolphins",
+  "away": "Los Angeles Chargers",
+  "start": "2026-12-27T18:00:00Z",
+  "ids": {
+   "oddspapi": "id1400003171516184",
+   "oddspapi_p1": "4287",
+   "oddspapi_p2": "4429",
+   "oddspapi_tournament": 31,
+   "oddspapi_sport_id": 14
+  },
+  "status": "scheduled",
+  "names_resolved": true
+ },
+ "op:id1400003171516186": {
+  "id": "op:id1400003171516186",
+  "sport": "nfl",
+  "kind": "american_football",
+  "home": "New Orleans Saints",
+  "away": "Arizona Cardinals",
+  "start": "2026-12-27T18:00:00Z",
+  "ids": {
+   "oddspapi": "id1400003171516186",
+   "oddspapi_p1": "4425",
+   "oddspapi_p2": "4412",
+   "oddspapi_tournament": 31,
+   "oddspapi_sport_id": 14
+  },
+  "status": "scheduled",
+  "names_resolved": true
+ },
+ "op:id1400003171516188": {
+  "id": "op:id1400003171516188",
+  "sport": "nfl",
+  "kind": "american_football",
+  "home": "New York Jets",
+  "away": "New England Patriots",
+  "start": "2026-12-27T18:00:00Z",
+  "ids": {
+   "oddspapi": "id1400003171516188",
+   "oddspapi_p1": "4427",
+   "oddspapi_p2": "4424",
+   "oddspapi_tournament": 31,
+   "oddspapi_sport_id": 14
+  },
+  "status": "scheduled",
+  "names_resolved": true
+ },
+ "op:id1400003171516198": {
+  "id": "op:id1400003171516198",
+  "sport": "nfl",
+  "kind": "american_football",
+  "home": "Atlanta Falcons",
+  "away": "Tampa Bay Buccaneers",
+  "start": "2026-12-27T18:00:00Z",
+  "ids": {
+   "oddspapi": "id1400003171516198",
+   "oddspapi_p1": "4393",
+   "oddspapi_p2": "4388",
+   "oddspapi_tournament": 31,
+   "oddspapi_sport_id": 14
+  },
+  "status": "scheduled",
+  "names_resolved": true
+ },
+ "op:id1400003171516204": {
+  "id": "op:id1400003171516204",
+  "sport": "nfl",
+  "kind": "american_football",
+  "home": "Pittsburgh Steelers",
+  "away": "Carolina Panthers",
+  "start": "2026-12-27T18:00:00Z",
+  "ids": {
+   "oddspapi": "id1400003171516204",
+   "oddspapi_p1": "4345",
+   "oddspapi_p2": "4415",
+   "oddspapi_tournament": 31,
+   "oddspapi_sport_id": 14
+  },
+  "status": "scheduled",
+  "names_resolved": true
+ },
+ "op:id1400003171516190": {
+  "id": "op:id1400003171516190",
+  "sport": "nfl",
+  "kind": "american_football",
+  "home": "Las Vegas Raiders",
+  "away": "Tennessee Titans",
+  "start": "2026-12-27T21:05:00Z",
+  "ids": {
+   "oddspapi": "id1400003171516190",
+   "oddspapi_p1": "4390",
+   "oddspapi_p2": "367364",
+   "oddspapi_tournament": 31,
+   "oddspapi_sport_id": 14
+  },
+  "status": "scheduled",
+  "names_resolved": true
+ },
+ "op:id1400003171516192": {
+  "id": "op:id1400003171516192",
+  "sport": "nfl",
+  "kind": "american_football",
+  "home": "Kansas City Chiefs",
+  "away": "San Francisco 49ers",
+  "start": "2026-12-27T21:25:00Z",
+  "ids": {
+   "oddspapi": "id1400003171516192",
+   "oddspapi_p1": "4422",
+   "oddspapi_p2": "4389",
+   "oddspapi_tournament": 31,
+   "oddspapi_sport_id": 14
+  },
+  "status": "scheduled",
+  "names_resolved": true
+ },
+ "op:id1400003171516194": {
+  "id": "op:id1400003171516194",
+  "sport": "nfl",
+  "kind": "american_football",
+  "home": "Dallas Cowboys",
+  "away": "Jacksonville Jaguars",
+  "start": "2026-12-28T01:20:00Z",
+  "ids": {
+   "oddspapi": "id1400003171516194",
+   "oddspapi_p1": "4392",
+   "oddspapi_p2": "4386",
+   "oddspapi_tournament": 31,
+   "oddspapi_sport_id": 14
+  },
+  "status": "scheduled",
+  "names_resolved": true
+ },
+ "op:id1400003171516196": {
+  "id": "op:id1400003171516196",
+  "sport": "nfl",
+  "kind": "american_football",
+  "home": "Detroit Lions",
+  "away": "New York Giants",
+  "start": "2026-12-29T01:15:00Z",
+  "ids": {
+   "oddspapi": "id1400003171516196",
+   "oddspapi_p1": "4419",
+   "oddspapi_p2": "4426",
+   "oddspapi_tournament": 31,
+   "oddspapi_sport_id": 14
   },
   "status": "scheduled",
   "names_resolved": true
