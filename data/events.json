@@ -1988,23 +1988,6 @@
   "status": "scheduled",
   "names_resolved": true
  },
- "op:id1400003171515978": {
-  "id": "op:id1400003171515978",
-  "sport": "nfl",
-  "kind": "american_football",
-  "home": "Seattle Seahawks",
-  "away": "Chicago Bears",
-  "start": "2026-11-03T01:15:00Z",
-  "ids": {
-   "oddspapi": "id1400003171515978",
-   "oddspapi_p1": "4430",
-   "oddspapi_p2": "4391",
-   "oddspapi_tournament": 31,
-   "oddspapi_sport_id": 14
-  },
-  "status": "scheduled",
-  "names_resolved": true
- },
  "op:id1100013273719428": {
   "id": "op:id1100013273719428",
   "sport": "nba",
@@ -3618,40 +3601,6 @@
    "at": "2026-11-03T03:53:40Z"
   }
  },
- "op:id1100013273719490": {
-  "id": "op:id1100013273719490",
-  "sport": "nba",
-  "kind": "basketball",
-  "home": "New York Knicks",
-  "away": "Brooklyn Nets",
-  "start": "2026-11-03T00:30:00Z",
-  "ids": {
-   "oddspapi": "id1100013273719490",
-   "oddspapi_p1": "3421",
-   "oddspapi_p2": "3436",
-   "oddspapi_tournament": 132,
-   "oddspapi_sport_id": 11
-  },
-  "status": "scheduled",
-  "names_resolved": true
- },
- "op:id1100013273719492": {
-  "id": "op:id1100013273719492",
-  "sport": "nba",
-  "kind": "basketball",
-  "home": "Orlando Magic",
-  "away": "Washington Wizards",
-  "start": "2026-11-03T00:30:00Z",
-  "ids": {
-   "oddspapi": "id1100013273719492",
-   "oddspapi_p1": "3437",
-   "oddspapi_p2": "3431",
-   "oddspapi_tournament": 132,
-   "oddspapi_sport_id": 11
-  },
-  "status": "scheduled",
-  "names_resolved": true
- },
  "op:id1100013273719494": {
   "id": "op:id1100013273719494",
   "sport": "nba",
@@ -3692,23 +3641,6 @@
    "at": "2026-11-03T03:53:40Z"
   }
  },
- "op:id1100013273719496": {
-  "id": "op:id1100013273719496",
-  "sport": "nba",
-  "kind": "basketball",
-  "home": "Dallas Mavericks",
-  "away": "Sacramento Kings",
-  "start": "2026-11-03T01:00:00Z",
-  "ids": {
-   "oddspapi": "id1100013273719496",
-   "oddspapi_p1": "3411",
-   "oddspapi_p2": "3413",
-   "oddspapi_tournament": 132,
-   "oddspapi_sport_id": 11
-  },
-  "status": "scheduled",
-  "names_resolved": true
- },
  "op:id1100013273719498": {
   "id": "op:id1100013273719498",
   "sport": "nba",
@@ -3748,23 +3680,6 @@
    "espn_id": "401909914",
    "at": "2026-11-03T03:53:40Z"
   }
- },
- "op:id1100013273719500": {
-  "id": "op:id1100013273719500",
-  "sport": "nba",
-  "kind": "basketball",
-  "home": "Minnesota Timberwolves",
-  "away": "Milwaukee Bucks",
-  "start": "2026-11-03T01:00:00Z",
-  "ids": {
-   "oddspapi": "id1100013273719500",
-   "oddspapi_p1": "3426",
-   "oddspapi_p2": "3410",
-   "oddspapi_tournament": 132,
-   "oddspapi_sport_id": 11
-  },
-  "status": "scheduled",
-  "names_resolved": true
  },
  "op:id1100013273719502": {
   "id": "op:id1100013273719502",
@@ -12147,7 +12062,7 @@
    "oddspapi_tournament": 138,
    "oddspapi_sport_id": 11
   },
-  "status": "scheduled",
+  "status": "finished",
   "names_resolved": true,
   "closing": {
    "pinnacle": {
@@ -12170,7 +12085,13 @@
    }
   },
   "closing_source": "oddspapi_history",
-  "closing_fetched": "2026-12-17T21:08:33Z"
+  "closing_fetched": "2026-12-17T21:08:33Z",
+  "result": {
+   "winner": "home",
+   "status": "settled",
+   "source": "oddspapi",
+   "at": "2026-12-18T01:25:28Z"
+  }
  },
  "op:id1100013873263282": {
   "id": "op:id1100013873263282",
@@ -12203,7 +12124,7 @@
    "oddspapi_tournament": 156,
    "oddspapi_sport_id": 11
   },
-  "status": "scheduled",
+  "status": "finished",
   "names_resolved": true,
   "closing": {
    "pinnacle": {
@@ -12226,7 +12147,13 @@
    }
   },
   "closing_source": "oddspapi_history",
-  "closing_fetched": "2026-12-17T21:08:28Z"
+  "closing_fetched": "2026-12-17T21:08:28Z",
+  "result": {
+   "winner": "home",
+   "status": "settled",
+   "source": "oddspapi",
+   "at": "2026-12-18T01:25:30Z"
+  }
  },
  "op:id1100013873263284": {
   "id": "op:id1100013873263284",
