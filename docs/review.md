@@ -1,6 +1,6 @@
 # BetLab — revue
 
-_Générée le 2026-12-18T01:25:30Z — simulation, aucun argent réel._
+_Générée le 2026-12-18T08:03:22Z — simulation, aucun argent réel._
 
 ## Stratégies
 
@@ -8,18 +8,18 @@ _Générée le 2026-12-18T01:25:30Z — simulation, aucun argent réel._
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
 | Valeur Pinnacle | 1000,00 € | 0,00 € | — | 0 (0) | — | — (0) | — | +0,0 % |
 | Valeur consensus | 1000,00 € | 0,00 € | — | 0 (0) | — | — (0) | — | +0,0 % |
-| Favoris prudents | 973,30 € | -26,70 € | -4,5 % | 63 (60) | 65 % | -7,4 % (61) | -12,5 | -4,2 % |
+| Favoris prudents | 963,57 € | -36,43 € | -6,0 % | 67 (61) | 64 % | -7,4 % (62) | -12,7 | -4,8 % |
 | Basket spécialiste | 1000,00 € | 0,00 € | — | 0 (0) | — | — (0) | — | +0,0 % |
 | Mouvement sharp | 1000,00 € | 0,00 € | — | 0 (0) | — | — (0) | — | +0,0 % |
-| Témoin | 1043,12 € | 43,12 € | +6,0 % | 76 (68) | 50 % | -9,9 % (70) | -11,9 | -10,5 % |
+| Témoin | 1058,02 € | 58,02 € | +8,0 % | 78 (69) | 51 % | -9,8 % (71) | -11,9 | -10,5 % |
 | Stats joueurs | 1000,00 € | 0,00 € | — | 0 (0) | — | — (0) | — | +0,0 % |
 
 ## Lecture
 
 - **Valeur Pinnacle** : 0 paris avec clôture — trop tôt pour conclure (objectif ≥ 200).
 - **Valeur consensus** : 0 paris avec clôture — trop tôt pour conclure (objectif ≥ 200).
-- **Favoris prudents** : CLV -7,4 % (z = -12,5) — paie la marge du bookmaker, pas d'avantage détectable.
-  - fait moins bien que le Témoin en bankroll (-26,70 € vs 43,12 €).
+- **Favoris prudents** : CLV -7,4 % (z = -12,7) — paie la marge du bookmaker, pas d'avantage détectable.
+  - fait moins bien que le Témoin en bankroll (-36,43 € vs 58,02 €).
 - **Basket spécialiste** : 0 paris avec clôture — trop tôt pour conclure (objectif ≥ 200).
 - **Mouvement sharp** : 0 paris avec clôture — trop tôt pour conclure (objectif ≥ 200).
 - **Stats joueurs** : 0 paris avec clôture — trop tôt pour conclure (objectif ≥ 200).
@@ -42,7 +42,7 @@ _Générée le 2026-12-18T01:25:30Z — simulation, aucun argent réel._
 
 ## Budget données
 
-- oddspapi : 53/250 ce mois (refus : 1)
+- oddspapi : 56/250 ce mois (refus : 1)
 - theoddsapi : 0/500 ce mois (refus : 0)
 
 ## Questions à se poser

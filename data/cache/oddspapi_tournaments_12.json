@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-14T07:43:49Z",
+ "fetched_at": "2026-12-18T08:03:20Z",
  "data": [
   {
    "tournamentId": 591,
@@ -6762,6 +6762,16 @@
    "liveFixtures": 0
   },
   {
+   "tournamentId": 4815,
+   "tournamentSlug": "atp-challenger-johannesburg-south-africa",
+   "tournamentName": "ATP Challenger Johannesburg, South Africa",
+   "categorySlug": "challenger",
+   "categoryName": "Challenger",
+   "futureFixtures": 0,
+   "upcomingFixtures": 0,
+   "liveFixtures": 0
+  },
+  {
    "tournamentId": 4827,
    "tournamentSlug": "itf-men-chengdu-china",
    "tournamentName": "ITF Men Chengdu, China",
@@ -6785,6 +6795,16 @@
    "tournamentId": 4839,
    "tournamentSlug": "wta-barcelona-spain",
    "tournamentName": "WTA Barcelona, Spain",
+   "categorySlug": "wta",
+   "categoryName": "WTA",
+   "futureFixtures": 0,
+   "upcomingFixtures": 0,
+   "liveFixtures": 0
+  },
+  {
+   "tournamentId": 4845,
+   "tournamentSlug": "wta-stuttgart-germany",
+   "tournamentName": "WTA Stuttgart, Germany",
    "categorySlug": "wta",
    "categoryName": "WTA",
    "futureFixtures": 0,
@@ -6842,6 +6862,16 @@
    "liveFixtures": 0
   },
   {
+   "tournamentId": 4875,
+   "tournamentSlug": "challenge-belgrade",
+   "tournamentName": "Challenge Belgrade",
+   "categorySlug": "challenger",
+   "categoryName": "Challenger",
+   "futureFixtures": 0,
+   "upcomingFixtures": 0,
+   "liveFixtures": 0
+  },
+  {
    "tournamentId": 4887,
    "tournamentSlug": "kazakhstan-f1",
    "tournamentName": "Kazakhstan F1",
@@ -6867,6 +6897,16 @@
    "tournamentName": "WTA Bangkok",
    "categorySlug": "wta",
    "categoryName": "WTA",
+   "futureFixtures": 0,
+   "upcomingFixtures": 0,
+   "liveFixtures": 0
+  },
+  {
+   "tournamentId": 4905,
+   "tournamentSlug": "atp-challenger-bangkok-thailand",
+   "tournamentName": "ATP Challenger Bangkok, Thailand",
+   "categorySlug": "challenger",
+   "categoryName": "Challenger",
    "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
@@ -9452,6 +9492,16 @@
    "liveFixtures": 0
   },
   {
+   "tournamentId": 6285,
+   "tournamentSlug": "chile-f14",
+   "tournamentName": "Chile F14",
+   "categorySlug": "itf-men",
+   "categoryName": "ITF Men",
+   "futureFixtures": 0,
+   "upcomingFixtures": 0,
+   "liveFixtures": 0
+  },
+  {
    "tournamentId": 6297,
    "tournamentSlug": "itf-women-la-marsa-tunisia",
    "tournamentName": "ITF Women La Marsa, Tunisia",
@@ -9475,6 +9525,16 @@
    "tournamentId": 6309,
    "tournamentSlug": "itf-rancagua-chile",
    "tournamentName": "ITF Rancagua, Chile",
+   "categorySlug": "itf-women",
+   "categoryName": "ITF Women",
+   "futureFixtures": 0,
+   "upcomingFixtures": 0,
+   "liveFixtures": 0
+  },
+  {
+   "tournamentId": 6315,
+   "tournamentSlug": "itf-women-toyota-japan",
+   "tournamentName": "ITF Women Toyota, Japan",
    "categorySlug": "itf-women",
    "categoryName": "ITF Women",
    "futureFixtures": 0,
@@ -9512,6 +9572,16 @@
    "liveFixtures": 0
   },
   {
+   "tournamentId": 6345,
+   "tournamentSlug": "mexico-f14",
+   "tournamentName": "Mexico F14",
+   "categorySlug": "itf-men",
+   "categoryName": "ITF Men",
+   "futureFixtures": 0,
+   "upcomingFixtures": 0,
+   "liveFixtures": 0
+  },
+  {
    "tournamentId": 6357,
    "tournamentSlug": "turkey-f34",
    "tournamentName": "Turkey F34",
@@ -9537,6 +9607,16 @@
    "tournamentName": "ITF Women Quito, Ecuador",
    "categorySlug": "itf-women",
    "categoryName": "ITF Women",
+   "futureFixtures": 0,
+   "upcomingFixtures": 0,
+   "liveFixtures": 0
+  },
+  {
+   "tournamentId": 6375,
+   "tournamentSlug": "itf-men-tehuacan-mexico",
+   "tournamentName": "ITF Men Tehuacan, Mexico",
+   "categorySlug": "itf-men",
+   "categoryName": "ITF Men",
    "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
@@ -14712,6 +14792,16 @@
    "liveFixtures": 0
   },
   {
+   "tournamentId": 9315,
+   "tournamentSlug": "itf-men-dharwad-india",
+   "tournamentName": "ITF Men Dharwad, India",
+   "categorySlug": "itf-men",
+   "categoryName": "ITF Men",
+   "futureFixtures": 0,
+   "upcomingFixtures": 0,
+   "liveFixtures": 0
+  },
+  {
    "tournamentId": 9327,
    "tournamentSlug": "wta-shenzhen-china",
    "tournamentName": "WTA Shenzhen, China",
@@ -14735,6 +14825,16 @@
    "tournamentId": 9339,
    "tournamentSlug": "itf-women-fort-de-france-france",
    "tournamentName": "ITF Women Fort-de-France, France",
+   "categorySlug": "itf-women",
+   "categoryName": "ITF Women",
+   "futureFixtures": 0,
+   "upcomingFixtures": 0,
+   "liveFixtures": 0
+  },
+  {
+   "tournamentId": 9345,
+   "tournamentSlug": "itf-women-saint-martin-guadeloupe-france",
+   "tournamentName": "ITF Women Saint Martin, Guadeloupe, France",
    "categorySlug": "itf-women",
    "categoryName": "ITF Women",
    "futureFixtures": 0,
@@ -14772,6 +14872,16 @@
    "liveFixtures": 0
   },
   {
+   "tournamentId": 9375,
+   "tournamentSlug": "itf-women-preston-great-britain",
+   "tournamentName": "ITF Women Preston, Great Britain",
+   "categorySlug": "itf-women",
+   "categoryName": "ITF Women",
+   "futureFixtures": 0,
+   "upcomingFixtures": 0,
+   "liveFixtures": 0
+  },
+  {
    "tournamentId": 9387,
    "tournamentSlug": "itf-women-andrezieux-boutheon-france",
    "tournamentName": "ITF Women Andrezieux-Boutheon, France",
@@ -14797,6 +14907,16 @@
    "tournamentName": "ITF Women Eilat, Israel",
    "categorySlug": "itf-women",
    "categoryName": "ITF Women",
+   "futureFixtures": 0,
+   "upcomingFixtures": 0,
+   "liveFixtures": 0
+  },
+  {
+   "tournamentId": 9405,
+   "tournamentSlug": "itf-men-tijuana-mexico",
+   "tournamentName": "ITF Men Tijuana, Mexico",
+   "categorySlug": "itf-men",
+   "categoryName": "ITF Men",
    "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
@@ -16442,6 +16562,16 @@
    "liveFixtures": 0
   },
   {
+   "tournamentId": 10335,
+   "tournamentSlug": "itf-men-caracas-venezuela",
+   "tournamentName": "ITF Men Caracas, Venezuela",
+   "categorySlug": "itf-men",
+   "categoryName": "ITF Men",
+   "futureFixtures": 0,
+   "upcomingFixtures": 0,
+   "liveFixtures": 0
+  },
+  {
    "tournamentId": 10347,
    "tournamentSlug": "itf-men-tianjin-china",
    "tournamentName": "ITF Men Tianjin, China",
@@ -16465,6 +16595,16 @@
    "tournamentId": 10359,
    "tournamentSlug": "itf-men-iasi-romania",
    "tournamentName": "ITF Men Iasi, Romania",
+   "categorySlug": "itf-men",
+   "categoryName": "ITF Men",
+   "futureFixtures": 0,
+   "upcomingFixtures": 0,
+   "liveFixtures": 0
+  },
+  {
+   "tournamentId": 10365,
+   "tournamentSlug": "itf-men-appiano-italy",
+   "tournamentName": "ITF Men Appiano, Italy",
    "categorySlug": "itf-men",
    "categoryName": "ITF Men",
    "futureFixtures": 0,
@@ -16502,6 +16642,16 @@
    "liveFixtures": 0
   },
   {
+   "tournamentId": 10395,
+   "tournamentSlug": "itf-men-natal-brazil",
+   "tournamentName": "ITF Men Natal, Brazil",
+   "categorySlug": "itf-men",
+   "categoryName": "ITF Men",
+   "futureFixtures": 0,
+   "upcomingFixtures": 0,
+   "liveFixtures": 0
+  },
+  {
    "tournamentId": 10407,
    "tournamentSlug": "itf-men-calgary-canada",
    "tournamentName": "ITF Men Calgary, Canada",
@@ -16525,6 +16675,16 @@
    "tournamentId": 10419,
    "tournamentSlug": "itf-women-brcko-bosnia-and-herzegovina",
    "tournamentName": "ITF Women Brcko, Bosnia & Herzegovina",
+   "categorySlug": "itf-women",
+   "categoryName": "ITF Women",
+   "futureFixtures": 0,
+   "upcomingFixtures": 0,
+   "liveFixtures": 0
+  },
+  {
+   "tournamentId": 10425,
+   "tournamentSlug": "itf-women-usak-turkey",
+   "tournamentName": "ITF Women Usak, Turkey",
    "categorySlug": "itf-women",
    "categoryName": "ITF Women",
    "futureFixtures": 0,
@@ -26292,6 +26452,16 @@
    "liveFixtures": 0
   },
   {
+   "tournamentId": 15734,
+   "tournamentSlug": "itf-kazakhstan-f1-men",
+   "tournamentName": "ITF Kazakhstan F1 Men",
+   "categorySlug": "itf-men",
+   "categoryName": "ITF Men",
+   "futureFixtures": 0,
+   "upcomingFixtures": 0,
+   "liveFixtures": 0
+  },
+  {
    "tournamentId": 15736,
    "tournamentSlug": "itf-egypt-f2-men",
    "tournamentName": "ITF Egypt F2 Men",
@@ -29542,6 +29712,16 @@
    "liveFixtures": 0
   },
   {
+   "tournamentId": 17564,
+   "tournamentSlug": "itf-serbia-04a-women",
+   "tournamentName": "ITF Serbia 04A, Women",
+   "categorySlug": "itf-women",
+   "categoryName": "ITF Women",
+   "futureFixtures": 0,
+   "upcomingFixtures": 0,
+   "liveFixtures": 0
+  },
+  {
    "tournamentId": 17656,
    "tournamentSlug": "itf-china-f4-men",
    "tournamentName": "ITF China F4 Men",
@@ -30762,6 +30942,16 @@
    "liveFixtures": 0
   },
   {
+   "tournamentId": 18312,
+   "tournamentSlug": "itf-south-korea-08a-women",
+   "tournamentName": "ITF South Korea 08A, Women",
+   "categorySlug": "itf-women",
+   "categoryName": "ITF Women",
+   "futureFixtures": 0,
+   "upcomingFixtures": 0,
+   "liveFixtures": 0
+  },
+  {
    "tournamentId": 18326,
    "tournamentSlug": "itf-poland-06a-women",
    "tournamentName": "ITF Poland 06A, Women",
@@ -30807,6 +30997,16 @@
    "tournamentName": "ITF Turkiye 29A, Women Doubles",
    "categorySlug": "itf-women",
    "categoryName": "ITF Women",
+   "futureFixtures": 0,
+   "upcomingFixtures": 0,
+   "liveFixtures": 0
+  },
+  {
+   "tournamentId": 18342,
+   "tournamentSlug": "atp-challenger-rome-2-italy",
+   "tournamentName": "ATP Challenger Rome 2, Italy",
+   "categorySlug": "challenger",
+   "categoryName": "Challenger",
    "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
@@ -30865,6 +31065,26 @@
    "tournamentId": 18370,
    "tournamentSlug": "itf-tunisia-f20-men",
    "tournamentName": "ITF Tunisia F20 Men",
+   "categorySlug": "itf-men",
+   "categoryName": "ITF Men",
+   "futureFixtures": 0,
+   "upcomingFixtures": 0,
+   "liveFixtures": 0
+  },
+  {
+   "tournamentId": 18372,
+   "tournamentSlug": "itf-turkey-f20-men",
+   "tournamentName": "ITF Turkey F20 Men",
+   "categorySlug": "itf-men",
+   "categoryName": "ITF Men",
+   "futureFixtures": 0,
+   "upcomingFixtures": 0,
+   "liveFixtures": 0
+  },
+  {
+   "tournamentId": 18374,
+   "tournamentSlug": "itf-ukraine-f3-men",
+   "tournamentName": "ITF Ukraine F3 Men",
    "categorySlug": "itf-men",
    "categoryName": "ITF Men",
    "futureFixtures": 0,
@@ -41345,6 +41565,16 @@
    "tournamentId": 25749,
    "tournamentSlug": "itf-ecuador-f2-men",
    "tournamentName": "ITF Ecuador F2 Men",
+   "categorySlug": "itf-men",
+   "categoryName": "ITF Men",
+   "futureFixtures": 0,
+   "upcomingFixtures": 0,
+   "liveFixtures": 0
+  },
+  {
+   "tournamentId": 25755,
+   "tournamentSlug": "itf-men-tanger-morocco",
+   "tournamentName": "ITF Men Tanger, Morocco",
    "categorySlug": "itf-men",
    "categoryName": "ITF Men",
    "futureFixtures": 0,
@@ -57654,7 +57884,7 @@
   {
    "tournamentId": 42073,
    "tournamentSlug": "atp-challenger-kigali-1-rwanda-men-singles",
-   "tournamentName": "ATP Challenger Kigali 1, Rwanda Men Singles",
+   "tournamentName": "ATP Challenger Kigali, Rwanda Men Singles",
    "categorySlug": "challenger",
    "categoryName": "Challenger",
    "futureFixtures": 0,
@@ -58222,6 +58452,16 @@
    "liveFixtures": 0
   },
   {
+   "tournamentId": 42793,
+   "tournamentSlug": "itf-jamaica-f2-men",
+   "tournamentName": "ITF Jamaica F2 Men",
+   "categorySlug": "itf-men",
+   "categoryName": "ITF Men",
+   "futureFixtures": 0,
+   "upcomingFixtures": 0,
+   "liveFixtures": 0
+  },
+  {
    "tournamentId": 42837,
    "tournamentSlug": "atp-challenger-porto-2-portugal",
    "tournamentName": "ATP Challenger Porto 2, Portugal",
@@ -58255,6 +58495,16 @@
    "tournamentId": 42849,
    "tournamentSlug": "itf-croatia-f10-men",
    "tournamentName": "ITF Croatia F10 Men",
+   "categorySlug": "itf-men",
+   "categoryName": "ITF Men",
+   "futureFixtures": 0,
+   "upcomingFixtures": 0,
+   "liveFixtures": 0
+  },
+  {
+   "tournamentId": 42855,
+   "tournamentSlug": "itf-jamaica-f3-men",
+   "tournamentName": "ITF Jamaica F3 Men",
    "categorySlug": "itf-men",
    "categoryName": "ITF Men",
    "futureFixtures": 0,
@@ -74428,8 +74678,8 @@
    "categorySlug": "utr-women",
    "categoryName": "UTR Women",
    "futureFixtures": 0,
-   "upcomingFixtures": 6,
-   "liveFixtures": 0
+   "upcomingFixtures": 5,
+   "liveFixtures": 1
   },
   {
    "tournamentId": 54312,
@@ -74677,6 +74927,56 @@
    "tournamentName": "WTA 125K Perth 2, Australia Women Doubles",
    "categorySlug": "wta-125k",
    "categoryName": "WTA 125K",
+   "futureFixtures": 0,
+   "upcomingFixtures": 0,
+   "liveFixtures": 0
+  },
+  {
+   "tournamentId": 54436,
+   "tournamentSlug": "atp-challenger-pune-2-india",
+   "tournamentName": "ATP Challenger Pune 2, India",
+   "categorySlug": "challenger",
+   "categoryName": "Challenger",
+   "futureFixtures": 0,
+   "upcomingFixtures": 0,
+   "liveFixtures": 0
+  },
+  {
+   "tournamentId": 54438,
+   "tournamentSlug": "atp-challenger-pune-2-india-men-singles",
+   "tournamentName": "ATP Challenger Pune 2, India Men Singles",
+   "categorySlug": "challenger",
+   "categoryName": "Challenger",
+   "futureFixtures": 0,
+   "upcomingFixtures": 0,
+   "liveFixtures": 0
+  },
+  {
+   "tournamentId": 54440,
+   "tournamentSlug": "atp-challenger-pune-2-india-men-doubles",
+   "tournamentName": "ATP Challenger Pune 2, India Men Doubles",
+   "categorySlug": "challenger",
+   "categoryName": "Challenger",
+   "futureFixtures": 0,
+   "upcomingFixtures": 0,
+   "liveFixtures": 0
+  },
+  {
+   "tournamentId": 54454,
+   "tournamentSlug": "srl-winter-invitational-lima-per",
+   "tournamentName": "SRL Winter Invitational Lima, PER",
+   "categorySlug": "simulated-reality",
+   "categoryName": "Simulated Reality",
+   "futureFixtures": 0,
+   "upcomingFixtures": 0,
+   "liveFixtures": 0
+  },
+  {
+   "tournamentId": 54456,
+   "tournamentSlug": "srl-winter-invitational-izmir-tur-women",
+   "tournamentName": "SRL Winter Invitational Izmir, TUR, Women",
+   "categorySlug": "simulated-reality-women",
+   "categoryName": "Simulated Reality Women",
    "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0

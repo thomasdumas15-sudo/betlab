@@ -3721,23 +3721,6 @@
    "at": "2026-11-03T04:55:58Z"
   }
  },
- "op:id1100013273719506": {
-  "id": "op:id1100013273719506",
-  "sport": "nba",
-  "kind": "basketball",
-  "home": "San Antonio Spurs",
-  "away": "Utah Jazz",
-  "start": "2026-11-03T01:30:00Z",
-  "ids": {
-   "oddspapi": "id1100013273719506",
-   "oddspapi_p1": "3429",
-   "oddspapi_p2": "3434",
-   "oddspapi_tournament": 132,
-   "oddspapi_sport_id": 11
-  },
-  "status": "scheduled",
-  "names_resolved": true
- },
  "op:id1100013273719508": {
   "id": "op:id1100013273719508",
   "sport": "nba",
@@ -3857,23 +3840,6 @@
    "espn_id": "401909920",
    "at": "2026-11-03T07:06:40Z"
   }
- },
- "op:id1100013273719514": {
-  "id": "op:id1100013273719514",
-  "sport": "nba",
-  "kind": "basketball",
-  "home": "Los Angeles Lakers",
-  "away": "Miami Heat",
-  "start": "2026-11-03T03:00:00Z",
-  "ids": {
-   "oddspapi": "id1100013273719514",
-   "oddspapi_p1": "3427",
-   "oddspapi_p2": "3435",
-   "oddspapi_tournament": 132,
-   "oddspapi_sport_id": 11
-  },
-  "status": "scheduled",
-  "names_resolved": true
  },
  "op:id1100013873263132": {
   "id": "op:id1100013873263132",
@@ -12407,8 +12373,39 @@
    "oddspapi_tournament": 132,
    "oddspapi_sport_id": 11
   },
-  "status": "scheduled",
-  "names_resolved": true
+  "status": "finished",
+  "names_resolved": true,
+  "closing": {
+   "pinnacle": {
+    "home": 1.632,
+    "away": 2.42,
+    "ts": "2026-12-18T01:59:05Z",
+    "open": {
+     "home": 1.35,
+     "away": 3.39
+    }
+   },
+   "winamax": {
+    "home": 1.54,
+    "away": 2.4,
+    "ts": "2026-12-17T14:50:25Z",
+    "open": {
+     "home": 1.31,
+     "away": 2.5
+    }
+   }
+  },
+  "closing_source": "oddspapi_history",
+  "closing_fetched": "2026-12-18T08:03:22Z",
+  "result": {
+   "winner": "away",
+   "status": "settled",
+   "home_score": 115,
+   "away_score": 122,
+   "source": "espn",
+   "espn_id": "401910132",
+   "at": "2026-12-18T08:03:22Z"
+  }
  },
  "op:id1100013273719966": {
   "id": "op:id1100013273719966",
@@ -12439,6 +12436,193 @@
    "oddspapi_p1": "476414",
    "oddspapi_p2": "5627",
    "oddspapi_tournament": 156,
+   "oddspapi_sport_id": 11
+  },
+  "status": "scheduled",
+  "names_resolved": true
+ },
+ "op:id1100013273719948": {
+  "id": "op:id1100013273719948",
+  "sport": "nba",
+  "kind": "basketball",
+  "home": "Charlotte Hornets",
+  "away": "Oklahoma City Thunder",
+  "start": "2026-12-19T00:00:00Z",
+  "ids": {
+   "oddspapi": "id1100013273719948",
+   "oddspapi_p1": "3430",
+   "oddspapi_p2": "3418",
+   "oddspapi_tournament": 132,
+   "oddspapi_sport_id": 11
+  },
+  "status": "scheduled",
+  "names_resolved": true
+ },
+ "op:id1100013273719952": {
+  "id": "op:id1100013273719952",
+  "sport": "nba",
+  "kind": "basketball",
+  "home": "Washington Wizards",
+  "away": "New York Knicks",
+  "start": "2026-12-19T00:00:00Z",
+  "ids": {
+   "oddspapi": "id1100013273719952",
+   "oddspapi_p1": "3431",
+   "oddspapi_p2": "3421",
+   "oddspapi_tournament": 132,
+   "oddspapi_sport_id": 11
+  },
+  "status": "scheduled",
+  "names_resolved": true
+ },
+ "op:id1100013273719960": {
+  "id": "op:id1100013273719960",
+  "sport": "nba",
+  "kind": "basketball",
+  "home": "Toronto Raptors",
+  "away": "Golden State Warriors",
+  "start": "2026-12-19T00:00:00Z",
+  "ids": {
+   "oddspapi": "id1100013273719960",
+   "oddspapi_p1": "3433",
+   "oddspapi_p2": "3428",
+   "oddspapi_tournament": 132,
+   "oddspapi_sport_id": 11
+  },
+  "status": "scheduled",
+  "names_resolved": true
+ },
+ "op:id1100013273719954": {
+  "id": "op:id1100013273719954",
+  "sport": "nba",
+  "kind": "basketball",
+  "home": "Boston Celtics",
+  "away": "Utah Jazz",
+  "start": "2026-12-19T00:30:00Z",
+  "ids": {
+   "oddspapi": "id1100013273719954",
+   "oddspapi_p1": "3422",
+   "oddspapi_p2": "3434",
+   "oddspapi_tournament": 132,
+   "oddspapi_sport_id": 11
+  },
+  "status": "scheduled",
+  "names_resolved": true
+ },
+ "op:id1100013273719956": {
+  "id": "op:id1100013273719956",
+  "sport": "nba",
+  "kind": "basketball",
+  "home": "Brooklyn Nets",
+  "away": "Orlando Magic",
+  "start": "2026-12-19T00:30:00Z",
+  "ids": {
+   "oddspapi": "id1100013273719956",
+   "oddspapi_p1": "3436",
+   "oddspapi_p2": "3437",
+   "oddspapi_tournament": 132,
+   "oddspapi_sport_id": 11
+  },
+  "status": "scheduled",
+  "names_resolved": true
+ },
+ "op:id1100013273719958": {
+  "id": "op:id1100013273719958",
+  "sport": "nba",
+  "kind": "basketball",
+  "home": "Detroit Pistons",
+  "away": "Cleveland Cavaliers",
+  "start": "2026-12-19T00:30:00Z",
+  "ids": {
+   "oddspapi": "id1100013273719958",
+   "oddspapi_p1": "3424",
+   "oddspapi_p2": "3432",
+   "oddspapi_tournament": 132,
+   "oddspapi_sport_id": 11
+  },
+  "status": "scheduled",
+  "names_resolved": true
+ },
+ "op:id1100013273719950": {
+  "id": "op:id1100013273719950",
+  "sport": "nba",
+  "kind": "basketball",
+  "home": "Miami Heat",
+  "away": "LA Clippers",
+  "start": "2026-12-19T01:00:00Z",
+  "ids": {
+   "oddspapi": "id1100013273719950",
+   "oddspapi_p1": "3435",
+   "oddspapi_p2": "3425",
+   "oddspapi_tournament": 132,
+   "oddspapi_sport_id": 11
+  },
+  "status": "scheduled",
+  "names_resolved": true
+ },
+ "op:id1100013273719962": {
+  "id": "op:id1100013273719962",
+  "sport": "nba",
+  "kind": "basketball",
+  "home": "Memphis Grizzlies",
+  "away": "Houston Rockets",
+  "start": "2026-12-19T01:00:00Z",
+  "ids": {
+   "oddspapi": "id1100013273719962",
+   "oddspapi_p1": "3415",
+   "oddspapi_p2": "3412",
+   "oddspapi_tournament": 132,
+   "oddspapi_sport_id": 11
+  },
+  "status": "scheduled",
+  "names_resolved": true
+ },
+ "op:id1100013273719964": {
+  "id": "op:id1100013273719964",
+  "sport": "nba",
+  "kind": "basketball",
+  "home": "Milwaukee Bucks",
+  "away": "Phoenix Suns",
+  "start": "2026-12-19T01:00:00Z",
+  "ids": {
+   "oddspapi": "id1100013273719964",
+   "oddspapi_p1": "3410",
+   "oddspapi_p2": "3416",
+   "oddspapi_tournament": 132,
+   "oddspapi_sport_id": 11
+  },
+  "status": "scheduled",
+  "names_resolved": true
+ },
+ "op:id1100013273719968": {
+  "id": "op:id1100013273719968",
+  "sport": "nba",
+  "kind": "basketball",
+  "home": "New Orleans Pelicans",
+  "away": "Sacramento Kings",
+  "start": "2026-12-19T01:00:00Z",
+  "ids": {
+   "oddspapi": "id1100013273719968",
+   "oddspapi_p1": "5539",
+   "oddspapi_p2": "3413",
+   "oddspapi_tournament": 132,
+   "oddspapi_sport_id": 11
+  },
+  "status": "scheduled",
+  "names_resolved": true
+ },
+ "op:id1100013273719970": {
+  "id": "op:id1100013273719970",
+  "sport": "nba",
+  "kind": "basketball",
+  "home": "San Antonio Spurs",
+  "away": "Chicago Bulls",
+  "start": "2026-12-19T01:00:00Z",
+  "ids": {
+   "oddspapi": "id1100013273719970",
+   "oddspapi_p1": "3429",
+   "oddspapi_p2": "3409",
+   "oddspapi_tournament": 132,
    "oddspapi_sport_id": 11
   },
   "status": "scheduled",

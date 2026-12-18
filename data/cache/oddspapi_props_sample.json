@@ -1,40 +1,128 @@
 {
- "fetched_at": "2026-12-17T21:08:27Z",
+ "fetched_at": "2026-12-18T08:03:20Z",
  "data": {
   "pinnacle": {
-   "marketId": "111684",
+   "marketId": "111732",
    "raw": {
-    "bookmakerMarketId": "1642008723/6741745792/1642339141",
+    "bookmakerMarketId": "1642095570/6742330603/1642374967",
     "marketActive": true,
     "outcomes": {
-     "111685": {
+     "111732": {
       "players": {
-       "2228634": {
+       "1307702": {
         "active": true,
         "betslip": null,
-        "bookmakerOutcomeId": "1642339143",
+        "bookmakerOutcomeId": "1642374968",
         "bookmakerChangedAt": null,
-        "changedAt": "2026-12-17T21:03:31.106Z",
-        "limit": 495.0,
-        "playerName": "Cissoko, Sidy",
-        "price": 1.757,
-        "priceAmerican": "-132",
-        "priceFractional": "53/70",
+        "changedAt": "2026-12-18T05:46:34.580Z",
+        "limit": 202.0,
+        "playerName": "Gilgeous-Alexander, Shai",
+        "price": 1.925,
+        "priceAmerican": "-108",
+        "priceFractional": "37/40",
         "mainLine": false,
         "exchangeMeta": null
        }
       }
      },
-     "111684": {
+     "111733": {
       "players": {
-       "2228634": {
+       "1307702": {
         "active": true,
         "betslip": null,
-        "bookmakerOutcomeId": "1642339142",
+        "bookmakerOutcomeId": "1642374969",
         "bookmakerChangedAt": null,
-        "changedAt": "2026-12-17T21:03:31.106Z",
-        "limit": 375.0,
-        "playerName": "Cissoko, Sidy",
+        "changedAt": "2026-12-18T05:46:34.580Z",
+        "limit": 230.0,
+        "playerName": "Gilgeous-Alexander, Shai",
+        "price": 1.813,
+        "priceAmerican": "-123",
+        "priceFractional": "74/91",
+        "mainLine": false,
+        "exchangeMeta": null
+       }
+      }
+     }
+    }
+   },
+   "parsed": {
+    "ts": "2026-12-18T08:03:17Z",
+    "event_id": "op:id1100013273719948",
+    "provider": "oddspapi",
+    "book": "pinnacle",
+    "market": "prop:points:1307702:31.5",
+    "line": 31.5,
+    "prices": {
+     "over": 1.925,
+     "under": 1.813
+    },
+    "player": "Shai Gilgeous-Alexander",
+    "player_id": "1307702",
+    "stat": "points"
+   }
+  },
+  "winamax": {
+   "marketId": "111770",
+   "raw": {
+    "bookmakerMarketId": "768649733",
+    "marketActive": true,
+    "outcomes": {
+     "111770": {
+      "players": {
+       "2829669": {
+        "active": true,
+        "betslip": null,
+        "bookmakerOutcomeId": "2376488292",
+        "bookmakerChangedAt": null,
+        "changedAt": "2026-12-18T07:37:51.625Z",
+        "limit": null,
+        "playerName": "Bailey, Ace",
+        "price": 1.62,
+        "priceAmerican": "-161",
+        "priceFractional": "31/50",
+        "mainLine": false,
+        "exchangeMeta": null
+       },
+       "608072": {
+        "active": true,
+        "betslip": null,
+        "bookmakerOutcomeId": "2376488699",
+        "bookmakerChangedAt": null,
+        "changedAt": "2026-12-18T07:38:22.077Z",
+        "limit": null,
+        "playerName": "George, Paul",
+        "price": 1.46,
+        "priceAmerican": "-217",
+        "priceFractional": "23/50",
+        "mainLine": false,
+        "exchangeMeta": null
+       }
+      }
+     },
+     "111771": {
+      "players": {
+       "2829669": {
+        "active": true,
+        "betslip": null,
+        "bookmakerOutcomeId": "2376488293",
+        "bookmakerChangedAt": null,
+        "changedAt": "2026-12-18T07:37:51.625Z",
+        "limit": null,
+        "playerName": "Bailey, Ace",
+        "price": 1.84,
+        "priceAmerican": "-119",
+        "priceFractional": "21/25",
+        "mainLine": false,
+        "exchangeMeta": null
+       },
+       "608072": {
+        "active": true,
+        "betslip": null,
+        "bookmakerOutcomeId": "2376488700",
+        "bookmakerChangedAt": null,
+        "changedAt": "2026-12-18T07:38:22.077Z",
+        "limit": null,
+        "playerName": "George, Paul",
         "price": 2.0,
         "priceAmerican": "100",
         "priceFractional": "1/1",
@@ -46,78 +134,18 @@
     }
    },
    "parsed": {
-    "ts": "2026-12-17T21:08:24Z",
-    "event_id": "op:id1100013273719942",
-    "provider": "oddspapi",
-    "book": "pinnacle",
-    "market": "prop:points:2228634:7.5",
-    "line": 7.5,
-    "prices": {
-     "under": 1.757,
-     "over": 2.0
-    },
-    "player": "Sidy Cissoko",
-    "player_id": "2228634",
-    "stat": "points"
-   }
-  },
-  "winamax": {
-   "marketId": "111784",
-   "raw": {
-    "bookmakerMarketId": "768264458",
-    "marketActive": true,
-    "outcomes": {
-     "111785": {
-      "players": {
-       "607468": {
-        "active": true,
-        "betslip": null,
-        "bookmakerOutcomeId": "2375378648",
-        "bookmakerChangedAt": null,
-        "changedAt": "2026-12-17T17:03:37.440Z",
-        "limit": null,
-        "playerName": "Jokic, Nikola",
-        "price": 1.84,
-        "priceAmerican": "-119",
-        "priceFractional": "21/25",
-        "mainLine": false,
-        "exchangeMeta": null
-       }
-      }
-     },
-     "111784": {
-      "players": {
-       "607468": {
-        "active": true,
-        "betslip": null,
-        "bookmakerOutcomeId": "2375378647",
-        "bookmakerChangedAt": null,
-        "changedAt": "2026-12-17T17:03:37.440Z",
-        "limit": null,
-        "playerName": "Jokic, Nikola",
-        "price": 1.62,
-        "priceAmerican": "-161",
-        "priceFractional": "31/50",
-        "mainLine": false,
-        "exchangeMeta": null
-       }
-      }
-     }
-    }
-   },
-   "parsed": {
-    "ts": "2026-12-17T21:08:24Z",
-    "event_id": "op:id1100013273719946",
+    "ts": "2026-12-18T08:03:17Z",
+    "event_id": "op:id1100013273719954",
     "provider": "oddspapi",
     "book": "winamax",
-    "market": "prop:rebounds:607468:11.5",
-    "line": 11.5,
+    "market": "prop:rebounds:2829669:4.5",
+    "line": 4.5,
     "prices": {
-     "under": 1.84,
-     "over": 1.62
+     "over": 1.62,
+     "under": 1.84
     },
-    "player": "Nikola Jokic",
-    "player_id": "607468",
+    "player": "Ace Bailey",
+    "player_id": "2829669",
     "stat": "rebounds"
    }
   }
