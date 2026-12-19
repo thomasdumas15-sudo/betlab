@@ -1,239 +1,43 @@
 {
- "fetched_at": "2026-12-18T19:41:38Z",
+ "fetched_at": "2026-12-19T10:39:52Z",
  "data": {
   "pinnacle": {
-   "marketId": "15118",
+   "marketId": "111770",
    "raw": {
-    "bookmakerMarketId": "1642100887/6743693460/1642414050",
+    "bookmakerMarketId": "1642166481/6745192400/1642443739",
     "marketActive": true,
     "outcomes": {
-     "15119": {
+     "111770": {
       "players": {
-       "311278": {
+       "1876124": {
         "active": true,
         "betslip": null,
-        "bookmakerOutcomeId": "1642414037",
+        "bookmakerOutcomeId": "1642443740",
         "bookmakerChangedAt": null,
-        "changedAt": "2026-12-18T15:16:57.762Z",
-        "limit": 165.0,
-        "playerName": "Miller, J.T.",
-        "price": 1.757,
-        "priceAmerican": "-132",
-        "priceFractional": "53/70",
-        "mainLine": false,
-        "exchangeMeta": null
-       },
-       "606960": {
-        "active": true,
-        "betslip": null,
-        "bookmakerOutcomeId": "1642414052",
-        "bookmakerChangedAt": null,
-        "changedAt": "2026-12-18T19:21:00.636Z",
-        "limit": 428.0,
-        "playerName": "Marchessault, Jonathan",
-        "price": 1.292,
-        "priceAmerican": "-342",
-        "priceFractional": "26/89",
-        "mainLine": false,
-        "exchangeMeta": null
-       },
-       "42457": {
-        "active": true,
-        "betslip": null,
-        "bookmakerOutcomeId": "1642414121",
-        "bookmakerChangedAt": null,
-        "changedAt": "2026-12-18T15:16:57.762Z",
-        "limit": 217.0,
-        "playerName": "Stamkos, Steven",
-        "price": 1.574,
-        "priceAmerican": "-174",
-        "priceFractional": "31/54",
-        "mainLine": false,
-        "exchangeMeta": null
-       },
-       "1497861": {
-        "active": true,
-        "betslip": null,
-        "bookmakerOutcomeId": "1642414103",
-        "bookmakerChangedAt": null,
-        "changedAt": "2026-12-18T17:12:23.232Z",
-        "limit": 162.0,
-        "playerName": "O'Reilly, Ryan",
-        "price": 1.769,
-        "priceAmerican": "-130",
-        "priceFractional": "10/13",
-        "mainLine": false,
-        "exchangeMeta": null
-       },
-       "148293": {
-        "active": true,
-        "betslip": null,
-        "bookmakerOutcomeId": "1642414025",
-        "bookmakerChangedAt": null,
-        "changedAt": "2026-12-18T18:24:39.780Z",
-        "limit": 192.0,
-        "playerName": "Forsberg, Filip",
-        "price": 1.649,
-        "priceAmerican": "-154",
-        "priceFractional": "61/94",
-        "mainLine": false,
-        "exchangeMeta": null
-       },
-       "145201": {
-        "active": true,
-        "betslip": null,
-        "bookmakerOutcomeId": "1642414073",
-        "bookmakerChangedAt": null,
-        "changedAt": "2026-12-18T18:57:04.459Z",
-        "limit": 206.0,
-        "playerName": "Zibanejad, Mika",
-        "price": 1.606,
-        "priceAmerican": "-165",
-        "priceFractional": "20/33",
-        "mainLine": false,
-        "exchangeMeta": null
-       },
-       "45255": {
-        "active": true,
-        "betslip": null,
-        "bookmakerOutcomeId": "1642414088",
-        "bookmakerChangedAt": null,
-        "changedAt": "2026-12-18T18:58:30.128Z",
-        "limit": 126.0,
-        "playerName": "Josi, Roman",
-        "price": 1.99,
-        "priceAmerican": "-101",
-        "priceFractional": "99/100",
-        "mainLine": false,
-        "exchangeMeta": null
-       },
-       "984105": {
-        "active": true,
-        "betslip": null,
-        "bookmakerOutcomeId": "1642414019",
-        "bookmakerChangedAt": null,
-        "changedAt": "2026-12-18T18:17:25.608Z",
-        "limit": 125.0,
-        "playerName": "Fox, Adam",
-        "price": 2.0,
-        "priceAmerican": "100",
-        "priceFractional": "1/1",
+        "changedAt": "2026-12-19T06:26:29.834Z",
+        "limit": 240.0,
+        "playerName": "Camara, Toumani",
+        "price": 1.781,
+        "priceAmerican": "-128",
+        "priceFractional": "57/73",
         "mainLine": false,
         "exchangeMeta": null
        }
       }
      },
-     "15118": {
+     "111771": {
       "players": {
-       "1497861": {
+       "1876124": {
         "active": true,
         "betslip": null,
-        "bookmakerOutcomeId": "1642414102",
+        "bookmakerOutcomeId": "1642443741",
         "bookmakerChangedAt": null,
-        "changedAt": "2026-12-18T17:12:23.232Z",
-        "limit": 127.0,
-        "playerName": "O'Reilly, Ryan",
-        "price": 1.98,
-        "priceAmerican": "-102",
-        "priceFractional": "49/50",
-        "mainLine": false,
-        "exchangeMeta": null
-       },
-       "606960": {
-        "active": true,
-        "betslip": null,
-        "bookmakerOutcomeId": "1642414051",
-        "bookmakerChangedAt": null,
-        "changedAt": "2026-12-18T19:21:00.636Z",
-        "limit": 125.0,
-        "playerName": "Marchessault, Jonathan",
-        "price": 3.38,
-        "priceAmerican": "238",
-        "priceFractional": "119/50",
-        "mainLine": false,
-        "exchangeMeta": null
-       },
-       "984105": {
-        "active": true,
-        "betslip": null,
-        "bookmakerOutcomeId": "1642414018",
-        "bookmakerChangedAt": null,
-        "changedAt": "2026-12-18T18:17:25.608Z",
-        "limit": 165.0,
-        "playerName": "Fox, Adam",
-        "price": 1.757,
-        "priceAmerican": "-132",
-        "priceFractional": "53/70",
-        "mainLine": false,
-        "exchangeMeta": null
-       },
-       "148293": {
-        "active": true,
-        "betslip": null,
-        "bookmakerOutcomeId": "1642414024",
-        "bookmakerChangedAt": null,
-        "changedAt": "2026-12-18T18:24:39.780Z",
-        "limit": 125.0,
-        "playerName": "Forsberg, Filip",
-        "price": 2.16,
-        "priceAmerican": "116",
-        "priceFractional": "29/25",
-        "mainLine": false,
-        "exchangeMeta": null
-       },
-       "311278": {
-        "active": true,
-        "betslip": null,
-        "bookmakerOutcomeId": "1642414036",
-        "bookmakerChangedAt": null,
-        "changedAt": "2026-12-18T15:16:57.762Z",
-        "limit": 125.0,
-        "playerName": "Miller, J.T.",
-        "price": 2.0,
-        "priceAmerican": "100",
-        "priceFractional": "1/1",
-        "mainLine": false,
-        "exchangeMeta": null
-       },
-       "45255": {
-        "active": true,
-        "betslip": null,
-        "bookmakerOutcomeId": "1642414087",
-        "bookmakerChangedAt": null,
-        "changedAt": "2026-12-18T18:58:30.128Z",
-        "limit": 163.0,
-        "playerName": "Josi, Roman",
-        "price": 1.763,
-        "priceAmerican": "-131",
-        "priceFractional": "74/97",
-        "mainLine": false,
-        "exchangeMeta": null
-       },
-       "145201": {
-        "active": true,
-        "betslip": null,
-        "bookmakerOutcomeId": "1642414072",
-        "bookmakerChangedAt": null,
-        "changedAt": "2026-12-18T18:57:04.459Z",
-        "limit": 125.0,
-        "playerName": "Zibanejad, Mika",
-        "price": 2.23,
-        "priceAmerican": "123",
-        "priceFractional": "123/100",
-        "mainLine": false,
-        "exchangeMeta": null
-       },
-       "42457": {
-        "active": true,
-        "betslip": null,
-        "bookmakerOutcomeId": "1642414120",
-        "bookmakerChangedAt": null,
-        "changedAt": "2026-12-18T15:16:57.762Z",
-        "limit": 125.0,
-        "playerName": "Stamkos, Steven",
-        "price": 2.3,
-        "priceAmerican": "130",
-        "priceFractional": "13/10",
+        "changedAt": "2026-12-19T06:26:29.834Z",
+        "limit": 195.0,
+        "playerName": "Camara, Toumani",
+        "price": 1.961,
+        "priceAmerican": "-104",
+        "priceFractional": "74/77",
         "mainLine": false,
         "exchangeMeta": null
        }
@@ -242,19 +46,79 @@
     }
    },
    "parsed": {
-    "ts": "2026-12-18T19:41:35Z",
-    "event_id": "op:id1500023472909962",
+    "ts": "2026-12-19T10:39:50Z",
+    "event_id": "op:id1100013273719972",
     "provider": "oddspapi",
     "book": "pinnacle",
-    "market": "prop:assists:311278:0.5",
-    "line": 0.5,
+    "market": "prop:rebounds:1876124:4.5",
+    "line": 4.5,
     "prices": {
-     "under": 1.757,
-     "over": 2.0
+     "over": 1.781,
+     "under": 1.961
     },
-    "player": "J.T. Miller",
-    "player_id": "311278",
-    "stat": "assists"
+    "player": "Toumani Camara",
+    "player_id": "1876124",
+    "stat": "rebounds"
+   }
+  },
+  "winamax": {
+   "marketId": "111784",
+   "raw": {
+    "bookmakerMarketId": "769472569",
+    "marketActive": true,
+    "outcomes": {
+     "111785": {
+      "players": {
+       "2439943": {
+        "active": true,
+        "betslip": null,
+        "bookmakerOutcomeId": "2378740761",
+        "bookmakerChangedAt": null,
+        "changedAt": "2026-12-19T09:18:03.189Z",
+        "limit": null,
+        "playerName": "Clingan, Donovan",
+        "price": 1.72,
+        "priceAmerican": "-139",
+        "priceFractional": "18/25",
+        "mainLine": false,
+        "exchangeMeta": null
+       }
+      }
+     },
+     "111784": {
+      "players": {
+       "2439943": {
+        "active": true,
+        "betslip": null,
+        "bookmakerOutcomeId": "2378740760",
+        "bookmakerChangedAt": null,
+        "changedAt": "2026-12-19T09:18:03.189Z",
+        "limit": null,
+        "playerName": "Clingan, Donovan",
+        "price": 1.72,
+        "priceAmerican": "-139",
+        "priceFractional": "18/25",
+        "mainLine": false,
+        "exchangeMeta": null
+       }
+      }
+     }
+    }
+   },
+   "parsed": {
+    "ts": "2026-12-19T10:39:50Z",
+    "event_id": "op:id1100013273719972",
+    "provider": "oddspapi",
+    "book": "winamax",
+    "market": "prop:rebounds:2439943:11.5",
+    "line": 11.5,
+    "prices": {
+     "under": 1.72,
+     "over": 1.72
+    },
+    "player": "Donovan Clingan",
+    "player_id": "2439943",
+    "stat": "rebounds"
    }
   }
  }

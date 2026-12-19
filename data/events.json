@@ -13380,5 +13380,226 @@
   },
   "status": "scheduled",
   "names_resolved": true
+ },
+ "op:id1100013273719972": {
+  "id": "op:id1100013273719972",
+  "sport": "nba",
+  "kind": "basketball",
+  "home": "Charlotte Hornets",
+  "away": "Portland Trail Blazers",
+  "start": "2026-12-19T23:00:00Z",
+  "ids": {
+   "oddspapi": "id1100013273719972",
+   "oddspapi_p1": "3430",
+   "oddspapi_p2": "3414",
+   "oddspapi_tournament": 132,
+   "oddspapi_sport_id": 11
+  },
+  "status": "scheduled",
+  "names_resolved": true
+ },
+ "op:id1100013273719974": {
+  "id": "op:id1100013273719974",
+  "sport": "nba",
+  "kind": "basketball",
+  "home": "Atlanta Hawks",
+  "away": "Orlando Magic",
+  "start": "2026-12-20T00:00:00Z",
+  "ids": {
+   "oddspapi": "id1100013273719974",
+   "oddspapi_p1": "3423",
+   "oddspapi_p2": "3437",
+   "oddspapi_tournament": 132,
+   "oddspapi_sport_id": 11
+  },
+  "status": "scheduled",
+  "names_resolved": true
+ },
+ "op:id1100013273719976": {
+  "id": "op:id1100013273719976",
+  "sport": "nba",
+  "kind": "basketball",
+  "home": "Dallas Mavericks",
+  "away": "Chicago Bulls",
+  "start": "2026-12-20T01:00:00Z",
+  "ids": {
+   "oddspapi": "id1100013273719976",
+   "oddspapi_p1": "3411",
+   "oddspapi_p2": "3409",
+   "oddspapi_tournament": 132,
+   "oddspapi_sport_id": 11
+  },
+  "status": "scheduled",
+  "names_resolved": true
+ },
+ "op:id1100013273719978": {
+  "id": "op:id1100013273719978",
+  "sport": "nba",
+  "kind": "basketball",
+  "home": "Denver Nuggets",
+  "away": "Los Angeles Lakers",
+  "start": "2026-12-20T02:00:00Z",
+  "ids": {
+   "oddspapi": "id1100013273719978",
+   "oddspapi_p1": "3417",
+   "oddspapi_p2": "3427",
+   "oddspapi_tournament": 132,
+   "oddspapi_sport_id": 11
+  },
+  "status": "scheduled",
+  "names_resolved": true
+ },
+ "op:id1100015674295806": {
+  "id": "op:id1100015674295806",
+  "sport": "lnb",
+  "kind": "basketball",
+  "home": "Le Mans Sarthe Basket",
+  "away": "Limoges CSP",
+  "start": "2026-12-20T15:00:00Z",
+  "ids": {
+   "oddspapi": "id1100015674295806",
+   "oddspapi_p1": "3537",
+   "oddspapi_p2": "44238",
+   "oddspapi_tournament": 156,
+   "oddspapi_sport_id": 11
+  },
+  "status": "scheduled",
+  "names_resolved": true
+ },
+ "op:id1100015674295870": {
+  "id": "op:id1100015674295870",
+  "sport": "lnb",
+  "kind": "basketball",
+  "home": "ASVEL Lyon-Villeurbanne",
+  "away": "Nanterre 92",
+  "start": "2026-12-20T15:30:00Z",
+  "ids": {
+   "oddspapi": "id1100015674295870",
+   "oddspapi_p1": "3536",
+   "oddspapi_p2": "53125",
+   "oddspapi_tournament": 156,
+   "oddspapi_sport_id": 11
+  },
+  "status": "scheduled",
+  "names_resolved": true
+ },
+ "op:id1000001772221546": {
+  "id": "op:id1000001772221546",
+  "sport": "premier_league",
+  "kind": "soccer",
+  "home": "Hull City",
+  "away": "Leeds United",
+  "start": "2026-12-29T19:30:00Z",
+  "ids": {
+   "oddspapi": "id1000001772221546",
+   "oddspapi_p1": "96",
+   "oddspapi_p2": "34",
+   "oddspapi_tournament": 17,
+   "oddspapi_sport_id": 10
+  },
+  "status": "scheduled",
+  "names_resolved": true
+ },
+ "op:id1000001772221554": {
+  "id": "op:id1000001772221554",
+  "sport": "premier_league",
+  "kind": "soccer",
+  "home": "Tottenham Hotspur",
+  "away": "Brighton & Hove Albion",
+  "start": "2026-12-29T19:30:00Z",
+  "ids": {
+   "oddspapi": "id1000001772221554",
+   "oddspapi_p1": "33",
+   "oddspapi_p2": "30",
+   "oddspapi_tournament": 17,
+   "oddspapi_sport_id": 10
+  },
+  "status": "scheduled",
+  "names_resolved": true
+ },
+ "op:id1000001772221552": {
+  "id": "op:id1000001772221552",
+  "sport": "premier_league",
+  "kind": "soccer",
+  "home": "Newcastle United",
+  "away": "Nottingham Forest",
+  "start": "2026-12-30T19:30:00Z",
+  "ids": {
+   "oddspapi": "id1000001772221552",
+   "oddspapi_p1": "39",
+   "oddspapi_p2": "14",
+   "oddspapi_tournament": 17,
+   "oddspapi_sport_id": 10
+  },
+  "status": "scheduled",
+  "names_resolved": true
+ },
+ "op:id1000001772221536": {
+  "id": "op:id1000001772221536",
+  "sport": "premier_league",
+  "kind": "soccer",
+  "home": "Aston Villa",
+  "away": "Liverpool FC",
+  "start": "2026-12-30T20:15:00Z",
+  "ids": {
+   "oddspapi": "id1000001772221536",
+   "oddspapi_p1": "40",
+   "oddspapi_p2": "44",
+   "oddspapi_tournament": 17,
+   "oddspapi_sport_id": 10
+  },
+  "status": "scheduled",
+  "names_resolved": true
+ },
+ "op:id1000001772221562": {
+  "id": "op:id1000001772221562",
+  "sport": "premier_league",
+  "kind": "soccer",
+  "home": "Brighton & Hove Albion",
+  "away": "Manchester United",
+  "start": "2027-01-02T12:30:00Z",
+  "ids": {
+   "oddspapi": "id1000001772221562",
+   "oddspapi_p1": "30",
+   "oddspapi_p2": "35",
+   "oddspapi_tournament": 17,
+   "oddspapi_sport_id": 10
+  },
+  "status": "scheduled",
+  "names_resolved": true
+ },
+ "op:id1000001772221574": {
+  "id": "op:id1000001772221574",
+  "sport": "premier_league",
+  "kind": "soccer",
+  "home": "Sunderland AFC",
+  "away": "Hull City",
+  "start": "2027-01-02T15:00:00Z",
+  "ids": {
+   "oddspapi": "id1000001772221574",
+   "oddspapi_p1": "41",
+   "oddspapi_p2": "96",
+   "oddspapi_tournament": 17,
+   "oddspapi_sport_id": 10
+  },
+  "status": "scheduled",
+  "names_resolved": true
+ },
+ "op:id1000001772221558": {
+  "id": "op:id1000001772221558",
+  "sport": "premier_league",
+  "kind": "soccer",
+  "home": "AFC Bournemouth",
+  "away": "Aston Villa",
+  "start": "2027-01-02T17:30:00Z",
+  "ids": {
+   "oddspapi": "id1000001772221558",
+   "oddspapi_p1": "60",
+   "oddspapi_p2": "40",
+   "oddspapi_tournament": 17,
+   "oddspapi_sport_id": 10
+  },
+  "status": "scheduled",
+  "names_resolved": true
  }
 }
