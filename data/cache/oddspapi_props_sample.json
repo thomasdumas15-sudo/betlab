@@ -1,43 +1,99 @@
 {
- "fetched_at": "2026-12-19T10:39:52Z",
+ "fetched_at": "2026-12-19T19:45:18Z",
  "data": {
   "pinnacle": {
-   "marketId": "111770",
+   "marketId": "15132",
    "raw": {
-    "bookmakerMarketId": "1642166481/6745192400/1642443739",
+    "bookmakerMarketId": "1642170320/6749489906/1642464761",
     "marketActive": true,
     "outcomes": {
-     "111770": {
+     "15133": {
       "players": {
-       "1876124": {
+       "852994": {
         "active": true,
         "betslip": null,
-        "bookmakerOutcomeId": "1642443740",
+        "bookmakerOutcomeId": "1642464721",
         "bookmakerChangedAt": null,
-        "changedAt": "2026-12-19T06:26:29.834Z",
-        "limit": 240.0,
-        "playerName": "Camara, Toumani",
-        "price": 1.781,
-        "priceAmerican": "-128",
-        "priceFractional": "57/73",
+        "changedAt": "2026-12-19T18:08:46.933Z",
+        "limit": 136.0,
+        "playerName": "McDavid, Connor",
+        "price": 1.917,
+        "priceAmerican": "-109",
+        "priceFractional": "11/12",
+        "mainLine": false,
+        "exchangeMeta": null
+       },
+       "556700": {
+        "active": true,
+        "betslip": null,
+        "bookmakerOutcomeId": "1642464763",
+        "bookmakerChangedAt": null,
+        "changedAt": "2026-12-19T19:06:51.651Z",
+        "limit": 161.0,
+        "playerName": "Draisaitl, Leon",
+        "price": 1.775,
+        "priceAmerican": "-129",
+        "priceFractional": "31/40",
+        "mainLine": false,
+        "exchangeMeta": null
+       },
+       "1401451": {
+        "active": true,
+        "betslip": null,
+        "bookmakerOutcomeId": "1642464751",
+        "bookmakerChangedAt": null,
+        "changedAt": "2026-12-19T15:17:53.561Z",
+        "limit": 288.0,
+        "playerName": "Bouchard, Evan",
+        "price": 1.434,
+        "priceAmerican": "-230",
+        "priceFractional": "23/53",
         "mainLine": false,
         "exchangeMeta": null
        }
       }
      },
-     "111771": {
+     "15132": {
       "players": {
-       "1876124": {
+       "1401451": {
         "active": true,
         "betslip": null,
-        "bookmakerOutcomeId": "1642443741",
+        "bookmakerOutcomeId": "1642464750",
         "bookmakerChangedAt": null,
-        "changedAt": "2026-12-19T06:26:29.834Z",
-        "limit": 195.0,
-        "playerName": "Camara, Toumani",
-        "price": 1.961,
-        "priceAmerican": "-104",
-        "priceFractional": "74/77",
+        "changedAt": "2026-12-19T15:17:53.561Z",
+        "limit": 125.0,
+        "playerName": "Bouchard, Evan",
+        "price": 2.65,
+        "priceAmerican": "165",
+        "priceFractional": "33/20",
+        "mainLine": false,
+        "exchangeMeta": null
+       },
+       "852994": {
+        "active": true,
+        "betslip": null,
+        "bookmakerOutcomeId": "1642464720",
+        "bookmakerChangedAt": null,
+        "changedAt": "2026-12-19T18:08:46.933Z",
+        "limit": 152.0,
+        "playerName": "McDavid, Connor",
+        "price": 1.819,
+        "priceAmerican": "-122",
+        "priceFractional": "77/94",
+        "mainLine": false,
+        "exchangeMeta": null
+       },
+       "556700": {
+        "active": true,
+        "betslip": null,
+        "bookmakerOutcomeId": "1642464762",
+        "bookmakerChangedAt": null,
+        "changedAt": "2026-12-19T19:06:51.651Z",
+        "limit": 128.0,
+        "playerName": "Draisaitl, Leon",
+        "price": 1.97,
+        "priceAmerican": "-103",
+        "priceFractional": "97/100",
         "mainLine": false,
         "exchangeMeta": null
        }
@@ -46,79 +102,19 @@
     }
    },
    "parsed": {
-    "ts": "2026-12-19T10:39:50Z",
-    "event_id": "op:id1100013273719972",
+    "ts": "2026-12-19T19:45:16Z",
+    "event_id": "op:id1500023472909992",
     "provider": "oddspapi",
     "book": "pinnacle",
-    "market": "prop:rebounds:1876124:4.5",
-    "line": 4.5,
+    "market": "prop:points:852994:1.5",
+    "line": 1.5,
     "prices": {
-     "over": 1.781,
-     "under": 1.961
+     "under": 1.917,
+     "over": 1.819
     },
-    "player": "Toumani Camara",
-    "player_id": "1876124",
-    "stat": "rebounds"
-   }
-  },
-  "winamax": {
-   "marketId": "111784",
-   "raw": {
-    "bookmakerMarketId": "769472569",
-    "marketActive": true,
-    "outcomes": {
-     "111785": {
-      "players": {
-       "2439943": {
-        "active": true,
-        "betslip": null,
-        "bookmakerOutcomeId": "2378740761",
-        "bookmakerChangedAt": null,
-        "changedAt": "2026-12-19T09:18:03.189Z",
-        "limit": null,
-        "playerName": "Clingan, Donovan",
-        "price": 1.72,
-        "priceAmerican": "-139",
-        "priceFractional": "18/25",
-        "mainLine": false,
-        "exchangeMeta": null
-       }
-      }
-     },
-     "111784": {
-      "players": {
-       "2439943": {
-        "active": true,
-        "betslip": null,
-        "bookmakerOutcomeId": "2378740760",
-        "bookmakerChangedAt": null,
-        "changedAt": "2026-12-19T09:18:03.189Z",
-        "limit": null,
-        "playerName": "Clingan, Donovan",
-        "price": 1.72,
-        "priceAmerican": "-139",
-        "priceFractional": "18/25",
-        "mainLine": false,
-        "exchangeMeta": null
-       }
-      }
-     }
-    }
-   },
-   "parsed": {
-    "ts": "2026-12-19T10:39:50Z",
-    "event_id": "op:id1100013273719972",
-    "provider": "oddspapi",
-    "book": "winamax",
-    "market": "prop:rebounds:2439943:11.5",
-    "line": 11.5,
-    "prices": {
-     "under": 1.72,
-     "over": 1.72
-    },
-    "player": "Donovan Clingan",
-    "player_id": "2439943",
-    "stat": "rebounds"
+    "player": "Connor McDavid",
+    "player_id": "852994",
+    "stat": "points"
    }
   }
  }
