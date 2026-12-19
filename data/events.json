@@ -9671,8 +9671,43 @@
    "oddspapi_tournament": 8,
    "oddspapi_sport_id": 10
   },
-  "status": "scheduled",
-  "names_resolved": true
+  "status": "finished",
+  "names_resolved": true,
+  "closing": {
+   "pinnacle": {
+    "home": 1.495,
+    "draw": 5.0,
+    "away": 6.25,
+    "ts": "2026-12-19T12:59:39Z",
+    "open": {
+     "home": 1.581,
+     "draw": 4.5,
+     "away": 5.77
+    }
+   },
+   "winamax": {
+    "home": 1.44,
+    "draw": 4.6,
+    "away": 5.1,
+    "ts": "2026-12-19T12:59:47Z",
+    "open": {
+     "home": 1.41,
+     "draw": 4.1,
+     "away": 4.6
+    }
+   }
+  },
+  "closing_source": "oddspapi_history",
+  "closing_fetched": "2026-12-19T15:50:20Z",
+  "result": {
+   "winner": "home",
+   "status": "settled",
+   "home_score": 4,
+   "away_score": 0,
+   "source": "espn",
+   "espn_id": "401882758",
+   "at": "2026-12-19T15:50:40Z"
+  }
  },
  "op:id1000002371945502": {
   "id": "op:id1000002371945502",
@@ -9689,7 +9724,23 @@
    "oddspapi_sport_id": 10
   },
   "status": "scheduled",
-  "names_resolved": true
+  "names_resolved": true,
+  "closing": {
+   "pinnacle": {
+    "away": 4.68,
+    "draw": 3.7,
+    "home": 1.84,
+    "ts": "2026-12-19T10:39:52Z"
+   },
+   "winamax": {
+    "away": 4.0,
+    "draw": 3.55,
+    "home": 1.76,
+    "ts": "2026-12-19T10:39:52Z"
+   }
+  },
+  "closing_source": "snapshot",
+  "closing_fetched": "2026-12-19T15:50:24Z"
  },
  "op:id1000003572513386": {
   "id": "op:id1000003572513386",
@@ -9723,7 +9774,23 @@
    "oddspapi_sport_id": 10
   },
   "status": "scheduled",
-  "names_resolved": true
+  "names_resolved": true,
+  "closing": {
+   "pinnacle": {
+    "away": 5.53,
+    "home": 1.531,
+    "draw": 5.04,
+    "ts": "2026-12-19T10:39:52Z"
+   },
+   "winamax": {
+    "away": 4.4,
+    "home": 1.49,
+    "draw": 4.9,
+    "ts": "2026-12-19T10:39:52Z"
+   }
+  },
+  "closing_source": "snapshot",
+  "closing_fetched": "2026-12-19T15:50:29Z"
  },
  "op:id1000003572513392": {
   "id": "op:id1000003572513392",
@@ -9757,7 +9824,23 @@
    "oddspapi_sport_id": 10
   },
   "status": "scheduled",
-  "names_resolved": true
+  "names_resolved": true,
+  "closing": {
+   "pinnacle": {
+    "home": 1.714,
+    "away": 4.67,
+    "draw": 4.31,
+    "ts": "2026-12-19T10:39:52Z"
+   },
+   "winamax": {
+    "away": 3.95,
+    "home": 1.66,
+    "draw": 4.1,
+    "ts": "2026-12-19T10:39:52Z"
+   }
+  },
+  "closing_source": "snapshot",
+  "closing_fetched": "2026-12-19T15:50:35Z"
  },
  "op:id1000001772221498": {
   "id": "op:id1000001772221498",
@@ -9774,7 +9857,23 @@
    "oddspapi_sport_id": 10
   },
   "status": "scheduled",
-  "names_resolved": true
+  "names_resolved": true,
+  "closing": {
+   "pinnacle": {
+    "away": 7.86,
+    "draw": 5.03,
+    "home": 1.423,
+    "ts": "2026-12-19T10:39:52Z"
+   },
+   "winamax": {
+    "away": 6.5,
+    "draw": 4.7,
+    "home": 1.37,
+    "ts": "2026-12-19T10:39:52Z"
+   }
+  },
+  "closing_source": "snapshot",
+  "closing_fetched": "2026-12-19T15:50:40Z"
  },
  "op:id1000001772221506": {
   "id": "op:id1000001772221506",

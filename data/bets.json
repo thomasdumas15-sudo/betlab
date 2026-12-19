@@ -5841,15 +5841,20 @@
    "draw": 5.11
   },
   "note": "favori p=0.666",
-  "status": "open",
-  "pnl": null,
-  "settled_at": null,
-  "result": null,
-  "closing_odds": null,
-  "closing_ref": null,
-  "clv": null,
-  "clv_book": null,
-  "closing_source": null
+  "status": "won",
+  "pnl": 3.84,
+  "settled_at": "2026-12-19T15:50:40Z",
+  "result": "gagné",
+  "closing_odds": 1.44,
+  "closing_ref": {
+   "home": 1.495,
+   "draw": 5.0,
+   "away": 6.25
+  },
+  "clv": -0.0898,
+  "clv_book": -0.0278,
+  "closing_source": "oddspapi_history",
+  "bankroll_after": 962.6
  },
  {
   "id": "9cb52c9e4f46",
@@ -5878,15 +5883,20 @@
    "draw": 5.11
   },
   "note": "tirage au sort",
-  "status": "open",
-  "pnl": null,
-  "settled_at": null,
-  "result": null,
-  "closing_odds": null,
-  "closing_ref": null,
-  "clv": null,
-  "clv_book": null,
-  "closing_source": null
+  "status": "won",
+  "pnl": 4.17,
+  "settled_at": "2026-12-19T15:50:40Z",
+  "result": "gagné",
+  "closing_odds": 1.44,
+  "closing_ref": {
+   "home": 1.495,
+   "draw": 5.0,
+   "away": 6.25
+  },
+  "clv": -0.0898,
+  "clv_book": -0.0278,
+  "closing_source": "oddspapi_history",
+  "bankroll_after": 1046.59
  },
  {
   "id": "9d56eb231181",
@@ -5919,11 +5929,15 @@
   "pnl": null,
   "settled_at": null,
   "result": null,
-  "closing_odds": null,
-  "closing_ref": null,
-  "clv": null,
-  "clv_book": null,
-  "closing_source": null
+  "closing_odds": 3.55,
+  "closing_ref": {
+   "away": 4.68,
+   "draw": 3.7,
+   "home": 1.84
+  },
+  "clv": -0.0662,
+  "clv_book": 0.0,
+  "closing_source": "snapshot"
  },
  {
   "id": "d9b16e875c22",
@@ -5956,11 +5970,15 @@
   "pnl": null,
   "settled_at": null,
   "result": null,
-  "closing_odds": null,
-  "closing_ref": null,
-  "clv": null,
-  "clv_book": null,
-  "closing_source": null
+  "closing_odds": 1.49,
+  "closing_ref": {
+   "away": 5.53,
+   "home": 1.531,
+   "draw": 5.04
+  },
+  "clv": -0.0573,
+  "clv_book": 0.0,
+  "closing_source": "snapshot"
  },
  {
   "id": "e31085cdcd3f",
@@ -5993,11 +6011,15 @@
   "pnl": null,
   "settled_at": null,
   "result": null,
-  "closing_odds": null,
-  "closing_ref": null,
-  "clv": null,
-  "clv_book": null,
-  "closing_source": null
+  "closing_odds": 3.95,
+  "closing_ref": {
+   "home": 1.714,
+   "away": 4.67,
+   "draw": 4.31
+  },
+  "clv": -0.1785,
+  "clv_book": 0.0,
+  "closing_source": "snapshot"
  },
  {
   "id": "d9351193b70f",
@@ -6030,11 +6052,15 @@
   "pnl": null,
   "settled_at": null,
   "result": null,
-  "closing_odds": null,
-  "closing_ref": null,
-  "clv": null,
-  "clv_book": null,
-  "closing_source": null
+  "closing_odds": 1.37,
+  "closing_ref": {
+   "away": 7.86,
+   "draw": 5.03,
+   "home": 1.423
+  },
+  "clv": -0.0642,
+  "clv_book": 0.0,
+  "closing_source": "snapshot"
  },
  {
   "id": "2b053d8658e1",
@@ -6067,11 +6093,15 @@
   "pnl": null,
   "settled_at": null,
   "result": null,
-  "closing_odds": null,
-  "closing_ref": null,
-  "clv": null,
-  "clv_book": null,
-  "closing_source": null
+  "closing_odds": 6.5,
+  "closing_ref": {
+   "away": 7.86,
+   "draw": 5.03,
+   "home": 1.423
+  },
+  "clv": -0.1962,
+  "clv_book": 0.0,
+  "closing_source": "snapshot"
  },
  {
   "id": "c1d43e9203dd",

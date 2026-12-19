@@ -1,6 +1,6 @@
 # BetLab — revue
 
-_Générée le 2026-12-19T10:39:56Z — simulation, aucun argent réel._
+_Générée le 2026-12-19T15:50:40Z — simulation, aucun argent réel._
 
 ## Stratégies
 
@@ -8,18 +8,18 @@ _Générée le 2026-12-19T10:39:56Z — simulation, aucun argent réel._
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
 | Valeur Pinnacle | 1000,00 € | 0,00 € | — | 0 (0) | — | — (0) | — | +0,0 % |
 | Valeur consensus | 1000,00 € | 0,00 € | — | 0 (0) | — | — (0) | — | +0,0 % |
-| Favoris prudents | 958,76 € | -41,24 € | -6,3 % | 74 (66) | 64 % | -7,2 % (67) | -13,2 | -6,7 % |
+| Favoris prudents | 962,60 € | -37,40 € | -5,7 % | 74 (67) | 64 % | -7,2 % (70) | -13,8 | -6,7 % |
 | Basket spécialiste | 1000,00 € | 0,00 € | — | 0 (0) | — | — (0) | — | +0,0 % |
 | Mouvement sharp | 1000,00 € | 0,00 € | — | 0 (0) | — | — (0) | — | +0,0 % |
-| Témoin | 1042,42 € | 42,42 € | +5,4 % | 89 (74) | 51 % | -9,6 % (76) | -12,2 | -10,5 % |
+| Témoin | 1046,59 € | 46,59 € | +5,9 % | 89 (75) | 52 % | -9,8 % (80) | -12,8 | -10,5 % |
 | Stats joueurs | 1000,00 € | 0,00 € | — | 0 (0) | — | — (0) | — | +0,0 % |
 
 ## Lecture
 
 - **Valeur Pinnacle** : 0 paris avec clôture — trop tôt pour conclure (objectif ≥ 200).
 - **Valeur consensus** : 0 paris avec clôture — trop tôt pour conclure (objectif ≥ 200).
-- **Favoris prudents** : CLV -7,2 % (z = -13,2) — paie la marge du bookmaker, pas d'avantage détectable.
-  - fait moins bien que le Témoin en bankroll (-41,24 € vs 42,42 €).
+- **Favoris prudents** : CLV -7,2 % (z = -13,8) — paie la marge du bookmaker, pas d'avantage détectable.
+  - fait moins bien que le Témoin en bankroll (-37,40 € vs 46,59 €).
 - **Basket spécialiste** : 0 paris avec clôture — trop tôt pour conclure (objectif ≥ 200).
 - **Mouvement sharp** : 0 paris avec clôture — trop tôt pour conclure (objectif ≥ 200).
 - **Stats joueurs** : 0 paris avec clôture — trop tôt pour conclure (objectif ≥ 200).
