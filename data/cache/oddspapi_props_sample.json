@@ -1,99 +1,43 @@
 {
- "fetched_at": "2026-12-19T19:45:18Z",
+ "fetched_at": "2026-12-19T22:57:11Z",
  "data": {
   "pinnacle": {
-   "marketId": "15132",
+   "marketId": "111846",
    "raw": {
-    "bookmakerMarketId": "1642170320/6749489906/1642464761",
+    "bookmakerMarketId": "1642166481/6749954232/1642463088",
     "marketActive": true,
     "outcomes": {
-     "15133": {
+     "111847": {
       "players": {
-       "852994": {
+       "1770166": {
         "active": true,
         "betslip": null,
-        "bookmakerOutcomeId": "1642464721",
+        "bookmakerOutcomeId": "1642463090",
         "bookmakerChangedAt": null,
-        "changedAt": "2026-12-19T18:08:46.933Z",
-        "limit": 136.0,
-        "playerName": "McDavid, Connor",
-        "price": 1.917,
-        "priceAmerican": "-109",
-        "priceFractional": "11/12",
-        "mainLine": false,
-        "exchangeMeta": null
-       },
-       "556700": {
-        "active": true,
-        "betslip": null,
-        "bookmakerOutcomeId": "1642464763",
-        "bookmakerChangedAt": null,
-        "changedAt": "2026-12-19T19:06:51.651Z",
-        "limit": 161.0,
-        "playerName": "Draisaitl, Leon",
-        "price": 1.775,
-        "priceAmerican": "-129",
-        "priceFractional": "31/40",
-        "mainLine": false,
-        "exchangeMeta": null
-       },
-       "1401451": {
-        "active": true,
-        "betslip": null,
-        "bookmakerOutcomeId": "1642464751",
-        "bookmakerChangedAt": null,
-        "changedAt": "2026-12-19T15:17:53.561Z",
-        "limit": 288.0,
-        "playerName": "Bouchard, Evan",
-        "price": 1.434,
-        "priceAmerican": "-230",
-        "priceFractional": "23/53",
+        "changedAt": "2026-12-19T21:21:23.200Z",
+        "limit": 253.0,
+        "playerName": "Morant, Ja",
+        "price": 1.74,
+        "priceAmerican": "-135",
+        "priceFractional": "37/50",
         "mainLine": false,
         "exchangeMeta": null
        }
       }
      },
-     "15132": {
+     "111846": {
       "players": {
-       "1401451": {
+       "1770166": {
         "active": true,
         "betslip": null,
-        "bookmakerOutcomeId": "1642464750",
+        "bookmakerOutcomeId": "1642463089",
         "bookmakerChangedAt": null,
-        "changedAt": "2026-12-19T15:17:53.561Z",
-        "limit": 125.0,
-        "playerName": "Bouchard, Evan",
-        "price": 2.65,
-        "priceAmerican": "165",
-        "priceFractional": "33/20",
-        "mainLine": false,
-        "exchangeMeta": null
-       },
-       "852994": {
-        "active": true,
-        "betslip": null,
-        "bookmakerOutcomeId": "1642464720",
-        "bookmakerChangedAt": null,
-        "changedAt": "2026-12-19T18:08:46.933Z",
-        "limit": 152.0,
-        "playerName": "McDavid, Connor",
-        "price": 1.819,
-        "priceAmerican": "-122",
-        "priceFractional": "77/94",
-        "mainLine": false,
-        "exchangeMeta": null
-       },
-       "556700": {
-        "active": true,
-        "betslip": null,
-        "bookmakerOutcomeId": "1642464762",
-        "bookmakerChangedAt": null,
-        "changedAt": "2026-12-19T19:06:51.651Z",
-        "limit": 128.0,
-        "playerName": "Draisaitl, Leon",
-        "price": 1.97,
-        "priceAmerican": "-103",
-        "priceFractional": "97/100",
+        "changedAt": "2026-12-19T21:21:23.200Z",
+        "limit": 187.0,
+        "playerName": "Morant, Ja",
+        "price": 2.02,
+        "priceAmerican": "102",
+        "priceFractional": "51/50",
         "mainLine": false,
         "exchangeMeta": null
        }
@@ -102,19 +46,191 @@
     }
    },
    "parsed": {
-    "ts": "2026-12-19T19:45:16Z",
-    "event_id": "op:id1500023472909992",
+    "ts": "2026-12-19T22:57:09Z",
+    "event_id": "op:id1100013273719972",
     "provider": "oddspapi",
     "book": "pinnacle",
-    "market": "prop:points:852994:1.5",
-    "line": 1.5,
+    "market": "prop:pts_reb_ast:1770166:29.5",
+    "line": 29.5,
     "prices": {
-     "under": 1.917,
-     "over": 1.819
+     "under": 1.74,
+     "over": 2.02
     },
-    "player": "Connor McDavid",
-    "player_id": "852994",
-    "stat": "points"
+    "player": "Ja Morant",
+    "player_id": "1770166",
+    "stat": "pts_reb_ast"
+   }
+  },
+  "winamax": {
+   "marketId": "111766",
+   "raw": {
+    "bookmakerMarketId": "770086772",
+    "marketActive": true,
+    "outcomes": {
+     "111766": {
+      "players": {
+       "607876": {
+        "active": true,
+        "betslip": null,
+        "bookmakerOutcomeId": "2378747194",
+        "bookmakerChangedAt": null,
+        "changedAt": "2026-12-19T09:22:13.266Z",
+        "limit": null,
+        "playerName": "Holiday, Jrue",
+        "price": 1.54,
+        "priceAmerican": "-185",
+        "priceFractional": "27/50",
+        "mainLine": false,
+        "exchangeMeta": null
+       },
+       "2827587": {
+        "active": false,
+        "betslip": null,
+        "bookmakerOutcomeId": "2378726510",
+        "bookmakerChangedAt": null,
+        "changedAt": "2026-12-19T18:39:51.063Z",
+        "limit": null,
+        "playerName": "Anderson, Christian",
+        "price": 1.94,
+        "priceAmerican": "-106",
+        "priceFractional": "47/50",
+        "mainLine": false,
+        "exchangeMeta": null
+       },
+       "1179162": {
+        "active": true,
+        "betslip": null,
+        "bookmakerOutcomeId": "2380444770",
+        "bookmakerChangedAt": null,
+        "changedAt": "2026-12-19T22:49:46.769Z",
+        "limit": null,
+        "playerName": "Williams, Grant",
+        "price": 1.5,
+        "priceAmerican": "-200",
+        "priceFractional": "1/2",
+        "mainLine": false,
+        "exchangeMeta": null
+       },
+       "2299169": {
+        "active": true,
+        "betslip": null,
+        "bookmakerOutcomeId": "2378748101",
+        "bookmakerChangedAt": null,
+        "changedAt": "2026-12-19T09:24:07.367Z",
+        "limit": null,
+        "playerName": "Henderson, Scoot",
+        "price": 2.0,
+        "priceAmerican": "100",
+        "priceFractional": "1/1",
+        "mainLine": false,
+        "exchangeMeta": null
+       },
+       "2080165": {
+        "active": true,
+        "betslip": null,
+        "bookmakerOutcomeId": "2378746611",
+        "bookmakerChangedAt": null,
+        "changedAt": "2026-12-19T09:21:30.543Z",
+        "limit": null,
+        "playerName": "Kent, Jayson",
+        "price": 1.68,
+        "priceAmerican": "-147",
+        "priceFractional": "17/25",
+        "mainLine": false,
+        "exchangeMeta": null
+       }
+      }
+     },
+     "111767": {
+      "players": {
+       "2080165": {
+        "active": true,
+        "betslip": null,
+        "bookmakerOutcomeId": "2378746612",
+        "bookmakerChangedAt": null,
+        "changedAt": "2026-12-19T09:21:30.543Z",
+        "limit": null,
+        "playerName": "Kent, Jayson",
+        "price": 1.78,
+        "priceAmerican": "-128",
+        "priceFractional": "39/50",
+        "mainLine": false,
+        "exchangeMeta": null
+       },
+       "1179162": {
+        "active": true,
+        "betslip": null,
+        "bookmakerOutcomeId": "2380444771",
+        "bookmakerChangedAt": null,
+        "changedAt": "2026-12-19T22:49:46.769Z",
+        "limit": null,
+        "playerName": "Williams, Grant",
+        "price": 2.0,
+        "priceAmerican": "100",
+        "priceFractional": "1/1",
+        "mainLine": false,
+        "exchangeMeta": null
+       },
+       "607876": {
+        "active": true,
+        "betslip": null,
+        "bookmakerOutcomeId": "2378747195",
+        "bookmakerChangedAt": null,
+        "changedAt": "2026-12-19T09:22:13.266Z",
+        "limit": null,
+        "playerName": "Holiday, Jrue",
+        "price": 1.96,
+        "priceAmerican": "-104",
+        "priceFractional": "24/25",
+        "mainLine": false,
+        "exchangeMeta": null
+       },
+       "2827587": {
+        "active": false,
+        "betslip": null,
+        "bookmakerOutcomeId": "2378726511",
+        "bookmakerChangedAt": null,
+        "changedAt": "2026-12-19T18:39:51.063Z",
+        "limit": null,
+        "playerName": "Anderson, Christian",
+        "price": 1.54,
+        "priceAmerican": "-185",
+        "priceFractional": "27/50",
+        "mainLine": false,
+        "exchangeMeta": null
+       },
+       "2299169": {
+        "active": true,
+        "betslip": null,
+        "bookmakerOutcomeId": "2378748102",
+        "bookmakerChangedAt": null,
+        "changedAt": "2026-12-19T09:24:07.367Z",
+        "limit": null,
+        "playerName": "Henderson, Scoot",
+        "price": 1.48,
+        "priceAmerican": "-208",
+        "priceFractional": "12/25",
+        "mainLine": false,
+        "exchangeMeta": null
+       }
+      }
+     }
+    }
+   },
+   "parsed": {
+    "ts": "2026-12-19T22:57:09Z",
+    "event_id": "op:id1100013273719972",
+    "provider": "oddspapi",
+    "book": "winamax",
+    "market": "prop:rebounds:607876:2.5",
+    "line": 2.5,
+    "prices": {
+     "over": 1.54,
+     "under": 1.96
+    },
+    "player": "Jrue Holiday",
+    "player_id": "607876",
+    "stat": "rebounds"
    }
   }
  }

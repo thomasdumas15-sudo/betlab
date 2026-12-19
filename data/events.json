@@ -13897,5 +13897,90 @@
   },
   "status": "scheduled",
   "names_resolved": true
+ },
+ "op:id1100013873263298": {
+  "id": "op:id1100013873263298",
+  "sport": "euroleague",
+  "kind": "basketball",
+  "home": "Besiktas JK",
+  "away": "Fenerbahce Istanbul",
+  "start": "2026-12-22T17:00:00Z",
+  "ids": {
+   "oddspapi": "id1100013873263298",
+   "oddspapi_p1": "6678",
+   "oddspapi_p2": "3514",
+   "oddspapi_tournament": 138,
+   "oddspapi_sport_id": 11
+  },
+  "status": "scheduled",
+  "names_resolved": true
+ },
+ "op:id1100013873263300": {
+  "id": "op:id1100013873263300",
+  "sport": "euroleague",
+  "kind": "basketball",
+  "home": "Hapoel Tel-Aviv",
+  "away": "KK Partizan Belgrade",
+  "start": "2026-12-22T18:45:00Z",
+  "ids": {
+   "oddspapi": "id1100013873263300",
+   "oddspapi_p1": "82179",
+   "oddspapi_p2": "6637",
+   "oddspapi_tournament": 138,
+   "oddspapi_sport_id": 11
+  },
+  "status": "scheduled",
+  "names_resolved": true
+ },
+ "op:id1100013873263302": {
+  "id": "op:id1100013873263302",
+  "sport": "euroleague",
+  "kind": "basketball",
+  "home": "ASVEL Lyon-Villeurbanne",
+  "away": "FC Barcelona",
+  "start": "2026-12-22T19:00:00Z",
+  "ids": {
+   "oddspapi": "id1100013873263302",
+   "oddspapi_p1": "3536",
+   "oddspapi_p2": "3543",
+   "oddspapi_tournament": 138,
+   "oddspapi_sport_id": 11
+  },
+  "status": "scheduled",
+  "names_resolved": true
+ },
+ "op:id1100013873263304": {
+  "id": "op:id1100013873263304",
+  "sport": "euroleague",
+  "kind": "basketball",
+  "home": "Bayern Munich",
+  "away": "BC Olympiakos Piraeus",
+  "start": "2026-12-22T19:00:00Z",
+  "ids": {
+   "oddspapi": "id1100013873263304",
+   "oddspapi_p1": "26071",
+   "oddspapi_p2": "3501",
+   "oddspapi_tournament": 138,
+   "oddspapi_sport_id": 11
+  },
+  "status": "scheduled",
+  "names_resolved": true
+ },
+ "op:id1100013873263306": {
+  "id": "op:id1100013873263306",
+  "sport": "euroleague",
+  "kind": "basketball",
+  "home": "Virtus Bologna",
+  "away": "Real Madrid",
+  "start": "2026-12-22T19:30:00Z",
+  "ids": {
+   "oddspapi": "id1100013873263306",
+   "oddspapi_p1": "5621",
+   "oddspapi_p2": "3540",
+   "oddspapi_tournament": 138,
+   "oddspapi_sport_id": 11
+  },
+  "status": "scheduled",
+  "names_resolved": true
  }
 }
