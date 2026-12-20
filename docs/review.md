@@ -1,6 +1,6 @@
 # BetLab — revue
 
-_Générée le 2026-12-19T22:57:11Z — simulation, aucun argent réel._
+_Générée le 2026-12-20T01:49:37Z — simulation, aucun argent réel._
 
 ## Stratégies
 
@@ -8,17 +8,17 @@ _Générée le 2026-12-19T22:57:11Z — simulation, aucun argent réel._
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
 | Valeur Pinnacle | 1000,00 € | 0,00 € | — | 0 (0) | — | — (0) | — | +0,0 % |
 | Valeur consensus | 1000,00 € | 0,00 € | — | 0 (0) | — | — (0) | — | +0,0 % |
-| Favoris prudents | 957,71 € | -42,29 € | -6,2 % | 74 (69) | 64 % | -7,2 % (70) | -13,8 | -6,7 % |
+| Favoris prudents | 957,71 € | -42,29 € | -6,2 % | 74 (69) | 64 % | -7,3 % (73) | -14,3 | -6,7 % |
 | Basket spécialiste | 1000,00 € | 0,00 € | — | 0 (0) | — | — (0) | — | +0,0 % |
 | Mouvement sharp | 1000,00 € | 0,00 € | — | 0 (0) | — | — (0) | — | +0,0 % |
-| Témoin | 1033,56 € | 33,56 € | +4,0 % | 89 (79) | 51 % | -9,7 % (81) | -12,5 | -10,5 % |
+| Témoin | 1033,56 € | 33,56 € | +4,0 % | 89 (79) | 51 % | -9,5 % (83) | -12,4 | -10,5 % |
 | Stats joueurs | 1000,00 € | 0,00 € | — | 0 (0) | — | — (0) | — | +0,0 % |
 
 ## Lecture
 
 - **Valeur Pinnacle** : 0 paris avec clôture — trop tôt pour conclure (objectif ≥ 200).
 - **Valeur consensus** : 0 paris avec clôture — trop tôt pour conclure (objectif ≥ 200).
-- **Favoris prudents** : CLV -7,2 % (z = -13,8) — paie la marge du bookmaker, pas d'avantage détectable.
+- **Favoris prudents** : CLV -7,3 % (z = -14,3) — paie la marge du bookmaker, pas d'avantage détectable.
   - fait moins bien que le Témoin en bankroll (-42,29 € vs 33,56 €).
 - **Basket spécialiste** : 0 paris avec clôture — trop tôt pour conclure (objectif ≥ 200).
 - **Mouvement sharp** : 0 paris avec clôture — trop tôt pour conclure (objectif ≥ 200).
@@ -30,7 +30,7 @@ _Générée le 2026-12-19T22:57:11Z — simulation, aucun argent réel._
 - ASVEL Lyon-Villeurbanne – Paris Basketball → Paris Basketball @ 1.58 (control) : CLV +7,7 %
 - Indiana Pacers – Philadelphia 76ers → Philadelphia 76ers @ 1.5 (favorites) : CLV +5,8 %
 - Elan Bearnais Pau-Lacq-Orthez – Elan Chalon → Elan Bearnais Pau-Lacq-Orthez @ 2.75 (control) : CLV +2,6 %
-- KK Crvena zvezda Belgrade – Besiktas JK → KK Crvena zvezda Belgrade @ 1.21 (control) : CLV +0,2 %
+- Charlotte Hornets – Portland Trail Blazers → Charlotte Hornets @ 2.45 (control) : CLV +2,5 %
 
 ## Pires CLV récents
 
