@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T07:56:27Z",
+ "generated_at": "2026-12-20T14:23:04Z",
  "bankroll_start": 1000.0,
  "bet_bookmaker": "Winamax",
  "reference_bookmaker": "Pinnacle",
@@ -969,14 +969,14 @@
  },
  "upcoming_events": {
   "nba": 5,
-  "serie_a": 15,
-  "laliga": 16,
-  "premier_league": 22,
   "bundesliga": 12,
+  "laliga": 15,
+  "premier_league": 19,
+  "serie_a": 12,
   "ligue1": 18,
   "nfl": 25,
   "lnb": 3,
-  "nhl": 9,
+  "nhl": 8,
   "euroleague": 5
  },
  "events_tracked": 605,
@@ -1124,22 +1124,15 @@
    }
   ]
  },
- "last_run": "2026-12-20T07:56:27Z",
+ "last_run": "2026-12-20T14:23:04Z",
  "run": {
   "collect": {
-   "slots": [
-    {
-     "slot": "tennis:matin",
-     "events": 0,
-     "rows": 0,
-     "ok": false
-    }
-   ],
+   "slots": [],
    "events": 0,
    "rows": 0
   },
-  "closing": 1,
-  "settled": 6,
+  "closing": 0,
+  "settled": 0,
   "placed": 0,
   "errors": []
  },
