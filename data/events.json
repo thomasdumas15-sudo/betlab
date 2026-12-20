@@ -3022,23 +3022,6 @@
    "at": "2026-11-02T05:00:29Z"
   }
  },
- "op:id1100013873263128": {
-  "id": "op:id1100013873263128",
-  "sport": "euroleague",
-  "kind": "basketball",
-  "home": "Olimpia Milano",
-  "away": "Valencia Basket",
-  "start": "2026-11-05T19:30:00Z",
-  "ids": {
-   "oddspapi": "id1100013873263128",
-   "oddspapi_p1": "3580",
-   "oddspapi_p2": "3545",
-   "oddspapi_tournament": 138,
-   "oddspapi_sport_id": 11
-  },
-  "status": "scheduled",
-  "names_resolved": true
- },
  "op:id1000002371945404": {
   "id": "op:id1000002371945404",
   "sport": "serie_a",
@@ -10315,8 +10298,43 @@
    "oddspapi_tournament": 23,
    "oddspapi_sport_id": 10
   },
-  "status": "scheduled",
-  "names_resolved": true
+  "status": "finished",
+  "names_resolved": true,
+  "closing": {
+   "pinnacle": {
+    "home": 2.49,
+    "draw": 3.8,
+    "away": 2.77,
+    "ts": "2026-12-20T19:44:59Z",
+    "open": {
+     "home": 2.82,
+     "draw": 3.71,
+     "away": 2.49
+    }
+   },
+   "winamax": {
+    "home": 2.25,
+    "draw": 3.75,
+    "away": 2.5,
+    "ts": "2026-12-20T18:37:58Z",
+    "open": {
+     "home": 2.55,
+     "draw": 3.5,
+     "away": 2.0
+    }
+   }
+  },
+  "closing_source": "oddspapi_history",
+  "closing_fetched": "2026-12-20T23:25:19Z",
+  "result": {
+   "winner": "draw",
+   "status": "settled",
+   "home_score": 2,
+   "away_score": 2,
+   "source": "espn",
+   "espn_id": "401874777",
+   "at": "2026-12-20T23:25:19Z"
+  }
  },
  "op:id1000000872478792": {
   "id": "op:id1000000872478792",
