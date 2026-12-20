@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T01:49:37Z",
+ "generated_at": "2026-12-20T07:56:27Z",
  "bankroll_start": 1000.0,
  "bet_bookmaker": "Winamax",
  "reference_bookmaker": "Pinnacle",
@@ -36,7 +36,7 @@
    "clv_book": null,
    "by_sport": {},
    "equity": [],
-   "vs_control_pnl": -33.56
+   "vs_control_pnl": -28.56
   },
   {
    "key": "value_consensus",
@@ -70,7 +70,7 @@
    "clv_book": null,
    "by_sport": {},
    "equity": [],
-   "vs_control_pnl": -33.56
+   "vs_control_pnl": -28.56
   },
   {
    "key": "favorites",
@@ -80,34 +80,34 @@
     "Cote Winamax entre 1,35 et 1,90.",
     "Mise fixe : 1 % de la bankroll. Témoin du « parieur raisonnable » : attendu légèrement perdant."
    ],
-   "bankroll": 957.71,
-   "pnl": -42.29,
-   "pnl_pct": -0.0423,
-   "roi": -0.0622,
-   "roi_se": 0.086,
-   "z": -0.72,
+   "bankroll": 961.94,
+   "pnl": -38.06,
+   "pnl_pct": -0.0381,
+   "roi": -0.053,
+   "roi_se": 0.0833,
+   "z": -0.64,
    "bets": 74,
-   "open": 4,
-   "settled": 69,
+   "open": 0,
+   "settled": 73,
    "void": 1,
-   "won": 44,
-   "win_rate": 0.6377,
+   "won": 47,
+   "win_rate": 0.6438,
    "avg_odds": 1.48,
    "avg_edge": -0.064,
-   "staked": 680.21,
-   "exposure": 38.36,
+   "staked": 718.57,
+   "exposure": 0,
    "max_drawdown": -0.0666,
-   "clv": -0.0729,
-   "clv_n": 73,
+   "clv": -0.0718,
+   "clv_n": 74,
    "clv_se": 0.0051,
-   "clv_z": -14.32,
-   "clv_book": -0.0073,
+   "clv_z": -13.95,
+   "clv_book": -0.0055,
    "by_sport": {
     "nba": {
-     "n": 49,
-     "pnl": -16.74,
-     "staked": 484.58,
-     "roi": -0.0345
+     "n": 53,
+     "pnl": -12.51,
+     "staked": 522.94,
+     "roi": -0.0239
     },
     "serie_a": {
      "n": 5,
@@ -422,9 +422,25 @@
     [
      "2026-12-19",
      957.71
+    ],
+    [
+     "2026-12-20",
+     962.7
+    ],
+    [
+     "2026-12-20",
+     967.69
+    ],
+    [
+     "2026-12-20",
+     971.53
+    ],
+    [
+     "2026-12-20",
+     961.94
     ]
    ],
-   "vs_control_pnl": -75.85
+   "vs_control_pnl": -66.62
   },
   {
    "key": "basket",
@@ -458,7 +474,7 @@
    "clv_book": null,
    "by_sport": {},
    "equity": [],
-   "vs_control_pnl": -33.56
+   "vs_control_pnl": -28.56
   },
   {
    "key": "steam",
@@ -492,7 +508,7 @@
    "clv_book": null,
    "by_sport": {},
    "equity": [],
-   "vs_control_pnl": -33.56
+   "vs_control_pnl": -28.56
   },
   {
    "key": "control",
@@ -502,22 +518,22 @@
     "Mise fixe : 1 % de la bankroll.",
     "Si aucune stratégie ne bat le Témoin, c'est qu'elle ne vaut pas mieux que le hasard."
    ],
-   "bankroll": 1033.56,
-   "pnl": 33.56,
-   "pnl_pct": 0.0336,
-   "roi": 0.0403,
-   "roi_se": 0.1408,
-   "z": 0.29,
+   "bankroll": 1028.56,
+   "pnl": 28.56,
+   "pnl_pct": 0.0286,
+   "roi": 0.0335,
+   "roi_se": 0.138,
+   "z": 0.24,
    "bets": 89,
-   "open": 6,
-   "settled": 79,
+   "open": 4,
+   "settled": 81,
    "void": 4,
-   "won": 40,
-   "win_rate": 0.5063,
-   "avg_odds": 2.657,
+   "won": 41,
+   "win_rate": 0.5062,
+   "avg_odds": 2.641,
    "avg_edge": -0.0863,
-   "staked": 832.78,
-   "exposure": 62.52,
+   "staked": 853.62,
+   "exposure": 41.68,
    "max_drawdown": -0.1052,
    "clv": -0.0951,
    "clv_n": 83,
@@ -526,10 +542,10 @@
    "clv_book": -0.0063,
    "by_sport": {
     "nba": {
-     "n": 39,
-     "pnl": 88.57,
-     "staked": 413.7,
-     "roi": 0.2141
+     "n": 41,
+     "pnl": 83.57,
+     "staked": 434.54,
+     "roi": 0.1923
     },
     "serie_a": {
      "n": 8,
@@ -890,6 +906,14 @@
     [
      "2026-12-19",
      1033.56
+    ],
+    [
+     "2026-12-20",
+     1023.14
+    ],
+    [
+     "2026-12-20",
+     1028.56
     ]
    ],
    "vs_control_pnl": null
@@ -926,7 +950,7 @@
    "clv_book": null,
    "by_sport": {},
    "equity": [],
-   "vs_control_pnl": -33.56
+   "vs_control_pnl": -28.56
   }
  ],
  "sports": {
@@ -944,7 +968,7 @@
   "wta": "WTA"
  },
  "upcoming_events": {
-  "nba": 6,
+  "nba": 5,
   "serie_a": 15,
   "laliga": 16,
   "premier_league": 22,
@@ -952,7 +976,7 @@
   "ligue1": 18,
   "nfl": 25,
   "lnb": 3,
-  "nhl": 10,
+  "nhl": 9,
   "euroleague": 5
  },
  "events_tracked": 605,
@@ -1100,15 +1124,22 @@
    }
   ]
  },
- "last_run": "2026-12-20T01:49:37Z",
+ "last_run": "2026-12-20T07:56:27Z",
  "run": {
   "collect": {
-   "slots": [],
+   "slots": [
+    {
+     "slot": "tennis:matin",
+     "events": 0,
+     "rows": 0,
+     "ok": false
+    }
+   ],
    "events": 0,
    "rows": 0
   },
-  "closing": 3,
-  "settled": 0,
+  "closing": 1,
+  "settled": 6,
   "placed": 0,
   "errors": []
  },
@@ -1434,9 +1465,9 @@
    "edge": -0.0551,
    "stake": 9.59,
    "placed_at": "2026-12-19T10:39:56Z",
-   "status": "open",
-   "result": null,
-   "pnl": null,
+   "status": "won",
+   "result": "gagné",
+   "pnl": 4.99,
    "clv": -0.1161,
    "clv_book": -0.038,
    "closing_odds": 1.58,
@@ -1446,7 +1477,7 @@
    "player": null,
    "stat": null,
    "result_value": null,
-   "settled_at": null,
+   "settled_at": "2026-12-20T07:56:27Z",
    "sport_label": "NBA"
   },
   {
@@ -1462,9 +1493,9 @@
    "edge": -0.0731,
    "stake": 10.42,
    "placed_at": "2026-12-19T10:39:56Z",
-   "status": "open",
-   "result": null,
-   "pnl": null,
+   "status": "lost",
+   "result": "perdu",
+   "pnl": -10.42,
    "clv": 0.0253,
    "clv_book": 0.0652,
    "closing_odds": 2.3,
@@ -1474,7 +1505,7 @@
    "player": null,
    "stat": null,
    "result_value": null,
-   "settled_at": null,
+   "settled_at": "2026-12-20T07:56:27Z",
    "sport_label": "NBA"
   },
   {
@@ -1490,9 +1521,9 @@
    "edge": -0.0447,
    "stake": 9.59,
    "placed_at": "2026-12-19T10:39:56Z",
-   "status": "open",
-   "result": null,
-   "pnl": null,
+   "status": "won",
+   "result": "gagné",
+   "pnl": 4.99,
    "clv": -0.0901,
    "clv_book": -0.038,
    "closing_odds": 1.58,
@@ -1502,7 +1533,7 @@
    "player": null,
    "stat": null,
    "result_value": null,
-   "settled_at": null,
+   "settled_at": "2026-12-20T07:56:27Z",
    "sport_label": "NBA"
   },
   {
@@ -1518,9 +1549,9 @@
    "edge": -0.0447,
    "stake": 10.42,
    "placed_at": "2026-12-19T10:39:56Z",
-   "status": "open",
-   "result": null,
-   "pnl": null,
+   "status": "won",
+   "result": "gagné",
+   "pnl": 5.42,
    "clv": -0.0901,
    "clv_book": -0.038,
    "closing_odds": 1.58,
@@ -1530,7 +1561,7 @@
    "player": null,
    "stat": null,
    "result_value": null,
-   "settled_at": null,
+   "settled_at": "2026-12-20T07:56:27Z",
    "sport_label": "NBA"
   },
   {
@@ -1546,9 +1577,9 @@
    "edge": -0.0671,
    "stake": 9.59,
    "placed_at": "2026-12-19T10:39:56Z",
-   "status": "open",
-   "result": null,
-   "pnl": null,
+   "status": "won",
+   "result": "gagné",
+   "pnl": 3.84,
    "clv": -0.0532,
    "clv_book": -0.0141,
    "closing_odds": 1.42,
@@ -1558,7 +1589,7 @@
    "player": null,
    "stat": null,
    "result_value": null,
-   "settled_at": null,
+   "settled_at": "2026-12-20T07:56:27Z",
    "sport_label": "NBA"
   },
   {
@@ -1574,19 +1605,19 @@
    "edge": -0.0312,
    "stake": 9.59,
    "placed_at": "2026-12-19T10:39:56Z",
-   "status": "open",
-   "result": null,
-   "pnl": null,
-   "clv": null,
-   "clv_book": null,
-   "closing_odds": null,
+   "status": "lost",
+   "result": "perdu",
+   "pnl": -9.59,
+   "clv": 0.0106,
+   "clv_book": 0.1203,
+   "closing_odds": 1.33,
    "note": "favori p=0.650",
    "market": "h2h",
    "line": null,
    "player": null,
    "stat": null,
    "result_value": null,
-   "settled_at": null,
+   "settled_at": "2026-12-20T07:56:27Z",
    "sport_label": "NBA"
   },
   {
