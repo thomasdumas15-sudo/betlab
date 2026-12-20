@@ -3022,74 +3022,6 @@
    "at": "2026-11-02T05:00:29Z"
   }
  },
- "op:id1100013873263122": {
-  "id": "op:id1100013873263122",
-  "sport": "euroleague",
-  "kind": "basketball",
-  "home": "Anadolu Efes SK",
-  "away": "Paris Basketball",
-  "start": "2026-11-05T17:15:00Z",
-  "ids": {
-   "oddspapi": "id1100013873263122",
-   "oddspapi_p1": "3515",
-   "oddspapi_p2": "476414",
-   "oddspapi_tournament": 138,
-   "oddspapi_sport_id": 11
-  },
-  "status": "scheduled",
-  "names_resolved": true
- },
- "op:id1100013873263118": {
-  "id": "op:id1100013873263118",
-  "sport": "euroleague",
-  "kind": "basketball",
-  "home": "Fenerbahce Istanbul",
-  "away": "Baskonia Vitoria-Gasteiz",
-  "start": "2026-11-05T18:00:00Z",
-  "ids": {
-   "oddspapi": "id1100013873263118",
-   "oddspapi_p1": "3514",
-   "oddspapi_p2": "3553",
-   "oddspapi_tournament": 138,
-   "oddspapi_sport_id": 11
-  },
-  "status": "scheduled",
-  "names_resolved": true
- },
- "op:id1100013873263124": {
-  "id": "op:id1100013873263124",
-  "sport": "euroleague",
-  "kind": "basketball",
-  "home": "Hapoel Tel-Aviv",
-  "away": "FC Barcelona",
-  "start": "2026-11-05T18:45:00Z",
-  "ids": {
-   "oddspapi": "id1100013873263124",
-   "oddspapi_p1": "82179",
-   "oddspapi_p2": "3543",
-   "oddspapi_tournament": 138,
-   "oddspapi_sport_id": 11
-  },
-  "status": "scheduled",
-  "names_resolved": true
- },
- "op:id1100013873263126": {
-  "id": "op:id1100013873263126",
-  "sport": "euroleague",
-  "kind": "basketball",
-  "home": "ASVEL Lyon-Villeurbanne",
-  "away": "Bayern Munich",
-  "start": "2026-11-05T19:00:00Z",
-  "ids": {
-   "oddspapi": "id1100013873263126",
-   "oddspapi_p1": "3536",
-   "oddspapi_p2": "26071",
-   "oddspapi_tournament": 138,
-   "oddspapi_sport_id": 11
-  },
-  "status": "scheduled",
-  "names_resolved": true
- },
  "op:id1100013873263128": {
   "id": "op:id1100013873263128",
   "sport": "euroleague",
@@ -10177,8 +10109,43 @@
    "oddspapi_tournament": 35,
    "oddspapi_sport_id": 10
   },
-  "status": "scheduled",
-  "names_resolved": true
+  "status": "finished",
+  "names_resolved": true,
+  "closing": {
+   "pinnacle": {
+    "home": 2.14,
+    "draw": 3.74,
+    "away": 3.43,
+    "ts": "2026-12-20T14:29:08Z",
+    "open": {
+     "home": 2.52,
+     "draw": 3.69,
+     "away": 2.57
+    }
+   },
+   "winamax": {
+    "home": 1.98,
+    "draw": 3.65,
+    "away": 3.0,
+    "ts": "2026-12-20T14:29:59Z",
+    "open": {
+     "home": 1.92,
+     "draw": 3.4,
+     "away": 2.8
+    }
+   }
+  },
+  "closing_source": "oddspapi_history",
+  "closing_fetched": "2026-12-20T19:15:46Z",
+  "result": {
+   "winner": "home",
+   "status": "settled",
+   "home_score": 2,
+   "away_score": 1,
+   "source": "espn",
+   "espn_id": "401884697",
+   "at": "2026-12-20T19:15:57Z"
+  }
  },
  "op:id1000000872478790": {
   "id": "op:id1000000872478790",
@@ -10228,8 +10195,43 @@
    "oddspapi_tournament": 35,
    "oddspapi_sport_id": 10
   },
-  "status": "scheduled",
-  "names_resolved": true
+  "status": "finished",
+  "names_resolved": true,
+  "closing": {
+   "pinnacle": {
+    "home": 4.59,
+    "draw": 4.5,
+    "away": 1.699,
+    "ts": "2026-12-20T16:29:35Z",
+    "open": {
+     "home": 3.84,
+     "draw": 4.1,
+     "away": 1.793
+    }
+   },
+   "winamax": {
+    "home": 3.25,
+    "draw": 4.3,
+    "away": 1.72,
+    "ts": "2026-12-19T06:13:11Z",
+    "open": {
+     "home": 3.0,
+     "draw": 3.7,
+     "away": 1.76
+    }
+   }
+  },
+  "closing_source": "oddspapi_history",
+  "closing_fetched": "2026-12-20T19:15:56Z",
+  "result": {
+   "winner": "away",
+   "status": "settled",
+   "home_score": 1,
+   "away_score": 5,
+   "source": "espn",
+   "espn_id": "401884694",
+   "at": "2026-12-20T19:15:57Z"
+  }
  },
  "op:id1000002371945494": {
   "id": "op:id1000002371945494",
@@ -13731,8 +13733,36 @@
    "oddspapi_tournament": 156,
    "oddspapi_sport_id": 11
   },
-  "status": "scheduled",
-  "names_resolved": true
+  "status": "finished",
+  "names_resolved": true,
+  "closing": {
+   "pinnacle": {
+    "home": 1.884,
+    "away": 1.952,
+    "ts": "2026-12-20T15:28:51Z",
+    "open": {
+     "home": 1.884,
+     "away": 1.952
+    }
+   },
+   "winamax": {
+    "home": 1.68,
+    "away": 1.82,
+    "ts": "2026-12-19T23:24:32Z",
+    "open": {
+     "home": 1.6,
+     "away": 1.9
+    }
+   }
+  },
+  "closing_source": "oddspapi_history",
+  "closing_fetched": "2026-12-20T19:15:51Z",
+  "result": {
+   "winner": "home",
+   "status": "settled",
+   "source": "oddspapi",
+   "at": "2026-12-20T19:15:57Z"
+  }
  },
  "op:id1000001772221546": {
   "id": "op:id1000001772221546",
@@ -14087,6 +14117,57 @@
    "oddspapi_p2": "3540",
    "oddspapi_tournament": 138,
    "oddspapi_sport_id": 11
+  },
+  "status": "scheduled",
+  "names_resolved": true
+ },
+ "op:id1500023472910020": {
+  "id": "op:id1500023472910020",
+  "sport": "nhl",
+  "kind": "ice_hockey",
+  "home": "Toronto Maple Leafs",
+  "away": "Washington Capitals",
+  "start": "2026-12-21T19:00:00Z",
+  "ids": {
+   "oddspapi": "id1500023472910020",
+   "oddspapi_p1": "3693",
+   "oddspapi_p2": "3691",
+   "oddspapi_tournament": 234,
+   "oddspapi_sport_id": 15
+  },
+  "status": "scheduled",
+  "names_resolved": true
+ },
+ "op:id1500023472910014": {
+  "id": "op:id1500023472910014",
+  "sport": "nhl",
+  "kind": "ice_hockey",
+  "home": "Philadelphia Flyers",
+  "away": "Columbus Blue Jackets",
+  "start": "2026-12-22T00:00:00Z",
+  "ids": {
+   "oddspapi": "id1500023472910014",
+   "oddspapi_p1": "3699",
+   "oddspapi_p2": "3683",
+   "oddspapi_tournament": 234,
+   "oddspapi_sport_id": 15
+  },
+  "status": "scheduled",
+  "names_resolved": true
+ },
+ "op:id1500023472910018": {
+  "id": "op:id1500023472910018",
+  "sport": "nhl",
+  "kind": "ice_hockey",
+  "home": "Vegas Golden Knights",
+  "away": "Carolina Hurricanes",
+  "start": "2026-12-22T03:00:00Z",
+  "ids": {
+   "oddspapi": "id1500023472910018",
+   "oddspapi_p1": "344158",
+   "oddspapi_p2": "3680",
+   "oddspapi_tournament": 234,
+   "oddspapi_sport_id": 15
   },
   "status": "scheduled",
   "names_resolved": true

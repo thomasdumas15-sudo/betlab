@@ -1,6 +1,6 @@
 # BetLab — revue
 
-_Générée le 2026-12-20T14:23:04Z — simulation, aucun argent réel._
+_Générée le 2026-12-20T19:15:57Z — simulation, aucun argent réel._
 
 ## Stratégies
 
@@ -11,7 +11,7 @@ _Générée le 2026-12-20T14:23:04Z — simulation, aucun argent réel._
 | Favoris prudents | 961,94 € | -38,06 € | -5,3 % | 74 (73) | 64 % | -7,2 % (74) | -13,9 | -6,7 % |
 | Basket spécialiste | 1000,00 € | 0,00 € | — | 0 (0) | — | — (0) | — | +0,0 % |
 | Mouvement sharp | 1000,00 € | 0,00 € | — | 0 (0) | — | — (0) | — | +0,0 % |
-| Témoin | 1028,56 € | 28,56 € | +3,4 % | 89 (81) | 51 % | -9,5 % (83) | -12,4 | -10,5 % |
+| Témoin | 1051,90 € | 51,90 € | +5,9 % | 89 (84) | 52 % | -9,6 % (86) | -12,7 | -10,5 % |
 | Stats joueurs | 1000,00 € | 0,00 € | — | 0 (0) | — | — (0) | — | +0,0 % |
 
 ## Lecture
@@ -19,7 +19,7 @@ _Générée le 2026-12-20T14:23:04Z — simulation, aucun argent réel._
 - **Valeur Pinnacle** : 0 paris avec clôture — trop tôt pour conclure (objectif ≥ 200).
 - **Valeur consensus** : 0 paris avec clôture — trop tôt pour conclure (objectif ≥ 200).
 - **Favoris prudents** : CLV -7,2 % (z = -13,9) — paie la marge du bookmaker, pas d'avantage détectable.
-  - fait moins bien que le Témoin en bankroll (-38,06 € vs 28,56 €).
+  - fait moins bien que le Témoin en bankroll (-38,06 € vs 51,90 €).
 - **Basket spécialiste** : 0 paris avec clôture — trop tôt pour conclure (objectif ≥ 200).
 - **Mouvement sharp** : 0 paris avec clôture — trop tôt pour conclure (objectif ≥ 200).
 - **Stats joueurs** : 0 paris avec clôture — trop tôt pour conclure (objectif ≥ 200).
@@ -42,7 +42,7 @@ _Générée le 2026-12-20T14:23:04Z — simulation, aucun argent réel._
 
 ## Budget données
 
-- oddspapi : 71/250 ce mois (refus : 1)
+- oddspapi : 76/250 ce mois (refus : 1)
 - theoddsapi : 0/500 ce mois (refus : 0)
 
 ## Questions à se poser
