@@ -1,6 +1,6 @@
 # BetLab — revue
 
-_Générée le 2026-12-21T14:56:34Z — simulation, aucun argent réel._
+_Générée le 2026-12-21T22:31:42Z — simulation, aucun argent réel._
 
 ## Stratégies
 
@@ -8,10 +8,10 @@ _Générée le 2026-12-21T14:56:34Z — simulation, aucun argent réel._
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
 | Valeur Pinnacle | 1000,00 € | 0,00 € | — | 0 (0) | — | — (0) | — | +0,0 % |
 | Valeur consensus | 1000,00 € | 0,00 € | — | 0 (0) | — | — (0) | — | +0,0 % |
-| Favoris prudents | 961,94 € | -38,06 € | -5,3 % | 74 (73) | 64 % | -7,2 % (74) | -13,9 | -6,7 % |
+| Favoris prudents | 961,94 € | -38,06 € | -5,3 % | 78 (73) | 64 % | -7,2 % (74) | -13,9 | -6,7 % |
 | Basket spécialiste | 1000,00 € | 0,00 € | — | 0 (0) | — | — (0) | — | +0,0 % |
 | Mouvement sharp | 1000,00 € | 0,00 € | — | 0 (0) | — | — (0) | — | +0,0 % |
-| Témoin | 1041,48 € | 41,48 € | +4,6 % | 89 (85) | 52 % | -9,5 % (87) | -12,8 | -10,5 % |
+| Témoin | 1041,48 € | 41,48 € | +4,6 % | 93 (85) | 52 % | -9,5 % (87) | -12,8 | -10,5 % |
 | Stats joueurs | 1000,00 € | 0,00 € | — | 0 (0) | — | — (0) | — | +0,0 % |
 
 ## Lecture
@@ -42,7 +42,7 @@ _Générée le 2026-12-21T14:56:34Z — simulation, aucun argent réel._
 
 ## Budget données
 
-- oddspapi : 76/250 ce mois (refus : 1)
+- oddspapi : 78/250 ce mois (refus : 1)
 - theoddsapi : 0/500 ce mois (refus : 0)
 
 ## Questions à se poser
