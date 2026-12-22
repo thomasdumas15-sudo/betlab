@@ -6813,10 +6813,10 @@
    "away": 1.234
   },
   "note": "tirage au sort",
-  "status": "open",
-  "pnl": null,
-  "settled_at": null,
-  "result": null,
+  "status": "lost",
+  "pnl": -10.41,
+  "settled_at": "2026-12-22T11:24:02Z",
+  "result": "perdu",
   "closing_odds": 3.55,
   "closing_ref": {
    "home": 4.52,
@@ -6824,7 +6824,8 @@
   },
   "clv": -0.2387,
   "clv_book": 0.0,
-  "closing_source": "snapshot"
+  "closing_source": "snapshot",
+  "bankroll_after": 1052.62
  },
  {
   "id": "05877d53b796",
