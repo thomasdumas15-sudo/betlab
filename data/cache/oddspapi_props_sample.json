@@ -1,43 +1,71 @@
 {
- "fetched_at": "2026-12-21T22:31:42Z",
+ "fetched_at": "2026-12-22T19:11:58Z",
  "data": {
   "pinnacle": {
-   "marketId": "111782",
+   "marketId": "15132",
    "raw": {
-    "bookmakerMarketId": "1642215994/6754345835/1642509472",
+    "bookmakerMarketId": "1642277533/6754921690/1642533160",
     "marketActive": true,
     "outcomes": {
-     "111783": {
+     "15132": {
       "players": {
-       "2216782": {
+       "976717": {
         "active": true,
         "betslip": null,
-        "bookmakerOutcomeId": "1642509474",
+        "bookmakerOutcomeId": "1642533161",
         "bookmakerChangedAt": null,
-        "changedAt": "2026-12-21T22:30:04.170Z",
-        "limit": 258.0,
-        "playerName": "Diabate, Moussa",
-        "price": 1.724,
-        "priceAmerican": "-138",
-        "priceFractional": "21/29",
+        "changedAt": "2026-12-22T16:49:38.135Z",
+        "limit": 125.0,
+        "playerName": "Guentzel, Jake",
+        "price": 2.91,
+        "priceAmerican": "191",
+        "priceFractional": "191/100",
+        "mainLine": false,
+        "exchangeMeta": null
+       },
+       "147503": {
+        "active": true,
+        "betslip": null,
+        "bookmakerOutcomeId": "1642533212",
+        "bookmakerChangedAt": null,
+        "changedAt": "2026-12-22T16:41:38.138Z",
+        "limit": 125.0,
+        "playerName": "Kucherov, Nikita",
+        "price": 2.16,
+        "priceAmerican": "116",
+        "priceFractional": "29/25",
         "mainLine": false,
         "exchangeMeta": null
        }
       }
      },
-     "111782": {
+     "15133": {
       "players": {
-       "2216782": {
+       "976717": {
         "active": true,
         "betslip": null,
-        "bookmakerOutcomeId": "1642509473",
+        "bookmakerOutcomeId": "1642533162",
         "bookmakerChangedAt": null,
-        "changedAt": "2026-12-21T22:30:04.170Z",
-        "limit": 187.0,
-        "playerName": "Diabate, Moussa",
-        "price": 2.04,
-        "priceAmerican": "104",
-        "priceFractional": "26/25",
+        "changedAt": "2026-12-22T16:49:38.135Z",
+        "limit": 331.0,
+        "playerName": "Guentzel, Jake",
+        "price": 1.377,
+        "priceAmerican": "-265",
+        "priceFractional": "23/61",
+        "mainLine": false,
+        "exchangeMeta": null
+       },
+       "147503": {
+        "active": true,
+        "betslip": null,
+        "bookmakerOutcomeId": "1642533213",
+        "bookmakerChangedAt": null,
+        "changedAt": "2026-12-22T16:41:38.138Z",
+        "limit": 193.0,
+        "playerName": "Kucherov, Nikita",
+        "price": 1.645,
+        "priceAmerican": "-155",
+        "priceFractional": "20/31",
         "mainLine": false,
         "exchangeMeta": null
        }
@@ -46,163 +74,19 @@
     }
    },
    "parsed": {
-    "ts": "2026-12-21T22:31:40Z",
-    "event_id": "op:id1100013273720002",
+    "ts": "2026-12-22T19:11:55Z",
+    "event_id": "op:id1500023472910022",
     "provider": "oddspapi",
     "book": "pinnacle",
-    "market": "prop:rebounds:2216782:10.5",
-    "line": 10.5,
-    "prices": {
-     "under": 1.724,
-     "over": 2.04
-    },
-    "player": "Moussa Diabate",
-    "player_id": "2216782",
-    "stat": "rebounds"
-   }
-  },
-  "winamax": {
-   "marketId": "111794",
-   "raw": {
-    "bookmakerMarketId": "771060812",
-    "marketActive": true,
-    "outcomes": {
-     "111795": {
-      "players": {
-       "2439283": {
-        "active": true,
-        "betslip": null,
-        "bookmakerOutcomeId": "2383204230",
-        "bookmakerChangedAt": null,
-        "changedAt": "2026-12-21T09:03:41.932Z",
-        "limit": null,
-        "playerName": "Black, Anthony",
-        "price": 1.48,
-        "priceAmerican": "-208",
-        "priceFractional": "12/25",
-        "mainLine": false,
-        "exchangeMeta": null
-       },
-       "2087007": {
-        "active": true,
-        "betslip": null,
-        "bookmakerOutcomeId": "2383240669",
-        "bookmakerChangedAt": null,
-        "changedAt": "2026-12-21T09:34:46.059Z",
-        "limit": null,
-        "playerName": "Murray, Keegan",
-        "price": 1.6,
-        "priceAmerican": "-167",
-        "priceFractional": "3/5",
-        "mainLine": false,
-        "exchangeMeta": null
-       },
-       "1178448": {
-        "active": true,
-        "betslip": null,
-        "bookmakerOutcomeId": "2383225323",
-        "bookmakerChangedAt": null,
-        "changedAt": "2026-12-21T09:22:28.165Z",
-        "limit": null,
-        "playerName": "Hunter, De'Andre",
-        "price": 1.9,
-        "priceAmerican": "-111",
-        "priceFractional": "9/10",
-        "mainLine": false,
-        "exchangeMeta": null
-       },
-       "607442": {
-        "active": true,
-        "betslip": null,
-        "bookmakerOutcomeId": "2383221172",
-        "bookmakerChangedAt": null,
-        "changedAt": "2026-12-21T09:18:22.964Z",
-        "limit": null,
-        "playerName": "Vucevic, Nikola",
-        "price": 1.52,
-        "priceAmerican": "-192",
-        "priceFractional": "13/25",
-        "mainLine": false,
-        "exchangeMeta": null
-       }
-      }
-     },
-     "111794": {
-      "players": {
-       "2439283": {
-        "active": true,
-        "betslip": null,
-        "bookmakerOutcomeId": "2383204229",
-        "bookmakerChangedAt": null,
-        "changedAt": "2026-12-21T09:03:41.932Z",
-        "limit": null,
-        "playerName": "Black, Anthony",
-        "price": 2.0,
-        "priceAmerican": "100",
-        "priceFractional": "1/1",
-        "mainLine": false,
-        "exchangeMeta": null
-       },
-       "2087007": {
-        "active": true,
-        "betslip": null,
-        "bookmakerOutcomeId": "2383240668",
-        "bookmakerChangedAt": null,
-        "changedAt": "2026-12-21T09:34:46.059Z",
-        "limit": null,
-        "playerName": "Murray, Keegan",
-        "price": 1.86,
-        "priceAmerican": "-116",
-        "priceFractional": "43/50",
-        "mainLine": false,
-        "exchangeMeta": null
-       },
-       "1178448": {
-        "active": true,
-        "betslip": null,
-        "bookmakerOutcomeId": "2383225322",
-        "bookmakerChangedAt": null,
-        "changedAt": "2026-12-21T09:22:28.165Z",
-        "limit": null,
-        "playerName": "Hunter, De'Andre",
-        "price": 1.58,
-        "priceAmerican": "-172",
-        "priceFractional": "29/50",
-        "mainLine": false,
-        "exchangeMeta": null
-       },
-       "607442": {
-        "active": true,
-        "betslip": null,
-        "bookmakerOutcomeId": "2383221171",
-        "bookmakerChangedAt": null,
-        "changedAt": "2026-12-21T09:18:22.964Z",
-        "limit": null,
-        "playerName": "Vucevic, Nikola",
-        "price": 1.98,
-        "priceAmerican": "-102",
-        "priceFractional": "49/50",
-        "mainLine": false,
-        "exchangeMeta": null
-       }
-      }
-     }
-    }
-   },
-   "parsed": {
-    "ts": "2026-12-21T22:31:40Z",
-    "event_id": "op:id1100013273720006",
-    "provider": "oddspapi",
-    "book": "winamax",
-    "market": "prop:threes:2439283:1.5",
+    "market": "prop:points:976717:1.5",
     "line": 1.5,
     "prices": {
-     "under": 1.48,
-     "over": 2.0
+     "over": 2.91,
+     "under": 1.377
     },
-    "player": "Anthony Black",
-    "player_id": "2439283",
-    "stat": "threes"
+    "player": "Jake Guentzel",
+    "player_id": "976717",
+    "stat": "points"
    }
   }
  }
