@@ -1,6 +1,6 @@
 # BetLab — revue
 
-_Générée le 2026-12-21T22:31:42Z — simulation, aucun argent réel._
+_Générée le 2026-12-22T03:51:25Z — simulation, aucun argent réel._
 
 ## Stratégies
 
@@ -8,18 +8,18 @@ _Générée le 2026-12-21T22:31:42Z — simulation, aucun argent réel._
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
 | Valeur Pinnacle | 1000,00 € | 0,00 € | — | 0 (0) | — | — (0) | — | +0,0 % |
 | Valeur consensus | 1000,00 € | 0,00 € | — | 0 (0) | — | — (0) | — | +0,0 % |
-| Favoris prudents | 961,94 € | -38,06 € | -5,3 % | 78 (73) | 64 % | -7,2 % (74) | -13,9 | -6,7 % |
+| Favoris prudents | 957,32 € | -42,68 € | -5,8 % | 78 (75) | 64 % | -7,1 % (76) | -13,6 | -6,7 % |
 | Basket spécialiste | 1000,00 € | 0,00 € | — | 0 (0) | — | — (0) | — | +0,0 % |
 | Mouvement sharp | 1000,00 € | 0,00 € | — | 0 (0) | — | — (0) | — | +0,0 % |
-| Témoin | 1041,48 € | 41,48 € | +4,6 % | 93 (85) | 52 % | -9,5 % (87) | -12,8 | -10,5 % |
+| Témoin | 1063,03 € | 63,03 € | +6,8 % | 93 (88) | 52 % | -9,5 % (91) | -12,6 | -10,5 % |
 | Stats joueurs | 1000,00 € | 0,00 € | — | 0 (0) | — | — (0) | — | +0,0 % |
 
 ## Lecture
 
 - **Valeur Pinnacle** : 0 paris avec clôture — trop tôt pour conclure (objectif ≥ 200).
 - **Valeur consensus** : 0 paris avec clôture — trop tôt pour conclure (objectif ≥ 200).
-- **Favoris prudents** : CLV -7,2 % (z = -13,9) — paie la marge du bookmaker, pas d'avantage détectable.
-  - fait moins bien que le Témoin en bankroll (-38,06 € vs 41,48 €).
+- **Favoris prudents** : CLV -7,1 % (z = -13,6) — paie la marge du bookmaker, pas d'avantage détectable.
+  - fait moins bien que le Témoin en bankroll (-42,68 € vs 63,03 €).
 - **Basket spécialiste** : 0 paris avec clôture — trop tôt pour conclure (objectif ≥ 200).
 - **Mouvement sharp** : 0 paris avec clôture — trop tôt pour conclure (objectif ≥ 200).
 - **Stats joueurs** : 0 paris avec clôture — trop tôt pour conclure (objectif ≥ 200).
@@ -29,16 +29,16 @@ _Générée le 2026-12-21T22:31:42Z — simulation, aucun argent réel._
 - Bologna FC – AS Roma → Nul @ 3.9 (control) : CLV +7,9 %
 - ASVEL Lyon-Villeurbanne – Paris Basketball → Paris Basketball @ 1.58 (control) : CLV +7,7 %
 - Indiana Pacers – Philadelphia 76ers → Philadelphia 76ers @ 1.5 (favorites) : CLV +5,8 %
-- Elan Bearnais Pau-Lacq-Orthez – Elan Chalon → Elan Bearnais Pau-Lacq-Orthez @ 2.75 (control) : CLV +2,6 %
-- Charlotte Hornets – Portland Trail Blazers → Charlotte Hornets @ 2.45 (control) : CLV +2,5 %
+- San Antonio Spurs – Milwaukee Bucks → Milwaukee Bucks @ 6.25 (control) : CLV +4,3 %
+- Brooklyn Nets – Portland Trail Blazers → Portland Trail Blazers @ 1.37 (favorites) : CLV +2,9 %
 
 ## Pires CLV récents
 
 - Nanterre 92 – Le Mans Sarthe Basket → Le Mans Sarthe Basket @ 1.92 (control) : CLV -35,9 %
 - Real Madrid – FC Barcelona → FC Barcelona @ 3.0 (control) : CLV -26,6 %
 - LA Clippers – Los Angeles Lakers → Los Angeles Lakers @ 1.5 (favorites) : CLV -25,4 %
+- LA Clippers – Denver Nuggets → LA Clippers @ 3.55 (control) : CLV -23,9 %
 - Detroit Pistons – Memphis Grizzlies → Detroit Pistons @ 1.27 (control) : CLV -23,4 %
-- Athletic Bilbao – Real Sociedad San Sebastian → Real Sociedad San Sebastian @ 3.2 (control) : CLV -22,6 %
 
 ## Budget données
 
