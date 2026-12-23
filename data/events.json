@@ -1342,125 +1342,6 @@
    "at": "2026-11-02T22:42:28Z"
   }
  },
- "op:id1000000872478690": {
-  "id": "op:id1000000872478690",
-  "sport": "laliga",
-  "kind": "soccer",
-  "home": "Elche CF",
-  "away": "Real Betis Seville",
-  "start": "2026-11-08T13:00:00Z",
-  "ids": {
-   "oddspapi": "id1000000872478690",
-   "oddspapi_p1": "2846",
-   "oddspapi_p2": "2816",
-   "oddspapi_tournament": 8,
-   "oddspapi_sport_id": 10
-  },
-  "status": "scheduled",
-  "names_resolved": true
- },
- "op:id1000001772221374": {
-  "id": "op:id1000001772221374",
-  "sport": "premier_league",
-  "kind": "soccer",
-  "home": "Brighton & Hove Albion",
-  "away": "Brentford FC",
-  "start": "2026-11-08T14:00:00Z",
-  "ids": {
-   "oddspapi": "id1000001772221374",
-   "oddspapi_p1": "30",
-   "oddspapi_p2": "50",
-   "oddspapi_tournament": 17,
-   "oddspapi_sport_id": 10
-  },
-  "status": "scheduled",
-  "names_resolved": true
- },
- "op:id1000001772221376": {
-  "id": "op:id1000001772221376",
-  "sport": "premier_league",
-  "kind": "soccer",
-  "home": "Crystal Palace",
-  "away": "Liverpool FC",
-  "start": "2026-11-08T14:00:00Z",
-  "ids": {
-   "oddspapi": "id1000001772221376",
-   "oddspapi_p1": "7",
-   "oddspapi_p2": "44",
-   "oddspapi_tournament": 17,
-   "oddspapi_sport_id": 10
-  },
-  "status": "scheduled",
-  "names_resolved": true
- },
- "op:id1000001772221382": {
-  "id": "op:id1000001772221382",
-  "sport": "premier_league",
-  "kind": "soccer",
-  "home": "Ipswich Town",
-  "away": "AFC Bournemouth",
-  "start": "2026-11-08T14:00:00Z",
-  "ids": {
-   "oddspapi": "id1000001772221382",
-   "oddspapi_p1": "32",
-   "oddspapi_p2": "60",
-   "oddspapi_tournament": 17,
-   "oddspapi_sport_id": 10
-  },
-  "status": "scheduled",
-  "names_resolved": true
- },
- "op:id1000001772221390": {
-  "id": "op:id1000001772221390",
-  "sport": "premier_league",
-  "kind": "soccer",
-  "home": "Sunderland AFC",
-  "away": "Chelsea FC",
-  "start": "2026-11-08T14:00:00Z",
-  "ids": {
-   "oddspapi": "id1000001772221390",
-   "oddspapi_p1": "41",
-   "oddspapi_p2": "38",
-   "oddspapi_tournament": 17,
-   "oddspapi_sport_id": 10
-  },
-  "status": "scheduled",
-  "names_resolved": true
- },
- "op:id1000003472036288": {
-  "id": "op:id1000003472036288",
-  "sport": "ligue1",
-  "kind": "soccer",
-  "home": "Stade Rennais FC",
-  "away": "Lille OSC",
-  "start": "2026-11-08T14:00:00Z",
-  "ids": {
-   "oddspapi": "id1000003472036288",
-   "oddspapi_p1": "1658",
-   "oddspapi_p2": "1643",
-   "oddspapi_tournament": 34,
-   "oddspapi_sport_id": 10
-  },
-  "status": "scheduled",
-  "names_resolved": true
- },
- "op:id1000000872478698": {
-  "id": "op:id1000000872478698",
-  "sport": "laliga",
-  "kind": "soccer",
-  "home": "Real Sociedad San Sebastian",
-  "away": "Rayo Vallecano",
-  "start": "2026-11-08T15:15:00Z",
-  "ids": {
-   "oddspapi": "id1000000872478698",
-   "oddspapi_p1": "2824",
-   "oddspapi_p2": "2818",
-   "oddspapi_tournament": 8,
-   "oddspapi_sport_id": 10
-  },
-  "status": "scheduled",
-  "names_resolved": true
- },
  "op:id1000003472036274": {
   "id": "op:id1000003472036274",
   "sport": "ligue1",
@@ -1643,23 +1524,6 @@
    "oddspapi_p1": "2836",
    "oddspapi_p2": "2817",
    "oddspapi_tournament": 8,
-   "oddspapi_sport_id": 10
-  },
-  "status": "scheduled",
-  "names_resolved": true
- },
- "op:id1000003572513306": {
-  "id": "op:id1000003572513306",
-  "sport": "bundesliga",
-  "kind": "soccer",
-  "home": "1. FC Cologne",
-  "away": "Bayer Leverkusen",
-  "start": "2026-11-08T14:30:00Z",
-  "ids": {
-   "oddspapi": "id1000003572513306",
-   "oddspapi_p1": "2671",
-   "oddspapi_p2": "2681",
-   "oddspapi_tournament": 35,
    "oddspapi_sport_id": 10
   },
   "status": "scheduled",
@@ -2681,57 +2545,6 @@
    "espn_id": "401909906",
    "at": "2026-11-02T05:00:29Z"
   }
- },
- "op:id1000002371945396": {
-  "id": "op:id1000002371945396",
-  "sport": "serie_a",
-  "kind": "soccer",
-  "home": "SSC Napoli",
-  "away": "Lazio Rome",
-  "start": "2026-11-08T11:30:00Z",
-  "ids": {
-   "oddspapi": "id1000002371945396",
-   "oddspapi_p1": "2714",
-   "oddspapi_p2": "2699",
-   "oddspapi_tournament": 23,
-   "oddspapi_sport_id": 10
-  },
-  "status": "scheduled",
-  "names_resolved": true
- },
- "op:id1000002371945390": {
-  "id": "op:id1000002371945390",
-  "sport": "serie_a",
-  "kind": "soccer",
-  "home": "Genoa CFC",
-  "away": "AC Milan",
-  "start": "2026-11-08T14:00:00Z",
-  "ids": {
-   "oddspapi": "id1000002371945390",
-   "oddspapi_p1": "2713",
-   "oddspapi_p2": "2692",
-   "oddspapi_tournament": 23,
-   "oddspapi_sport_id": 10
-  },
-  "status": "scheduled",
-  "names_resolved": true
- },
- "op:id1000002371945394": {
-  "id": "op:id1000002371945394",
-  "sport": "serie_a",
-  "kind": "soccer",
-  "home": "AC Monza",
-  "away": "Atalanta BC",
-  "start": "2026-11-08T14:00:00Z",
-  "ids": {
-   "oddspapi": "id1000002371945394",
-   "oddspapi_p1": "2729",
-   "oddspapi_p2": "2686",
-   "oddspapi_tournament": 23,
-   "oddspapi_sport_id": 10
-  },
-  "status": "scheduled",
-  "names_resolved": true
  },
  "op:id1000002371945392": {
   "id": "op:id1000002371945392",
