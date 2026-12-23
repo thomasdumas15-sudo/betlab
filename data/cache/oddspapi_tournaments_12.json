@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-18T08:03:20Z",
+ "fetched_at": "2026-12-23T07:07:34Z",
  "data": [
   {
    "tournamentId": 591,
@@ -3207,9 +3207,9 @@
    "tournamentName": "ATP Challenger Blumenau, Brazil Men Singles",
    "categorySlug": "challenger",
    "categoryName": "Challenger",
-   "futureFixtures": 15,
-   "upcomingFixtures": 0,
-   "liveFixtures": 0
+   "futureFixtures": 3,
+   "upcomingFixtures": 2,
+   "liveFixtures": 1
   },
   {
    "tournamentId": 3433,
@@ -3217,8 +3217,8 @@
    "tournamentName": "ATP Challenger Blumenau, Brazil Men Doubles",
    "categorySlug": "challenger",
    "categoryName": "Challenger",
-   "futureFixtures": 7,
-   "upcomingFixtures": 0,
+   "futureFixtures": 1,
+   "upcomingFixtures": 1,
    "liveFixtures": 0
   },
   {
@@ -14177,8 +14177,8 @@
    "tournamentName": "ATP Challenger Rio de Janeiro, Brazil Men Singles",
    "categorySlug": "challenger",
    "categoryName": "Challenger",
-   "futureFixtures": 3,
-   "upcomingFixtures": 4,
+   "futureFixtures": 0,
+   "upcomingFixtures": 0,
    "liveFixtures": 0
   },
   {
@@ -14187,8 +14187,8 @@
    "tournamentName": "ATP Challenger Rio de Janeiro, Brazil Men Doubles",
    "categorySlug": "challenger",
    "categoryName": "Challenger",
-   "futureFixtures": 1,
-   "upcomingFixtures": 2,
+   "futureFixtures": 0,
+   "upcomingFixtures": 0,
    "liveFixtures": 0
   },
   {
@@ -19697,9 +19697,9 @@
    "tournamentName": "WTA 125K Limoges, France Women Singles",
    "categorySlug": "wta-125k",
    "categoryName": "WTA 125K",
-   "futureFixtures": 15,
+   "futureFixtures": 3,
    "upcomingFixtures": 0,
-   "liveFixtures": 0
+   "liveFixtures": 1
   },
   {
    "tournamentId": 12065,
@@ -19707,8 +19707,8 @@
    "tournamentName": "WTA 125K Limoges, France Women Doubles",
    "categorySlug": "wta-125k",
    "categoryName": "WTA 125K",
-   "futureFixtures": 3,
-   "upcomingFixtures": 0,
+   "futureFixtures": 1,
+   "upcomingFixtures": 2,
    "liveFixtures": 0
   },
   {
@@ -24918,7 +24918,7 @@
    "categorySlug": "atp",
    "categoryName": "ATP",
    "futureFixtures": 0,
-   "upcomingFixtures": 4,
+   "upcomingFixtures": 0,
    "liveFixtures": 0
   },
   {
@@ -26475,6 +26475,16 @@
    "tournamentId": 15738,
    "tournamentSlug": "itf-france-f3-men",
    "tournamentName": "ITF France F3 Men",
+   "categorySlug": "itf-men",
+   "categoryName": "ITF Men",
+   "futureFixtures": 0,
+   "upcomingFixtures": 0,
+   "liveFixtures": 0
+  },
+  {
+   "tournamentId": 15740,
+   "tournamentSlug": "itf-spain-f2-men",
+   "tournamentName": "ITF Spain F2 Men",
    "categorySlug": "itf-men",
    "categoryName": "ITF Men",
    "futureFixtures": 0,
@@ -29672,6 +29682,16 @@
    "liveFixtures": 0
   },
   {
+   "tournamentId": 17538,
+   "tournamentSlug": "itf-belgium-05a-women",
+   "tournamentName": "ITF Belgium 05A, Women",
+   "categorySlug": "itf-women",
+   "categoryName": "ITF Women",
+   "futureFixtures": 0,
+   "upcomingFixtures": 0,
+   "liveFixtures": 0
+  },
+  {
    "tournamentId": 17544,
    "tournamentSlug": "itf-italy-23a-women",
    "tournamentName": "ITF Italy 23A, Women",
@@ -29715,6 +29735,16 @@
    "tournamentId": 17564,
    "tournamentSlug": "itf-serbia-04a-women",
    "tournamentName": "ITF Serbia 04A, Women",
+   "categorySlug": "itf-women",
+   "categoryName": "ITF Women",
+   "futureFixtures": 0,
+   "upcomingFixtures": 0,
+   "liveFixtures": 0
+  },
+  {
+   "tournamentId": 17570,
+   "tournamentSlug": "itf-switzerland-04a-women",
+   "tournamentName": "ITF Switzerland 04A, Women",
    "categorySlug": "itf-women",
    "categoryName": "ITF Women",
    "futureFixtures": 0,
@@ -30952,6 +30982,16 @@
    "liveFixtures": 0
   },
   {
+   "tournamentId": 18320,
+   "tournamentSlug": "itf-netherlands-06a-women",
+   "tournamentName": "ITF Netherlands 06A, Women",
+   "categorySlug": "itf-women",
+   "categoryName": "ITF Women",
+   "futureFixtures": 0,
+   "upcomingFixtures": 0,
+   "liveFixtures": 0
+  },
+  {
    "tournamentId": 18326,
    "tournamentSlug": "itf-poland-06a-women",
    "tournamentName": "ITF Poland 06A, Women",
@@ -31085,6 +31125,36 @@
    "tournamentId": 18374,
    "tournamentSlug": "itf-ukraine-f3-men",
    "tournamentName": "ITF Ukraine F3 Men",
+   "categorySlug": "itf-men",
+   "categoryName": "ITF Men",
+   "futureFixtures": 0,
+   "upcomingFixtures": 0,
+   "liveFixtures": 0
+  },
+  {
+   "tournamentId": 18376,
+   "tournamentSlug": "itf-china-f9-men",
+   "tournamentName": "ITF China F9 Men",
+   "categorySlug": "itf-men",
+   "categoryName": "ITF Men",
+   "futureFixtures": 0,
+   "upcomingFixtures": 0,
+   "liveFixtures": 0
+  },
+  {
+   "tournamentId": 18378,
+   "tournamentSlug": "itf-japan-f6-men",
+   "tournamentName": "ITF Japan F6 Men",
+   "categorySlug": "itf-men",
+   "categoryName": "ITF Men",
+   "futureFixtures": 0,
+   "upcomingFixtures": 0,
+   "liveFixtures": 0
+  },
+  {
+   "tournamentId": 18380,
+   "tournamentSlug": "itf-uzbekistan-f3-men",
+   "tournamentName": "ITF Uzbekistan F3 Men",
    "categorySlug": "itf-men",
    "categoryName": "ITF Men",
    "futureFixtures": 0,
@@ -37032,6 +37102,16 @@
    "liveFixtures": 0
   },
   {
+   "tournamentId": 22126,
+   "tournamentSlug": "itf-greece-03a-women",
+   "tournamentName": "ITF Greece 03A, Women",
+   "categorySlug": "itf-women",
+   "categoryName": "ITF Women",
+   "futureFixtures": 0,
+   "upcomingFixtures": 0,
+   "liveFixtures": 0
+  },
+  {
    "tournamentId": 22134,
    "tournamentSlug": "itf-chile-f3-men-singles",
    "tournamentName": "ITF Chile F3, Men Singles",
@@ -37082,6 +37162,16 @@
    "liveFixtures": 0
   },
   {
+   "tournamentId": 22156,
+   "tournamentSlug": "itf-turkey-f46-men",
+   "tournamentName": "ITF Turkey F46 Men",
+   "categorySlug": "itf-men",
+   "categoryName": "ITF Men",
+   "futureFixtures": 0,
+   "upcomingFixtures": 0,
+   "liveFixtures": 0
+  },
+  {
    "tournamentId": 22168,
    "tournamentSlug": "itf-ecuador-02a-women",
    "tournamentName": "ITF Ecuador 02A, Women",
@@ -37112,6 +37202,16 @@
    "liveFixtures": 0
   },
   {
+   "tournamentId": 22186,
+   "tournamentSlug": "itf-chile-02a-women",
+   "tournamentName": "ITF Chile 02A, Women",
+   "categorySlug": "itf-women",
+   "categoryName": "ITF Women",
+   "futureFixtures": 0,
+   "upcomingFixtures": 0,
+   "liveFixtures": 0
+  },
+  {
    "tournamentId": 22198,
    "tournamentSlug": "itf-czech-republic-10a-women",
    "tournamentName": "ITF Czech Republic 10A, Women",
@@ -37135,6 +37235,16 @@
    "tournamentId": 22210,
    "tournamentSlug": "itf-egypt-37a-women",
    "tournamentName": "ITF Egypt 37A, Women",
+   "categorySlug": "itf-women",
+   "categoryName": "ITF Women",
+   "futureFixtures": 0,
+   "upcomingFixtures": 0,
+   "liveFixtures": 0
+  },
+  {
+   "tournamentId": 22216,
+   "tournamentSlug": "itf-turkey-13a-women",
+   "tournamentName": "ITF Turkey 13A, Women",
    "categorySlug": "itf-women",
    "categoryName": "ITF Women",
    "futureFixtures": 0,
@@ -41575,6 +41685,26 @@
    "tournamentId": 25755,
    "tournamentSlug": "itf-men-tanger-morocco",
    "tournamentName": "ITF Men Tanger, Morocco",
+   "categorySlug": "itf-men",
+   "categoryName": "ITF Men",
+   "futureFixtures": 0,
+   "upcomingFixtures": 0,
+   "liveFixtures": 0
+  },
+  {
+   "tournamentId": 25757,
+   "tournamentSlug": "itf-men-tanger-morocco-men-singles",
+   "tournamentName": "ITF Men Tanger, Morocco Men Singles",
+   "categorySlug": "itf-men",
+   "categoryName": "ITF Men",
+   "futureFixtures": 0,
+   "upcomingFixtures": 0,
+   "liveFixtures": 0
+  },
+  {
+   "tournamentId": 25759,
+   "tournamentSlug": "itf-men-tanger-morocco-men-doubles",
+   "tournamentName": "ITF Men Tanger, Morocco Men Doubles",
    "categorySlug": "itf-men",
    "categoryName": "ITF Men",
    "futureFixtures": 0,
@@ -53647,7 +53777,7 @@
    "tournamentName": "ATP Challenger Nonthaburi 3, Thailand Men Singles",
    "categorySlug": "challenger",
    "categoryName": "Challenger",
-   "futureFixtures": 3,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -53658,7 +53788,7 @@
    "categorySlug": "challenger",
    "categoryName": "Challenger",
    "futureFixtures": 0,
-   "upcomingFixtures": 1,
+   "upcomingFixtures": 0,
    "liveFixtures": 0
   },
   {
@@ -58412,6 +58542,16 @@
    "liveFixtures": 0
   },
   {
+   "tournamentId": 42769,
+   "tournamentSlug": "wheelchairs-juniors-french-open-paris-france",
+   "tournamentName": "Wheelchairs Juniors French Open, Paris, France",
+   "categorySlug": "wheelchairs-juniors",
+   "categoryName": "Wheelchairs Juniors",
+   "futureFixtures": 0,
+   "upcomingFixtures": 0,
+   "liveFixtures": 0
+  },
+  {
    "tournamentId": 42771,
    "tournamentSlug": "wheelchairs-juniors-french-open-paris-france-boys-singles",
    "tournamentName": "Wheelchairs Juniors French Open, Paris, France Boys Singles",
@@ -58837,7 +58977,7 @@
    "tournamentName": "ATP Challenger Nonthaburi 4, Thailand Men Singles",
    "categorySlug": "challenger",
    "categoryName": "Challenger",
-   "futureFixtures": 15,
+   "futureFixtures": 3,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -58847,7 +58987,7 @@
    "tournamentName": "ATP Challenger Nonthaburi 4, Thailand Men Doubles",
    "categorySlug": "challenger",
    "categoryName": "Challenger",
-   "futureFixtures": 7,
+   "futureFixtures": 1,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -63057,7 +63197,7 @@
    "tournamentName": "UTR Olomouc W03",
    "categorySlug": "utr-women",
    "categoryName": "UTR Women",
-   "futureFixtures": 0,
+   "futureFixtures": 10,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -63937,7 +64077,7 @@
    "tournamentName": "UTR Loughborough M01",
    "categorySlug": "utr-men",
    "categoryName": "UTR Men",
-   "futureFixtures": 0,
+   "futureFixtures": 24,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -63997,7 +64137,7 @@
    "tournamentName": "UTR Loughborough W01",
    "categorySlug": "utr-women",
    "categoryName": "UTR Women",
-   "futureFixtures": 0,
+   "futureFixtures": 24,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -65408,8 +65548,8 @@
    "categorySlug": "utr-men",
    "categoryName": "UTR Men",
    "futureFixtures": 0,
-   "upcomingFixtures": 3,
-   "liveFixtures": 2
+   "upcomingFixtures": 0,
+   "liveFixtures": 0
   },
   {
    "tournamentId": 47399,
@@ -67507,8 +67647,8 @@
    "tournamentName": "UTR PTT Boca Raton Men 08",
    "categorySlug": "utr-men",
    "categoryName": "UTR Men",
-   "futureFixtures": 0,
-   "upcomingFixtures": 0,
+   "futureFixtures": 4,
+   "upcomingFixtures": 20,
    "liveFixtures": 0
   },
   {
@@ -68587,7 +68727,7 @@
    "tournamentName": "UTR PTT Hyogo Women 02",
    "categorySlug": "utr-women",
    "categoryName": "UTR Women",
-   "futureFixtures": 0,
+   "futureFixtures": 24,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -72997,8 +73137,8 @@
    "tournamentName": "ATP Challenger Copenhagen, Denmark Men Singles",
    "categorySlug": "challenger",
    "categoryName": "Challenger",
-   "futureFixtures": 3,
-   "upcomingFixtures": 4,
+   "futureFixtures": 0,
+   "upcomingFixtures": 0,
    "liveFixtures": 0
   },
   {
@@ -73007,8 +73147,8 @@
    "tournamentName": "ATP Challenger Copenhagen, Denmark Men Doubles",
    "categorySlug": "challenger",
    "categoryName": "Challenger",
-   "futureFixtures": 1,
-   "upcomingFixtures": 2,
+   "futureFixtures": 0,
+   "upcomingFixtures": 0,
    "liveFixtures": 0
   },
   {
@@ -73097,8 +73237,8 @@
    "tournamentName": "ATP Challenger La Paz, Bolivia Men Singles",
    "categorySlug": "challenger",
    "categoryName": "Challenger",
-   "futureFixtures": 3,
-   "upcomingFixtures": 4,
+   "futureFixtures": 0,
+   "upcomingFixtures": 0,
    "liveFixtures": 0
   },
   {
@@ -73107,8 +73247,8 @@
    "tournamentName": "ATP Challenger La Paz, Bolivia Men Doubles",
    "categorySlug": "challenger",
    "categoryName": "Challenger",
-   "futureFixtures": 1,
-   "upcomingFixtures": 2,
+   "futureFixtures": 0,
+   "upcomingFixtures": 0,
    "liveFixtures": 0
   },
   {
@@ -73127,9 +73267,9 @@
    "tournamentName": "ATP Challenger Monastir 3, Tunisia Men Singles",
    "categorySlug": "challenger",
    "categoryName": "Challenger",
-   "futureFixtures": 3,
-   "upcomingFixtures": 2,
-   "liveFixtures": 2
+   "futureFixtures": 0,
+   "upcomingFixtures": 0,
+   "liveFixtures": 0
   },
   {
    "tournamentId": 52920,
@@ -73137,8 +73277,8 @@
    "tournamentName": "ATP Challenger Monastir 3, Tunisia Men Doubles",
    "categorySlug": "challenger",
    "categoryName": "Challenger",
-   "futureFixtures": 1,
-   "upcomingFixtures": 2,
+   "futureFixtures": 0,
+   "upcomingFixtures": 0,
    "liveFixtures": 0
   },
   {
@@ -73667,8 +73807,8 @@
    "tournamentName": "ATP Challenger La Paz 2, Bolivia Men Singles",
    "categorySlug": "challenger",
    "categoryName": "Challenger",
-   "futureFixtures": 15,
-   "upcomingFixtures": 0,
+   "futureFixtures": 3,
+   "upcomingFixtures": 4,
    "liveFixtures": 0
   },
   {
@@ -73677,8 +73817,8 @@
    "tournamentName": "ATP Challenger La Paz 2, Bolivia Men Doubles",
    "categorySlug": "challenger",
    "categoryName": "Challenger",
-   "futureFixtures": 7,
-   "upcomingFixtures": 0,
+   "futureFixtures": 1,
+   "upcomingFixtures": 2,
    "liveFixtures": 0
   },
   {
@@ -73697,7 +73837,7 @@
    "tournamentName": "ATP Challenger Guanzate, Italy Men Singles",
    "categorySlug": "challenger",
    "categoryName": "Challenger",
-   "futureFixtures": 15,
+   "futureFixtures": 3,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -73707,7 +73847,7 @@
    "tournamentName": "ATP Challenger Guanzate, Italy Men Doubles",
    "categorySlug": "challenger",
    "categoryName": "Challenger",
-   "futureFixtures": 7,
+   "futureFixtures": 1,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -74177,9 +74317,9 @@
    "tournamentName": "ATP Challenger Trnava 2, Slovakia Men Singles",
    "categorySlug": "challenger",
    "categoryName": "Challenger",
-   "futureFixtures": 3,
-   "upcomingFixtures": 2,
-   "liveFixtures": 2
+   "futureFixtures": 0,
+   "upcomingFixtures": 0,
+   "liveFixtures": 0
   },
   {
    "tournamentId": 53982,
@@ -74187,8 +74327,8 @@
    "tournamentName": "ATP Challenger Trnava 2, Slovakia Men Doubles",
    "categorySlug": "challenger",
    "categoryName": "Challenger",
-   "futureFixtures": 1,
-   "upcomingFixtures": 2,
+   "futureFixtures": 0,
+   "upcomingFixtures": 0,
    "liveFixtures": 0
   },
   {
@@ -74597,8 +74737,8 @@
    "tournamentName": "UTR PTT Phan Thiet Men 04",
    "categorySlug": "utr-men",
    "categoryName": "UTR Men",
-   "futureFixtures": 3,
-   "upcomingFixtures": 7,
+   "futureFixtures": 0,
+   "upcomingFixtures": 0,
    "liveFixtures": 0
   },
   {
@@ -74618,8 +74758,8 @@
    "categorySlug": "utr-men",
    "categoryName": "UTR Men",
    "futureFixtures": 0,
-   "upcomingFixtures": 2,
-   "liveFixtures": 3
+   "upcomingFixtures": 0,
+   "liveFixtures": 0
   },
   {
    "tournamentId": 54300,
@@ -74628,8 +74768,8 @@
    "categorySlug": "utr-men",
    "categoryName": "UTR Men",
    "futureFixtures": 0,
-   "upcomingFixtures": 5,
-   "liveFixtures": 2
+   "upcomingFixtures": 0,
+   "liveFixtures": 0
   },
   {
    "tournamentId": 54302,
@@ -74637,8 +74777,8 @@
    "tournamentName": "UTR PTT Columbus Men 02",
    "categorySlug": "utr-men",
    "categoryName": "UTR Men",
-   "futureFixtures": 1,
-   "upcomingFixtures": 7,
+   "futureFixtures": 0,
+   "upcomingFixtures": 0,
    "liveFixtures": 0
   },
   {
@@ -74648,7 +74788,7 @@
    "categorySlug": "utr-men",
    "categoryName": "UTR Men",
    "futureFixtures": 0,
-   "upcomingFixtures": 8,
+   "upcomingFixtures": 0,
    "liveFixtures": 0
   },
   {
@@ -74658,7 +74798,7 @@
    "categorySlug": "utr-men",
    "categoryName": "UTR Men",
    "futureFixtures": 0,
-   "upcomingFixtures": 10,
+   "upcomingFixtures": 0,
    "liveFixtures": 0
   },
   {
@@ -74667,8 +74807,8 @@
    "tournamentName": "UTR PTT Phan Thiet Women 01",
    "categorySlug": "utr-women",
    "categoryName": "UTR Women",
-   "futureFixtures": 5,
-   "upcomingFixtures": 5,
+   "futureFixtures": 0,
+   "upcomingFixtures": 0,
    "liveFixtures": 0
   },
   {
@@ -74678,8 +74818,8 @@
    "categorySlug": "utr-women",
    "categoryName": "UTR Women",
    "futureFixtures": 0,
-   "upcomingFixtures": 5,
-   "liveFixtures": 1
+   "upcomingFixtures": 0,
+   "liveFixtures": 0
   },
   {
    "tournamentId": 54312,
@@ -74687,8 +74827,8 @@
    "tournamentName": "UTR PTT Columbus Women 02",
    "categorySlug": "utr-women",
    "categoryName": "UTR Women",
-   "futureFixtures": 1,
-   "upcomingFixtures": 7,
+   "futureFixtures": 0,
+   "upcomingFixtures": 0,
    "liveFixtures": 0
   },
   {
@@ -74698,7 +74838,7 @@
    "categorySlug": "utr-women",
    "categoryName": "UTR Women",
    "futureFixtures": 0,
-   "upcomingFixtures": 8,
+   "upcomingFixtures": 0,
    "liveFixtures": 0
   },
   {
@@ -74708,7 +74848,7 @@
    "categorySlug": "utr-women",
    "categoryName": "UTR Women",
    "futureFixtures": 0,
-   "upcomingFixtures": 8,
+   "upcomingFixtures": 0,
    "liveFixtures": 0
   },
   {
@@ -74717,7 +74857,7 @@
    "tournamentName": "UTR PTT Trnava Men 06",
    "categorySlug": "utr-men",
    "categoryName": "UTR Men",
-   "futureFixtures": 0,
+   "futureFixtures": 6,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -74728,7 +74868,7 @@
    "categorySlug": "utr-men",
    "categoryName": "UTR Men",
    "futureFixtures": 0,
-   "upcomingFixtures": 0,
+   "upcomingFixtures": 8,
    "liveFixtures": 0
   },
   {
@@ -74737,8 +74877,8 @@
    "tournamentName": "UTR PTT Phan Thiet Men 05",
    "categorySlug": "utr-men",
    "categoryName": "UTR Men",
-   "futureFixtures": 0,
-   "upcomingFixtures": 0,
+   "futureFixtures": 7,
+   "upcomingFixtures": 3,
    "liveFixtures": 0
   },
   {
@@ -74747,8 +74887,8 @@
    "tournamentName": "UTR PTT Carvoeiro Men 11",
    "categorySlug": "utr-men",
    "categoryName": "UTR Men",
-   "futureFixtures": 0,
-   "upcomingFixtures": 0,
+   "futureFixtures": 8,
+   "upcomingFixtures": 8,
    "liveFixtures": 0
   },
   {
@@ -74758,7 +74898,7 @@
    "categorySlug": "utr-men",
    "categoryName": "UTR Men",
    "futureFixtures": 0,
-   "upcomingFixtures": 0,
+   "upcomingFixtures": 8,
    "liveFixtures": 0
   },
   {
@@ -74768,7 +74908,7 @@
    "categorySlug": "utr-men",
    "categoryName": "UTR Men",
    "futureFixtures": 0,
-   "upcomingFixtures": 0,
+   "upcomingFixtures": 8,
    "liveFixtures": 0
   },
   {
@@ -74787,8 +74927,8 @@
    "tournamentName": "UTR PTT Phan Thiet Women 02",
    "categorySlug": "utr-women",
    "categoryName": "UTR Women",
-   "futureFixtures": 0,
-   "upcomingFixtures": 0,
+   "futureFixtures": 8,
+   "upcomingFixtures": 3,
    "liveFixtures": 0
   },
   {
@@ -74797,9 +74937,9 @@
    "tournamentName": "UTR PTT Carvoeiro Women 11",
    "categorySlug": "utr-women",
    "categoryName": "UTR Women",
-   "futureFixtures": 0,
-   "upcomingFixtures": 0,
-   "liveFixtures": 0
+   "futureFixtures": 8,
+   "upcomingFixtures": 3,
+   "liveFixtures": 2
   },
   {
    "tournamentId": 54362,
@@ -74807,8 +74947,8 @@
    "tournamentName": "UTR PTT Nashville Women 02",
    "categorySlug": "utr-women",
    "categoryName": "UTR Women",
-   "futureFixtures": 0,
-   "upcomingFixtures": 0,
+   "futureFixtures": 2,
+   "upcomingFixtures": 8,
    "liveFixtures": 0
   },
   {
@@ -74818,7 +74958,7 @@
    "categorySlug": "utr-women",
    "categoryName": "UTR Women",
    "futureFixtures": 0,
-   "upcomingFixtures": 0,
+   "upcomingFixtures": 8,
    "liveFixtures": 0
   },
   {
@@ -74827,7 +74967,7 @@
    "tournamentName": "SRL Fall Invitational Kawasaki, JPN",
    "categorySlug": "simulated-reality",
    "categoryName": "Simulated Reality",
-   "futureFixtures": 1,
+   "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -74837,8 +74977,8 @@
    "tournamentName": "SRL Fall Invitational Timisoara, ROM, Women",
    "categorySlug": "simulated-reality-women",
    "categoryName": "Simulated Reality Women",
-   "futureFixtures": 1,
-   "upcomingFixtures": 2,
+   "futureFixtures": 0,
+   "upcomingFixtures": 0,
    "liveFixtures": 0
   },
   {
@@ -74877,7 +75017,7 @@
    "tournamentName": "2026 SRL Fall Invitational Burgas, BUL",
    "categorySlug": "simulated-reality",
    "categoryName": "Simulated Reality",
-   "futureFixtures": 31,
+   "futureFixtures": 1,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -74887,7 +75027,7 @@
    "tournamentName": "SRL Fall Invitational Kyoto, JPN, Women",
    "categorySlug": "simulated-reality-women",
    "categoryName": "Simulated Reality Women",
-   "futureFixtures": 31,
+   "futureFixtures": 1,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -74897,7 +75037,7 @@
    "tournamentName": "UTR PTT Hyogo Men 03",
    "categorySlug": "utr-men",
    "categoryName": "UTR Men",
-   "futureFixtures": 0,
+   "futureFixtures": 24,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -74967,7 +75107,7 @@
    "tournamentName": "SRL Winter Invitational Lima, PER",
    "categorySlug": "simulated-reality",
    "categoryName": "Simulated Reality",
-   "futureFixtures": 0,
+   "futureFixtures": 31,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -74977,6 +75117,16 @@
    "tournamentName": "SRL Winter Invitational Izmir, TUR, Women",
    "categorySlug": "simulated-reality-women",
    "categoryName": "Simulated Reality Women",
+   "futureFixtures": 31,
+   "upcomingFixtures": 0,
+   "liveFixtures": 0
+  },
+  {
+   "tournamentId": 54484,
+   "tournamentSlug": "the-six-women",
+   "tournamentName": "The Six, Women",
+   "categorySlug": "exhibition",
+   "categoryName": "Exhibition",
    "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
@@ -75897,8 +76047,8 @@
    "tournamentName": "Hua Hin",
    "categorySlug": "itf-women",
    "categoryName": "ITF Women",
-   "futureFixtures": 0,
-   "upcomingFixtures": 2,
+   "futureFixtures": 2,
+   "upcomingFixtures": 0,
    "liveFixtures": 0
   },
   {
@@ -76178,7 +76328,7 @@
    "categorySlug": "itf-women",
    "categoryName": "ITF Women",
    "futureFixtures": 2,
-   "upcomingFixtures": 1,
+   "upcomingFixtures": 0,
    "liveFixtures": 0
   },
   {
@@ -76277,8 +76427,8 @@
    "tournamentName": "Monastir",
    "categorySlug": "itf-women",
    "categoryName": "ITF Women",
-   "futureFixtures": 0,
-   "upcomingFixtures": 3,
+   "futureFixtures": 2,
+   "upcomingFixtures": 0,
    "liveFixtures": 0
   },
   {
@@ -77127,7 +77277,7 @@
    "tournamentName": "Monastir",
    "categorySlug": "itf-men",
    "categoryName": "ITF Men",
-   "futureFixtures": 0,
+   "futureFixtures": 2,
    "upcomingFixtures": 0,
    "liveFixtures": 0
   },
@@ -79317,8 +79467,8 @@
    "tournamentName": "Lima",
    "categorySlug": "itf-women",
    "categoryName": "ITF Women",
-   "futureFixtures": 4,
-   "upcomingFixtures": 0,
+   "futureFixtures": 0,
+   "upcomingFixtures": 4,
    "liveFixtures": 0
   },
   {
@@ -79347,8 +79497,8 @@
    "tournamentName": "Lima",
    "categorySlug": "itf-men",
    "categoryName": "ITF Men",
-   "futureFixtures": 3,
-   "upcomingFixtures": 1,
+   "futureFixtures": 0,
+   "upcomingFixtures": 3,
    "liveFixtures": 0
   },
   {
@@ -79978,7 +80128,7 @@
    "categorySlug": "itf-men",
    "categoryName": "ITF Men",
    "futureFixtures": 0,
-   "upcomingFixtures": 4,
+   "upcomingFixtures": 3,
    "liveFixtures": 0
   },
   {
@@ -80498,7 +80648,7 @@
    "categorySlug": "itf-men",
    "categoryName": "ITF Men",
    "futureFixtures": 0,
-   "upcomingFixtures": 4,
+   "upcomingFixtures": 0,
    "liveFixtures": 0
   },
   {
@@ -81798,7 +81948,7 @@
    "categorySlug": "itf-women",
    "categoryName": "ITF Women",
    "futureFixtures": 0,
-   "upcomingFixtures": 0,
+   "upcomingFixtures": 2,
    "liveFixtures": 0
   },
   {
@@ -81808,7 +81958,7 @@
    "categorySlug": "itf-men",
    "categoryName": "ITF Men",
    "futureFixtures": 0,
-   "upcomingFixtures": 0,
+   "upcomingFixtures": 2,
    "liveFixtures": 0
   },
   {
@@ -82718,8 +82868,8 @@
    "categorySlug": "itf-women",
    "categoryName": "ITF Women",
    "futureFixtures": 0,
-   "upcomingFixtures": 4,
-   "liveFixtures": 0
+   "upcomingFixtures": 0,
+   "liveFixtures": 2
   },
   {
    "tournamentId": 904045,
@@ -83658,7 +83808,7 @@
    "categorySlug": "itf-women",
    "categoryName": "ITF Women",
    "futureFixtures": 0,
-   "upcomingFixtures": 4,
+   "upcomingFixtures": 6,
    "liveFixtures": 0
   },
   {
@@ -84718,7 +84868,7 @@
    "categorySlug": "itf-men",
    "categoryName": "ITF Men",
    "futureFixtures": 0,
-   "upcomingFixtures": 4,
+   "upcomingFixtures": 3,
    "liveFixtures": 0
   },
   {
@@ -84769,7 +84919,7 @@
    "categoryName": "ITF Women",
    "futureFixtures": 0,
    "upcomingFixtures": 0,
-   "liveFixtures": 2
+   "liveFixtures": 0
   },
   {
    "tournamentId": 904269,
@@ -85257,8 +85407,8 @@
    "tournamentName": "Monastir 2",
    "categorySlug": "itf-men",
    "categoryName": "ITF Men",
-   "futureFixtures": 0,
-   "upcomingFixtures": 2,
+   "futureFixtures": 1,
+   "upcomingFixtures": 0,
    "liveFixtures": 0
   },
   {
@@ -86148,7 +86298,7 @@
    "categorySlug": "itf-women",
    "categoryName": "ITF Women",
    "futureFixtures": 0,
-   "upcomingFixtures": 2,
+   "upcomingFixtures": 0,
    "liveFixtures": 0
   },
   {
@@ -86208,7 +86358,7 @@
    "categorySlug": "itf-women",
    "categoryName": "ITF Women",
    "futureFixtures": 0,
-   "upcomingFixtures": 5,
+   "upcomingFixtures": 0,
    "liveFixtures": 0
   },
   {
@@ -86588,8 +86738,8 @@
    "categorySlug": "itf-men",
    "categoryName": "ITF Men",
    "futureFixtures": 0,
-   "upcomingFixtures": 3,
-   "liveFixtures": 1
+   "upcomingFixtures": 0,
+   "liveFixtures": 0
   },
   {
    "tournamentId": 904960,
