@@ -1342,40 +1342,6 @@
    "at": "2026-11-02T22:42:28Z"
   }
  },
- "op:id1000003472036286": {
-  "id": "op:id1000003472036286",
-  "sport": "ligue1",
-  "kind": "soccer",
-  "home": "Paris Saint-Germain",
-  "away": "ESTAC Troyes",
-  "start": "2026-11-07T19:45:00Z",
-  "ids": {
-   "oddspapi": "id1000003472036286",
-   "oddspapi_p1": "1644",
-   "oddspapi_p2": "1652",
-   "oddspapi_tournament": 34,
-   "oddspapi_sport_id": 10
-  },
-  "status": "scheduled",
-  "names_resolved": true
- },
- "op:id1000000872478702": {
-  "id": "op:id1000000872478702",
-  "sport": "laliga",
-  "kind": "soccer",
-  "home": "Valencia CF",
-  "away": "Real Madrid",
-  "start": "2026-11-07T20:00:00Z",
-  "ids": {
-   "oddspapi": "id1000000872478702",
-   "oddspapi_p1": "2828",
-   "oddspapi_p2": "2829",
-   "oddspapi_tournament": 8,
-   "oddspapi_sport_id": 10
-  },
-  "status": "scheduled",
-  "names_resolved": true
- },
  "op:id1000000872478690": {
   "id": "op:id1000000872478690",
   "sport": "laliga",
@@ -2715,23 +2681,6 @@
    "espn_id": "401909906",
    "at": "2026-11-02T05:00:29Z"
   }
- },
- "op:id1000002371945400": {
-  "id": "op:id1000002371945400",
-  "sport": "serie_a",
-  "kind": "soccer",
-  "home": "AS Roma",
-  "away": "Sassuolo Calcio",
-  "start": "2026-11-07T19:45:00Z",
-  "ids": {
-   "oddspapi": "id1000002371945400",
-   "oddspapi_p1": "2702",
-   "oddspapi_p2": "2793",
-   "oddspapi_tournament": 23,
-   "oddspapi_sport_id": 10
-  },
-  "status": "scheduled",
-  "names_resolved": true
  },
  "op:id1000002371945396": {
   "id": "op:id1000002371945396",
@@ -13694,8 +13643,36 @@
    "oddspapi_tournament": 138,
    "oddspapi_sport_id": 11
   },
-  "status": "scheduled",
-  "names_resolved": true
+  "status": "finished",
+  "names_resolved": true,
+  "closing": {
+   "pinnacle": {
+    "home": 2.64,
+    "away": 1.515,
+    "ts": "2026-12-22T19:29:47Z",
+    "open": {
+     "home": 2.65,
+     "away": 1.512
+    }
+   },
+   "winamax": {
+    "home": 2.5,
+    "away": 1.48,
+    "ts": "2026-12-22T19:29:32Z",
+    "open": {
+     "home": 2.3,
+     "away": 1.41
+    }
+   }
+  },
+  "closing_source": "oddspapi_history",
+  "closing_fetched": "2026-12-23T00:22:55Z",
+  "result": {
+   "winner": "home",
+   "status": "settled",
+   "source": "oddspapi",
+   "at": "2026-12-23T00:22:58Z"
+  }
  },
  "op:id1500023472910020": {
   "id": "op:id1500023472910020",
@@ -14079,7 +14056,7 @@
    "oddspapi_tournament": 156,
    "oddspapi_sport_id": 11
   },
-  "status": "scheduled",
+  "status": "finished",
   "names_resolved": true,
   "closing": {
    "winamax": {
@@ -14094,7 +14071,13 @@
    }
   },
   "closing_source": "snapshot",
-  "closing_fetched": "2026-12-22T19:11:58Z"
+  "closing_fetched": "2026-12-22T19:11:58Z",
+  "result": {
+   "winner": "home",
+   "status": "settled",
+   "source": "oddspapi",
+   "at": "2026-12-23T00:22:56Z"
+  }
  },
  "op:id1100013873263308": {
   "id": "op:id1100013873263308",
