@@ -15343,5 +15343,107 @@
   },
   "status": "scheduled",
   "names_resolved": true
+ },
+ "op:id1100015674295898": {
+  "id": "op:id1100015674295898",
+  "sport": "lnb",
+  "kind": "basketball",
+  "home": "Roanne Chorale",
+  "away": "Elan Chalon",
+  "start": "2026-12-26T17:30:00Z",
+  "ids": {
+   "oddspapi": "id1100015674295898",
+   "oddspapi_p1": "5631",
+   "oddspapi_p2": "3538",
+   "oddspapi_tournament": 156,
+   "oddspapi_sport_id": 11
+  },
+  "status": "scheduled",
+  "names_resolved": true
+ },
+ "op:id1100015674295902": {
+  "id": "op:id1100015674295902",
+  "sport": "lnb",
+  "kind": "basketball",
+  "home": "ASVEL Lyon-Villeurbanne",
+  "away": "JDA Dijon Basket",
+  "start": "2026-12-26T19:30:00Z",
+  "ids": {
+   "oddspapi": "id1100015674295902",
+   "oddspapi_p1": "3536",
+   "oddspapi_p2": "5627",
+   "oddspapi_tournament": 156,
+   "oddspapi_sport_id": 11
+  },
+  "status": "scheduled",
+  "names_resolved": true
+ },
+ "op:id1100015674295888": {
+  "id": "op:id1100015674295888",
+  "sport": "lnb",
+  "kind": "basketball",
+  "home": "Boulazac Basket Dordogne",
+  "away": "Nanterre 92",
+  "start": "2026-12-27T15:00:00Z",
+  "ids": {
+   "oddspapi": "id1100015674295888",
+   "oddspapi_p1": "75779",
+   "oddspapi_p2": "53125",
+   "oddspapi_tournament": 156,
+   "oddspapi_sport_id": 11
+  },
+  "status": "scheduled",
+  "names_resolved": true
+ },
+ "op:id1100015674295892": {
+  "id": "op:id1100015674295892",
+  "sport": "lnb",
+  "kind": "basketball",
+  "home": "BCM Gravelines Dunkerque",
+  "away": "Elan Bearnais Pau-Lacq-Orthez",
+  "start": "2026-12-27T15:00:00Z",
+  "ids": {
+   "oddspapi": "id1100015674295892",
+   "oddspapi_p1": "3532",
+   "oddspapi_p2": "3533",
+   "oddspapi_tournament": 156,
+   "oddspapi_sport_id": 11
+  },
+  "status": "scheduled",
+  "names_resolved": true
+ },
+ "op:id1100015674295890": {
+  "id": "op:id1100015674295890",
+  "sport": "lnb",
+  "kind": "basketball",
+  "home": "JL Bourg Basket",
+  "away": "Limoges CSP",
+  "start": "2026-12-27T15:30:00Z",
+  "ids": {
+   "oddspapi": "id1100015674295890",
+   "oddspapi_p1": "5628",
+   "oddspapi_p2": "44238",
+   "oddspapi_tournament": 156,
+   "oddspapi_sport_id": 11
+  },
+  "status": "scheduled",
+  "names_resolved": true
+ },
+ "op:id1100015674295894": {
+  "id": "op:id1100015674295894",
+  "sport": "lnb",
+  "kind": "basketball",
+  "home": "Le Mans Sarthe Basket",
+  "away": "Cholet Basket",
+  "start": "2026-12-27T17:30:00Z",
+  "ids": {
+   "oddspapi": "id1100015674295894",
+   "oddspapi_p1": "3537",
+   "oddspapi_p2": "3539",
+   "oddspapi_tournament": 156,
+   "oddspapi_sport_id": 11
+  },
+  "status": "scheduled",
+  "names_resolved": true
  }
 }

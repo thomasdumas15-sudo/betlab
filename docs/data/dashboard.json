@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T17:40:20Z",
+ "generated_at": "2026-12-24T22:45:59Z",
  "bankroll_start": 1000.0,
  "bet_bookmaker": "Winamax",
  "reference_bookmaker": "Pinnacle",
@@ -1069,18 +1069,18 @@
   "laliga": 20,
   "bundesliga": 18,
   "nfl": 32,
-  "lnb": 2,
+  "lnb": 8,
   "nhl": 11
  },
- "events_tracked": 649,
+ "events_tracked": 655,
  "bets_total": 181,
  "budget": {
   "oddspapi": {
    "quota": 250,
-   "used": 95,
-   "remaining": 155,
-   "used_today": 7,
-   "daily_allowance": 16.2,
+   "used": 97,
+   "remaining": 153,
+   "used_today": 9,
+   "daily_allowance": 16.0,
    "reserve": 25,
    "denied": 1
   },
@@ -1095,7 +1095,7 @@
   }
  },
  "slots_done": {
-  "basketball:soir": "2026-12-23",
+  "basketball:soir": "2026-12-24",
   "basketball:matin": "2026-12-24",
   "football:midi": "2026-12-24",
   "us:soir": "2026-12-24",
@@ -1217,19 +1217,19 @@
    }
   ]
  },
- "last_run": "2026-12-24T17:40:20Z",
+ "last_run": "2026-12-24T22:45:59Z",
  "run": {
   "collect": {
    "slots": [
     {
-     "slot": "us:soir",
-     "events": 43,
-     "rows": 383,
+     "slot": "basketball:soir",
+     "events": 13,
+     "rows": 226,
      "ok": true
     }
    ],
-   "events": 43,
-   "rows": 383
+   "events": 13,
+   "rows": 226
   },
   "closing": 0,
   "settled": 0,

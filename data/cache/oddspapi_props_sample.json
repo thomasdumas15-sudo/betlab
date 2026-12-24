@@ -1,43 +1,43 @@
 {
- "fetched_at": "2026-12-24T10:07:36Z",
+ "fetched_at": "2026-12-24T22:45:59Z",
  "data": {
-  "winamax": {
-   "marketId": "111776",
+  "pinnacle": {
+   "marketId": "111770",
    "raw": {
-    "bookmakerMarketId": "772941459",
+    "bookmakerMarketId": "1641438276/6756813174/1642574237",
     "marketActive": true,
     "outcomes": {
-     "111777": {
+     "111770": {
       "players": {
-       "1596754": {
+       "608072": {
         "active": true,
         "betslip": null,
-        "bookmakerOutcomeId": "2388273125",
+        "bookmakerOutcomeId": "1642574238",
         "bookmakerChangedAt": null,
-        "changedAt": "2026-12-24T08:06:14.442Z",
-        "limit": null,
-        "playerName": "Queta, Neemias",
-        "price": 1.68,
-        "priceAmerican": "-147",
-        "priceFractional": "17/25",
+        "changedAt": "2026-12-24T21:53:21.373Z",
+        "limit": 262.0,
+        "playerName": "George, Paul",
+        "price": 1.714,
+        "priceAmerican": "-140",
+        "priceFractional": "5/7",
         "mainLine": false,
         "exchangeMeta": null
        }
       }
      },
-     "111776": {
+     "111771": {
       "players": {
-       "1596754": {
+       "608072": {
         "active": true,
         "betslip": null,
-        "bookmakerOutcomeId": "2388273124",
+        "bookmakerOutcomeId": "1642574239",
         "bookmakerChangedAt": null,
-        "changedAt": "2026-12-24T08:06:14.442Z",
-        "limit": null,
-        "playerName": "Queta, Neemias",
-        "price": 1.78,
-        "priceAmerican": "-128",
-        "priceFractional": "39/50",
+        "changedAt": "2026-12-24T21:53:21.373Z",
+        "limit": 187.0,
+        "playerName": "George, Paul",
+        "price": 2.06,
+        "priceAmerican": "106",
+        "priceFractional": "53/50",
         "mainLine": false,
         "exchangeMeta": null
        }
@@ -46,18 +46,78 @@
     }
    },
    "parsed": {
-    "ts": "2026-12-24T10:07:34Z",
+    "ts": "2026-12-24T22:45:57Z",
+    "event_id": "op:id1100013273682658",
+    "provider": "oddspapi",
+    "book": "pinnacle",
+    "market": "prop:rebounds:608072:4.5",
+    "line": 4.5,
+    "prices": {
+     "over": 1.714,
+     "under": 2.06
+    },
+    "player": "Paul George",
+    "player_id": "608072",
+    "stat": "rebounds"
+   }
+  },
+  "winamax": {
+   "marketId": "111786",
+   "raw": {
+    "bookmakerMarketId": "772947710",
+    "marketActive": true,
+    "outcomes": {
+     "111786": {
+      "players": {
+       "607336": {
+        "active": true,
+        "betslip": null,
+        "bookmakerOutcomeId": "2388287601",
+        "bookmakerChangedAt": null,
+        "changedAt": "2026-12-24T18:27:39.161Z",
+        "limit": null,
+        "playerName": "Antetokounmpo, Giannis",
+        "price": 1.82,
+        "priceAmerican": "-122",
+        "priceFractional": "41/50",
+        "mainLine": false,
+        "exchangeMeta": null
+       }
+      }
+     },
+     "111787": {
+      "players": {
+       "607336": {
+        "active": true,
+        "betslip": null,
+        "bookmakerOutcomeId": "2388287602",
+        "bookmakerChangedAt": null,
+        "changedAt": "2026-12-24T18:27:39.161Z",
+        "limit": null,
+        "playerName": "Antetokounmpo, Giannis",
+        "price": 1.64,
+        "priceAmerican": "-156",
+        "priceFractional": "16/25",
+        "mainLine": false,
+        "exchangeMeta": null
+       }
+      }
+     }
+    }
+   },
+   "parsed": {
+    "ts": "2026-12-24T22:45:57Z",
     "event_id": "op:id1100013273682658",
     "provider": "oddspapi",
     "book": "winamax",
-    "market": "prop:rebounds:1596754:7.5",
-    "line": 7.5,
+    "market": "prop:rebounds:607336:12.5",
+    "line": 12.5,
     "prices": {
-     "under": 1.68,
-     "over": 1.78
+     "over": 1.82,
+     "under": 1.64
     },
-    "player": "Neemias Queta",
-    "player_id": "1596754",
+    "player": "Giannis Antetokounmpo",
+    "player_id": "607336",
     "stat": "rebounds"
    }
   }
