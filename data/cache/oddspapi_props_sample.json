@@ -1,187 +1,43 @@
 {
- "fetched_at": "2026-12-23T21:14:56Z",
+ "fetched_at": "2026-12-24T10:07:36Z",
  "data": {
-  "pinnacle": {
-   "marketId": "111900",
-   "raw": {
-    "bookmakerMarketId": "1642318201/6756275202/1642562650",
-    "marketActive": true,
-    "outcomes": {
-     "111901": {
-      "players": {
-       "2299167": {
-        "active": true,
-        "betslip": null,
-        "bookmakerOutcomeId": "1642562625",
-        "bookmakerChangedAt": null,
-        "changedAt": "2026-12-23T18:32:56.349Z",
-        "limit": 221.0,
-        "playerName": "Daniels, Dyson",
-        "price": 1.847,
-        "priceAmerican": "-118",
-        "priceFractional": "72/85",
-        "mainLine": false,
-        "exchangeMeta": null
-       },
-       "3078836": {
-        "active": true,
-        "betslip": null,
-        "bookmakerOutcomeId": "1642562652",
-        "bookmakerChangedAt": null,
-        "changedAt": "2026-12-23T20:15:20.329Z",
-        "limit": 238.0,
-        "playerName": "Flemings, Kingston",
-        "price": 1.787,
-        "priceAmerican": "-127",
-        "priceFractional": "48/61",
-        "mainLine": false,
-        "exchangeMeta": null
-       }
-      }
-     },
-     "111900": {
-      "players": {
-       "3078836": {
-        "active": true,
-        "betslip": null,
-        "bookmakerOutcomeId": "1642562651",
-        "bookmakerChangedAt": null,
-        "changedAt": "2026-12-23T20:15:20.329Z",
-        "limit": 195.0,
-        "playerName": "Flemings, Kingston",
-        "price": 1.961,
-        "priceAmerican": "-104",
-        "priceFractional": "74/77",
-        "mainLine": false,
-        "exchangeMeta": null
-       },
-       "2299167": {
-        "active": true,
-        "betslip": null,
-        "bookmakerOutcomeId": "1642562624",
-        "bookmakerChangedAt": null,
-        "changedAt": "2026-12-23T18:32:56.349Z",
-        "limit": 210.0,
-        "playerName": "Daniels, Dyson",
-        "price": 1.892,
-        "priceAmerican": "-112",
-        "priceFractional": "33/37",
-        "mainLine": false,
-        "exchangeMeta": null
-       }
-      }
-     }
-    }
-   },
-   "parsed": {
-    "ts": "2026-12-23T21:14:54Z",
-    "event_id": "op:id1100013273720028",
-    "provider": "oddspapi",
-    "book": "pinnacle",
-    "market": "prop:assists:2299167:6.5",
-    "line": 6.5,
-    "prices": {
-     "under": 1.847,
-     "over": 1.892
-    },
-    "player": "Dyson Daniels",
-    "player_id": "2299167",
-    "stat": "assists"
-   }
-  },
   "winamax": {
-   "marketId": "111778",
+   "marketId": "111776",
    "raw": {
-    "bookmakerMarketId": "772279998",
+    "bookmakerMarketId": "772941459",
     "marketActive": true,
     "outcomes": {
-     "111778": {
+     "111777": {
       "players": {
-       "2299167": {
+       "1596754": {
         "active": true,
         "betslip": null,
-        "bookmakerOutcomeId": "2386539874",
+        "bookmakerOutcomeId": "2388273125",
         "bookmakerChangedAt": null,
-        "changedAt": "2026-12-23T19:56:25.081Z",
+        "changedAt": "2026-12-24T08:06:14.442Z",
         "limit": null,
-        "playerName": "Daniels, Dyson",
-        "price": 1.58,
-        "priceAmerican": "-172",
-        "priceFractional": "29/50",
-        "mainLine": false,
-        "exchangeMeta": null
-       },
-       "2631631": {
-        "active": true,
-        "betslip": null,
-        "bookmakerOutcomeId": "2386542028",
-        "bookmakerChangedAt": null,
-        "changedAt": "2026-12-23T19:22:46.956Z",
-        "limit": null,
-        "playerName": "Thompson, Ausar",
-        "price": 1.82,
-        "priceAmerican": "-122",
-        "priceFractional": "41/50",
-        "mainLine": false,
-        "exchangeMeta": null
-       },
-       "1880108": {
-        "active": true,
-        "betslip": null,
-        "bookmakerOutcomeId": "2386541238",
-        "bookmakerChangedAt": null,
-        "changedAt": "2026-12-23T07:31:41.137Z",
-        "limit": null,
-        "playerName": "Okongwu, Onyeka",
-        "price": 1.7,
-        "priceAmerican": "-143",
-        "priceFractional": "7/10",
+        "playerName": "Queta, Neemias",
+        "price": 1.68,
+        "priceAmerican": "-147",
+        "priceFractional": "17/25",
         "mainLine": false,
         "exchangeMeta": null
        }
       }
      },
-     "111779": {
+     "111776": {
       "players": {
-       "2299167": {
+       "1596754": {
         "active": true,
         "betslip": null,
-        "bookmakerOutcomeId": "2386539875",
+        "bookmakerOutcomeId": "2388273124",
         "bookmakerChangedAt": null,
-        "changedAt": "2026-12-23T19:56:25.081Z",
+        "changedAt": "2026-12-24T08:06:14.442Z",
         "limit": null,
-        "playerName": "Daniels, Dyson",
-        "price": 1.9,
-        "priceAmerican": "-111",
-        "priceFractional": "9/10",
-        "mainLine": false,
-        "exchangeMeta": null
-       },
-       "1880108": {
-        "active": true,
-        "betslip": null,
-        "bookmakerOutcomeId": "2386541239",
-        "bookmakerChangedAt": null,
-        "changedAt": "2026-12-23T07:31:41.137Z",
-        "limit": null,
-        "playerName": "Okongwu, Onyeka",
-        "price": 1.74,
-        "priceAmerican": "-135",
-        "priceFractional": "37/50",
-        "mainLine": false,
-        "exchangeMeta": null
-       },
-       "2631631": {
-        "active": true,
-        "betslip": null,
-        "bookmakerOutcomeId": "2386542029",
-        "bookmakerChangedAt": null,
-        "changedAt": "2026-12-23T19:22:46.956Z",
-        "limit": null,
-        "playerName": "Thompson, Ausar",
-        "price": 1.64,
-        "priceAmerican": "-156",
-        "priceFractional": "16/25",
+        "playerName": "Queta, Neemias",
+        "price": 1.78,
+        "priceAmerican": "-128",
+        "priceFractional": "39/50",
         "mainLine": false,
         "exchangeMeta": null
        }
@@ -190,18 +46,18 @@
     }
    },
    "parsed": {
-    "ts": "2026-12-23T21:14:54Z",
-    "event_id": "op:id1100013273720028",
+    "ts": "2026-12-24T10:07:34Z",
+    "event_id": "op:id1100013273682658",
     "provider": "oddspapi",
     "book": "winamax",
-    "market": "prop:rebounds:2299167:8.5",
-    "line": 8.5,
+    "market": "prop:rebounds:1596754:7.5",
+    "line": 7.5,
     "prices": {
-     "over": 1.58,
-     "under": 1.9
+     "under": 1.68,
+     "over": 1.78
     },
-    "player": "Dyson Daniels",
-    "player_id": "2299167",
+    "player": "Neemias Queta",
+    "player_id": "1596754",
     "stat": "rebounds"
    }
   }
