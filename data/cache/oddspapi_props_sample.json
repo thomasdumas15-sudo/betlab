@@ -1,43 +1,99 @@
 {
- "fetched_at": "2026-12-25T10:16:35Z",
+ "fetched_at": "2026-12-25T22:45:27Z",
  "data": {
   "pinnacle": {
-   "marketId": "111694",
+   "marketId": "111702",
    "raw": {
-    "bookmakerMarketId": "1641438276/6756905362/1642574093",
+    "bookmakerMarketId": "1641448417/6757233793/1642574315",
     "marketActive": true,
     "outcomes": {
-     "111695": {
+     "111702": {
       "players": {
-       "1296164": {
+       "1837406": {
+        "active": false,
+        "betslip": null,
+        "bookmakerOutcomeId": "1642574304",
+        "bookmakerChangedAt": null,
+        "changedAt": "2026-12-24T22:00:06.038Z",
+        "limit": 213.0,
+        "playerName": "McDaniels, Jaden",
+        "price": 1.877,
+        "priceAmerican": "-114",
+        "priceFractional": "57/65",
+        "mainLine": false,
+        "exchangeMeta": null
+       },
+       "2651647": {
         "active": true,
         "betslip": null,
-        "bookmakerOutcomeId": "1642574095",
+        "bookmakerOutcomeId": "1642574316",
         "bookmakerChangedAt": null,
-        "changedAt": "2026-12-25T07:31:53.945Z",
-        "limit": 230.0,
-        "playerName": "Mitchell, Davion",
-        "price": 1.813,
-        "priceAmerican": "-123",
-        "priceFractional": "74/91",
+        "changedAt": "2026-12-25T20:40:50.079Z",
+        "limit": 375.0,
+        "playerName": "McCain, Jared",
+        "price": 2.15,
+        "priceAmerican": "115",
+        "priceFractional": "23/20",
+        "mainLine": false,
+        "exchangeMeta": null
+       },
+       "2195914": {
+        "active": false,
+        "betslip": null,
+        "bookmakerOutcomeId": "1642574322",
+        "bookmakerChangedAt": null,
+        "changedAt": "2026-12-25T19:07:50.979Z",
+        "limit": 750.0,
+        "playerName": "Kuminga, Jonathan",
+        "price": 2.02,
+        "priceAmerican": "102",
+        "priceFractional": "51/50",
         "mainLine": false,
         "exchangeMeta": null
        }
       }
      },
-     "111694": {
+     "111703": {
       "players": {
-       "1296164": {
+       "2651647": {
         "active": true,
         "betslip": null,
-        "bookmakerOutcomeId": "1642574094",
+        "bookmakerOutcomeId": "1642574317",
         "bookmakerChangedAt": null,
-        "changedAt": "2026-12-25T07:31:53.945Z",
-        "limit": 202.0,
-        "playerName": "Mitchell, Davion",
-        "price": 1.925,
-        "priceAmerican": "-108",
-        "priceFractional": "37/40",
+        "changedAt": "2026-12-25T20:40:50.079Z",
+        "limit": 544.0,
+        "playerName": "McCain, Jared",
+        "price": 1.689,
+        "priceAmerican": "-145",
+        "priceFractional": "31/45",
+        "mainLine": false,
+        "exchangeMeta": null
+       },
+       "1837406": {
+        "active": false,
+        "betslip": null,
+        "bookmakerOutcomeId": "1642574305",
+        "bookmakerChangedAt": null,
+        "changedAt": "2026-12-24T22:00:06.038Z",
+        "limit": 213.0,
+        "playerName": "McDaniels, Jaden",
+        "price": 1.877,
+        "priceAmerican": "-114",
+        "priceFractional": "57/65",
+        "mainLine": false,
+        "exchangeMeta": null
+       },
+       "2195914": {
+        "active": false,
+        "betslip": null,
+        "bookmakerOutcomeId": "1642574323",
+        "bookmakerChangedAt": null,
+        "changedAt": "2026-12-25T19:07:50.979Z",
+        "limit": 960.0,
+        "playerName": "Kuminga, Jonathan",
+        "price": 1.781,
+        "priceAmerican": "-128",
+        "priceFractional": "57/73",
         "mainLine": false,
         "exchangeMeta": null
        }
@@ -46,58 +102,86 @@
     }
    },
    "parsed": {
-    "ts": "2026-12-25T10:16:33Z",
-    "event_id": "op:id1100013273682658",
+    "ts": "2026-12-25T22:45:24Z",
+    "event_id": "op:id1100013273682664",
     "provider": "oddspapi",
     "book": "pinnacle",
-    "market": "prop:points:1296164:12.5",
-    "line": 12.5,
+    "market": "prop:points:2651647:16.5",
+    "line": 16.5,
     "prices": {
-     "under": 1.813,
-     "over": 1.925
+     "over": 2.15,
+     "under": 1.689
     },
-    "player": "Davion Mitchell",
-    "player_id": "1296164",
+    "player": "Jared McCain",
+    "player_id": "2651647",
     "stat": "points"
    }
   },
   "winamax": {
-   "marketId": "111786",
+   "marketId": "111794",
    "raw": {
-    "bookmakerMarketId": "772947710",
+    "bookmakerMarketId": "773042903",
     "marketActive": true,
     "outcomes": {
-     "111786": {
+     "111795": {
       "players": {
-       "607336": {
+       "1497689": {
         "active": true,
         "betslip": null,
-        "bookmakerOutcomeId": "2388287601",
+        "bookmakerOutcomeId": "2390237893",
         "bookmakerChangedAt": null,
-        "changedAt": "2026-12-24T18:27:39.161Z",
+        "changedAt": "2026-12-25T19:10:44.279Z",
         "limit": null,
-        "playerName": "Antetokounmpo, Giannis",
-        "price": 1.82,
-        "priceAmerican": "-122",
-        "priceFractional": "41/50",
+        "playerName": "DiVincenzo, Donte",
+        "price": 2.1,
+        "priceAmerican": "110",
+        "priceFractional": "11/10",
+        "mainLine": false,
+        "exchangeMeta": null
+       },
+       "852130": {
+        "active": true,
+        "betslip": null,
+        "bookmakerOutcomeId": "2388513994",
+        "bookmakerChangedAt": null,
+        "changedAt": "2026-12-25T21:16:18.645Z",
+        "limit": null,
+        "playerName": "Lyles, Trey",
+        "price": 2.1,
+        "priceAmerican": "110",
+        "priceFractional": "11/10",
         "mainLine": false,
         "exchangeMeta": null
        }
       }
      },
-     "111787": {
+     "111794": {
       "players": {
-       "607336": {
+       "1497689": {
         "active": true,
         "betslip": null,
-        "bookmakerOutcomeId": "2388287602",
+        "bookmakerOutcomeId": "2390237892",
         "bookmakerChangedAt": null,
-        "changedAt": "2026-12-24T18:27:39.161Z",
+        "changedAt": "2026-12-25T19:10:44.279Z",
         "limit": null,
-        "playerName": "Antetokounmpo, Giannis",
-        "price": 1.64,
-        "priceAmerican": "-156",
-        "priceFractional": "16/25",
+        "playerName": "DiVincenzo, Donte",
+        "price": 1.42,
+        "priceAmerican": "-238",
+        "priceFractional": "21/50",
+        "mainLine": false,
+        "exchangeMeta": null
+       },
+       "852130": {
+        "active": true,
+        "betslip": null,
+        "bookmakerOutcomeId": "2388513993",
+        "bookmakerChangedAt": null,
+        "changedAt": "2026-12-25T21:16:18.645Z",
+        "limit": null,
+        "playerName": "Lyles, Trey",
+        "price": 1.42,
+        "priceAmerican": "-238",
+        "priceFractional": "21/50",
         "mainLine": false,
         "exchangeMeta": null
        }
@@ -106,19 +190,19 @@
     }
    },
    "parsed": {
-    "ts": "2026-12-25T10:16:33Z",
-    "event_id": "op:id1100013273682658",
+    "ts": "2026-12-25T22:45:24Z",
+    "event_id": "op:id1100013273682664",
     "provider": "oddspapi",
     "book": "winamax",
-    "market": "prop:rebounds:607336:12.5",
-    "line": 12.5,
+    "market": "prop:threes:1497689:1.5",
+    "line": 1.5,
     "prices": {
-     "over": 1.82,
-     "under": 1.64
+     "under": 2.1,
+     "over": 1.42
     },
-    "player": "Giannis Antetokounmpo",
-    "player_id": "607336",
-    "stat": "rebounds"
+    "player": "Donte DiVincenzo",
+    "player_id": "1497689",
+    "stat": "threes"
    }
   }
  }

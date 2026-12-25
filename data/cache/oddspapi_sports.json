@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-10-26T20:33:52Z",
+ "fetched_at": "2026-12-25T22:45:25Z",
  "data": [
   {
    "sportId": 10,
@@ -347,8 +347,34 @@
    "sportName": "Culture"
   },
   {
+   "sportId": 79,
+   "slug": "horse-racing",
+   "sportName": "Horse Racing"
+  },
+  {
+   "sportId": 80,
+   "slug": "greyhound-racing",
+   "sportName": "Greyhound Racing"
+  },
+  {
+   "sportId": 81,
+   "slug": "harness-racing",
+   "sportName": "Harness Racing"
+  },
+  {
+   "sportId": 82,
+   "slug": "formula-1",
+   "sportName": "Formula 1"
+  },
+  {
    "sportId": 83,
-   "slug": "esport-mobile-legends"
+   "slug": "esport-mobile-legends",
+   "sportName": "ESport Mobile Legends"
+  },
+  {
+   "sportId": 84,
+   "slug": "chess",
+   "sportName": "Chess"
   }
  ]
 }
