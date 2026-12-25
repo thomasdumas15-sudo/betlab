@@ -1,43 +1,43 @@
 {
- "fetched_at": "2026-12-24T22:45:59Z",
+ "fetched_at": "2026-12-25T10:16:35Z",
  "data": {
   "pinnacle": {
-   "marketId": "111770",
+   "marketId": "111694",
    "raw": {
-    "bookmakerMarketId": "1641438276/6756813174/1642574237",
+    "bookmakerMarketId": "1641438276/6756905362/1642574093",
     "marketActive": true,
     "outcomes": {
-     "111770": {
+     "111695": {
       "players": {
-       "608072": {
+       "1296164": {
         "active": true,
         "betslip": null,
-        "bookmakerOutcomeId": "1642574238",
+        "bookmakerOutcomeId": "1642574095",
         "bookmakerChangedAt": null,
-        "changedAt": "2026-12-24T21:53:21.373Z",
-        "limit": 262.0,
-        "playerName": "George, Paul",
-        "price": 1.714,
-        "priceAmerican": "-140",
-        "priceFractional": "5/7",
+        "changedAt": "2026-12-25T07:31:53.945Z",
+        "limit": 230.0,
+        "playerName": "Mitchell, Davion",
+        "price": 1.813,
+        "priceAmerican": "-123",
+        "priceFractional": "74/91",
         "mainLine": false,
         "exchangeMeta": null
        }
       }
      },
-     "111771": {
+     "111694": {
       "players": {
-       "608072": {
+       "1296164": {
         "active": true,
         "betslip": null,
-        "bookmakerOutcomeId": "1642574239",
+        "bookmakerOutcomeId": "1642574094",
         "bookmakerChangedAt": null,
-        "changedAt": "2026-12-24T21:53:21.373Z",
-        "limit": 187.0,
-        "playerName": "George, Paul",
-        "price": 2.06,
-        "priceAmerican": "106",
-        "priceFractional": "53/50",
+        "changedAt": "2026-12-25T07:31:53.945Z",
+        "limit": 202.0,
+        "playerName": "Mitchell, Davion",
+        "price": 1.925,
+        "priceAmerican": "-108",
+        "priceFractional": "37/40",
         "mainLine": false,
         "exchangeMeta": null
        }
@@ -46,19 +46,19 @@
     }
    },
    "parsed": {
-    "ts": "2026-12-24T22:45:57Z",
+    "ts": "2026-12-25T10:16:33Z",
     "event_id": "op:id1100013273682658",
     "provider": "oddspapi",
     "book": "pinnacle",
-    "market": "prop:rebounds:608072:4.5",
-    "line": 4.5,
+    "market": "prop:points:1296164:12.5",
+    "line": 12.5,
     "prices": {
-     "over": 1.714,
-     "under": 2.06
+     "under": 1.813,
+     "over": 1.925
     },
-    "player": "Paul George",
-    "player_id": "608072",
-    "stat": "rebounds"
+    "player": "Davion Mitchell",
+    "player_id": "1296164",
+    "stat": "points"
    }
   },
   "winamax": {
@@ -106,7 +106,7 @@
     }
    },
    "parsed": {
-    "ts": "2026-12-24T22:45:57Z",
+    "ts": "2026-12-25T10:16:33Z",
     "event_id": "op:id1100013273682658",
     "provider": "oddspapi",
     "book": "winamax",
