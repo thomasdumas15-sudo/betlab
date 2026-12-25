@@ -1800,23 +1800,6 @@
   "closing_source": "snapshot",
   "closing_fetched": "2026-10-30T19:47:59Z"
  },
- "op:id1400003171516006": {
-  "id": "op:id1400003171516006",
-  "sport": "nfl",
-  "kind": "american_football",
-  "home": "Minnesota Vikings",
-  "away": "Buffalo Bills",
-  "start": "2026-11-10T01:15:00Z",
-  "ids": {
-   "oddspapi": "id1400003171516006",
-   "oddspapi_p1": "4423",
-   "oddspapi_p2": "4376",
-   "oddspapi_tournament": 31,
-   "oddspapi_sport_id": 14
-  },
-  "status": "scheduled",
-  "names_resolved": true
- },
  "op:id1100013873263116": {
   "id": "op:id1100013873263116",
   "sport": "euroleague",
