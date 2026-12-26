@@ -9824,7 +9824,23 @@
    "oddspapi_sport_id": 10
   },
   "status": "scheduled",
-  "names_resolved": true
+  "names_resolved": true,
+  "closing": {
+   "pinnacle": {
+    "draw": 4.35,
+    "away": 1.689,
+    "home": 4.71,
+    "ts": "2026-12-25T10:16:35Z"
+   },
+   "winamax": {
+    "away": 1.62,
+    "home": 4.1,
+    "draw": 4.2,
+    "ts": "2026-12-25T10:16:35Z"
+   }
+  },
+  "closing_source": "snapshot",
+  "closing_fetched": "2026-12-26T16:15:47Z"
  },
  "op:id1000001772221534": {
   "id": "op:id1000001772221534",
@@ -9841,7 +9857,23 @@
    "oddspapi_sport_id": 10
   },
   "status": "scheduled",
-  "names_resolved": true
+  "names_resolved": true,
+  "closing": {
+   "pinnacle": {
+    "away": 3.26,
+    "draw": 3.57,
+    "home": 2.25,
+    "ts": "2026-12-25T10:16:35Z"
+   },
+   "winamax": {
+    "draw": 3.55,
+    "home": 2.1,
+    "away": 2.85,
+    "ts": "2026-12-25T10:16:35Z"
+   }
+  },
+  "closing_source": "snapshot",
+  "closing_fetched": "2026-12-26T16:15:42Z"
  },
  "op:id1000001772221526": {
   "id": "op:id1000001772221526",

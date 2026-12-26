@@ -7302,11 +7302,15 @@
   "pnl": null,
   "settled_at": null,
   "result": null,
-  "closing_odds": null,
-  "closing_ref": null,
-  "clv": null,
-  "clv_book": null,
-  "closing_source": null
+  "closing_odds": 4.1,
+  "closing_ref": {
+   "draw": 4.35,
+   "away": 1.689,
+   "home": 4.71
+  },
+  "clv": -0.1584,
+  "clv_book": 0.0,
+  "closing_source": "snapshot"
  },
  {
   "id": "6df792e69aef",
@@ -7339,11 +7343,15 @@
   "pnl": null,
   "settled_at": null,
   "result": null,
-  "closing_odds": null,
-  "closing_ref": null,
-  "clv": null,
-  "clv_book": null,
-  "closing_source": null
+  "closing_odds": 2.85,
+  "closing_ref": {
+   "away": 3.26,
+   "draw": 3.57,
+   "home": 2.25
+  },
+  "clv": -0.1523,
+  "clv_book": 0.0,
+  "closing_source": "snapshot"
  },
  {
   "id": "5ad0aad8a040",
