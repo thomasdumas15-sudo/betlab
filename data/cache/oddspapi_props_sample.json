@@ -1,187 +1,71 @@
 {
- "fetched_at": "2026-12-25T22:45:27Z",
+ "fetched_at": "2026-12-26T09:44:53Z",
  "data": {
-  "pinnacle": {
-   "marketId": "111702",
-   "raw": {
-    "bookmakerMarketId": "1641448417/6757233793/1642574315",
-    "marketActive": true,
-    "outcomes": {
-     "111702": {
-      "players": {
-       "1837406": {
-        "active": false,
-        "betslip": null,
-        "bookmakerOutcomeId": "1642574304",
-        "bookmakerChangedAt": null,
-        "changedAt": "2026-12-24T22:00:06.038Z",
-        "limit": 213.0,
-        "playerName": "McDaniels, Jaden",
-        "price": 1.877,
-        "priceAmerican": "-114",
-        "priceFractional": "57/65",
-        "mainLine": false,
-        "exchangeMeta": null
-       },
-       "2651647": {
-        "active": true,
-        "betslip": null,
-        "bookmakerOutcomeId": "1642574316",
-        "bookmakerChangedAt": null,
-        "changedAt": "2026-12-25T20:40:50.079Z",
-        "limit": 375.0,
-        "playerName": "McCain, Jared",
-        "price": 2.15,
-        "priceAmerican": "115",
-        "priceFractional": "23/20",
-        "mainLine": false,
-        "exchangeMeta": null
-       },
-       "2195914": {
-        "active": false,
-        "betslip": null,
-        "bookmakerOutcomeId": "1642574322",
-        "bookmakerChangedAt": null,
-        "changedAt": "2026-12-25T19:07:50.979Z",
-        "limit": 750.0,
-        "playerName": "Kuminga, Jonathan",
-        "price": 2.02,
-        "priceAmerican": "102",
-        "priceFractional": "51/50",
-        "mainLine": false,
-        "exchangeMeta": null
-       }
-      }
-     },
-     "111703": {
-      "players": {
-       "2651647": {
-        "active": true,
-        "betslip": null,
-        "bookmakerOutcomeId": "1642574317",
-        "bookmakerChangedAt": null,
-        "changedAt": "2026-12-25T20:40:50.079Z",
-        "limit": 544.0,
-        "playerName": "McCain, Jared",
-        "price": 1.689,
-        "priceAmerican": "-145",
-        "priceFractional": "31/45",
-        "mainLine": false,
-        "exchangeMeta": null
-       },
-       "1837406": {
-        "active": false,
-        "betslip": null,
-        "bookmakerOutcomeId": "1642574305",
-        "bookmakerChangedAt": null,
-        "changedAt": "2026-12-24T22:00:06.038Z",
-        "limit": 213.0,
-        "playerName": "McDaniels, Jaden",
-        "price": 1.877,
-        "priceAmerican": "-114",
-        "priceFractional": "57/65",
-        "mainLine": false,
-        "exchangeMeta": null
-       },
-       "2195914": {
-        "active": false,
-        "betslip": null,
-        "bookmakerOutcomeId": "1642574323",
-        "bookmakerChangedAt": null,
-        "changedAt": "2026-12-25T19:07:50.979Z",
-        "limit": 960.0,
-        "playerName": "Kuminga, Jonathan",
-        "price": 1.781,
-        "priceAmerican": "-128",
-        "priceFractional": "57/73",
-        "mainLine": false,
-        "exchangeMeta": null
-       }
-      }
-     }
-    }
-   },
-   "parsed": {
-    "ts": "2026-12-25T22:45:24Z",
-    "event_id": "op:id1100013273682664",
-    "provider": "oddspapi",
-    "book": "pinnacle",
-    "market": "prop:points:2651647:16.5",
-    "line": 16.5,
-    "prices": {
-     "over": 2.15,
-     "under": 1.689
-    },
-    "player": "Jared McCain",
-    "player_id": "2651647",
-    "stat": "points"
-   }
-  },
   "winamax": {
-   "marketId": "111794",
+   "marketId": "111770",
    "raw": {
-    "bookmakerMarketId": "773042903",
+    "bookmakerMarketId": "773913337",
     "marketActive": true,
     "outcomes": {
-     "111795": {
+     "111771": {
       "players": {
-       "1497689": {
+       "1876124": {
         "active": true,
         "betslip": null,
-        "bookmakerOutcomeId": "2390237893",
+        "bookmakerOutcomeId": "2390808885",
         "bookmakerChangedAt": null,
-        "changedAt": "2026-12-25T19:10:44.279Z",
+        "changedAt": "2026-12-26T09:31:29.029Z",
         "limit": null,
-        "playerName": "DiVincenzo, Donte",
-        "price": 2.1,
-        "priceAmerican": "110",
-        "priceFractional": "11/10",
+        "playerName": "Camara, Toumani",
+        "price": 1.72,
+        "priceAmerican": "-139",
+        "priceFractional": "18/25",
         "mainLine": false,
         "exchangeMeta": null
        },
-       "852130": {
+       "2652539": {
         "active": true,
         "betslip": null,
-        "bookmakerOutcomeId": "2388513994",
+        "bookmakerOutcomeId": "2390810070",
         "bookmakerChangedAt": null,
-        "changedAt": "2026-12-25T21:16:18.645Z",
+        "changedAt": "2026-12-26T07:40:46.154Z",
         "limit": null,
-        "playerName": "Lyles, Trey",
-        "price": 2.1,
-        "priceAmerican": "110",
-        "priceFractional": "11/10",
+        "playerName": "George, Kyshawn",
+        "price": 1.72,
+        "priceAmerican": "-139",
+        "priceFractional": "18/25",
         "mainLine": false,
         "exchangeMeta": null
        }
       }
      },
-     "111794": {
+     "111770": {
       "players": {
-       "1497689": {
+       "1876124": {
         "active": true,
         "betslip": null,
-        "bookmakerOutcomeId": "2390237892",
+        "bookmakerOutcomeId": "2390808884",
         "bookmakerChangedAt": null,
-        "changedAt": "2026-12-25T19:10:44.279Z",
+        "changedAt": "2026-12-26T09:31:29.029Z",
         "limit": null,
-        "playerName": "DiVincenzo, Donte",
-        "price": 1.42,
-        "priceAmerican": "-238",
-        "priceFractional": "21/50",
+        "playerName": "Camara, Toumani",
+        "price": 1.72,
+        "priceAmerican": "-139",
+        "priceFractional": "18/25",
         "mainLine": false,
         "exchangeMeta": null
        },
-       "852130": {
+       "2652539": {
         "active": true,
         "betslip": null,
-        "bookmakerOutcomeId": "2388513993",
+        "bookmakerOutcomeId": "2390810069",
         "bookmakerChangedAt": null,
-        "changedAt": "2026-12-25T21:16:18.645Z",
+        "changedAt": "2026-12-26T07:40:46.154Z",
         "limit": null,
-        "playerName": "Lyles, Trey",
-        "price": 1.42,
-        "priceAmerican": "-238",
-        "priceFractional": "21/50",
+        "playerName": "George, Kyshawn",
+        "price": 1.72,
+        "priceAmerican": "-139",
+        "priceFractional": "18/25",
         "mainLine": false,
         "exchangeMeta": null
        }
@@ -190,19 +74,19 @@
     }
    },
    "parsed": {
-    "ts": "2026-12-25T22:45:24Z",
-    "event_id": "op:id1100013273682664",
+    "ts": "2026-12-26T09:44:50Z",
+    "event_id": "op:id1100013273720058",
     "provider": "oddspapi",
     "book": "winamax",
-    "market": "prop:threes:1497689:1.5",
-    "line": 1.5,
+    "market": "prop:rebounds:1876124:4.5",
+    "line": 4.5,
     "prices": {
-     "under": 2.1,
-     "over": 1.42
+     "under": 1.72,
+     "over": 1.72
     },
-    "player": "Donte DiVincenzo",
-    "player_id": "1497689",
-    "stat": "threes"
+    "player": "Toumani Camara",
+    "player_id": "1876124",
+    "stat": "rebounds"
    }
   }
  }
