@@ -9977,7 +9977,23 @@
    "oddspapi_sport_id": 10
   },
   "status": "scheduled",
-  "names_resolved": true
+  "names_resolved": true,
+  "closing": {
+   "winamax": {
+    "draw": 4.1,
+    "home": 4.6,
+    "away": 1.58,
+    "ts": "2026-12-27T10:32:27Z"
+   },
+   "pinnacle": {
+    "home": 5.15,
+    "draw": 4.25,
+    "away": 1.662,
+    "ts": "2026-12-27T10:32:27Z"
+   }
+  },
+  "closing_source": "snapshot",
+  "closing_fetched": "2026-12-27T14:27:07Z"
  },
  "op:id1000001772221530": {
   "id": "op:id1000001772221530",

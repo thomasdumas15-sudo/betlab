@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T10:32:30Z",
+ "generated_at": "2026-12-27T14:27:07Z",
  "bankroll_start": 1000.0,
  "bet_bookmaker": "Winamax",
  "reference_bookmaker": "Pinnacle",
@@ -97,10 +97,10 @@
    "staked": 897.75,
    "exposure": 9.24,
    "max_drawdown": -0.1078,
-   "clv": -0.0714,
-   "clv_n": 93,
-   "clv_se": 0.0046,
-   "clv_z": -15.6,
+   "clv": -0.0715,
+   "clv_n": 94,
+   "clv_se": 0.0045,
+   "clv_z": -15.78,
    "clv_book": -0.0044,
    "by_sport": {
     "nba": {
@@ -617,10 +617,10 @@
    "staked": 1032.03,
    "exposure": 52.27,
    "max_drawdown": -0.1052,
-   "clv": -0.0938,
-   "clv_n": 100,
-   "clv_se": 0.007,
-   "clv_z": -13.44,
+   "clv": -0.0937,
+   "clv_n": 101,
+   "clv_se": 0.0069,
+   "clv_z": -13.55,
    "clv_book": -0.0049,
    "by_sport": {
     "nba": {
@@ -1119,7 +1119,7 @@
  },
  "upcoming_events": {
   "ligue1": 18,
-  "premier_league": 23,
+  "premier_league": 22,
   "serie_a": 20,
   "laliga": 20,
   "bundesliga": 18,
@@ -1273,29 +1273,16 @@
    }
   ]
  },
- "last_run": "2026-12-27T10:32:30Z",
+ "last_run": "2026-12-27T14:27:07Z",
  "run": {
   "collect": {
-   "slots": [
-    {
-     "slot": "basketball:matin",
-     "events": 21,
-     "rows": 243,
-     "ok": true
-    },
-    {
-     "slot": "football:midi",
-     "events": 99,
-     "rows": 636,
-     "ok": true
-    }
-   ],
-   "events": 120,
-   "rows": 879
+   "slots": [],
+   "events": 0,
+   "rows": 0
   },
-  "closing": 0,
+  "closing": 1,
   "settled": 0,
-  "placed": 4,
+  "placed": 0,
   "errors": []
  },
  "recent_bets": [
@@ -1315,9 +1302,9 @@
    "status": "open",
    "result": null,
    "pnl": null,
-   "clv": null,
-   "clv_book": null,
-   "closing_odds": null,
+   "clv": -0.0781,
+   "clv_book": 0.0,
+   "closing_odds": 1.58,
    "note": "favori p=0.584",
    "market": "h2h",
    "line": null,
@@ -1735,9 +1722,9 @@
    "status": "open",
    "result": null,
    "pnl": null,
-   "clv": null,
-   "clv_book": null,
-   "closing_odds": null,
+   "clv": -0.0781,
+   "clv_book": 0.0,
+   "closing_odds": 1.58,
    "note": "tirage au sort",
    "market": "h2h",
    "line": null,
