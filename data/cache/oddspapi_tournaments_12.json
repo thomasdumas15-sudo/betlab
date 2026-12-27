@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-23T07:07:34Z",
+ "fetched_at": "2026-12-27T07:03:06Z",
  "data": [
   {
    "tournamentId": 591,
@@ -6772,6 +6772,16 @@
    "liveFixtures": 0
   },
   {
+   "tournamentId": 4821,
+   "tournamentSlug": "itf-women-incheon-south-korea",
+   "tournamentName": "ITF Women Incheon, South Korea",
+   "categorySlug": "itf-women",
+   "categoryName": "ITF Women",
+   "futureFixtures": 0,
+   "upcomingFixtures": 0,
+   "liveFixtures": 0
+  },
+  {
    "tournamentId": 4827,
    "tournamentSlug": "itf-men-chengdu-china",
    "tournamentName": "ITF Men Chengdu, China",
@@ -6832,6 +6842,16 @@
    "liveFixtures": 0
   },
   {
+   "tournamentId": 4851,
+   "tournamentSlug": "china-f4",
+   "tournamentName": "China F4",
+   "categorySlug": "itf-men",
+   "categoryName": "ITF Men",
+   "futureFixtures": 0,
+   "upcomingFixtures": 0,
+   "liveFixtures": 0
+  },
+  {
    "tournamentId": 4857,
    "tournamentSlug": "itf-men-padova-italy",
    "tournamentName": "ITF Men Padova, Italy",
@@ -6872,6 +6892,16 @@
    "liveFixtures": 0
   },
   {
+   "tournamentId": 4881,
+   "tournamentSlug": "wta-oeiras-portugal",
+   "tournamentName": "WTA Oeiras, Portugal",
+   "categorySlug": "wta",
+   "categoryName": "WTA",
+   "futureFixtures": 0,
+   "upcomingFixtures": 0,
+   "liveFixtures": 0
+  },
+  {
    "tournamentId": 4887,
    "tournamentSlug": "kazakhstan-f1",
    "tournamentName": "Kazakhstan F1",
@@ -6907,6 +6937,16 @@
    "tournamentName": "ATP Challenger Bangkok, Thailand",
    "categorySlug": "challenger",
    "categoryName": "Challenger",
+   "futureFixtures": 0,
+   "upcomingFixtures": 0,
+   "liveFixtures": 0
+  },
+  {
+   "tournamentId": 4911,
+   "tournamentSlug": "itf-bangkok",
+   "tournamentName": "ITF Bangkok",
+   "categorySlug": "itf-women",
+   "categoryName": "ITF Women",
    "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
@@ -9502,6 +9542,16 @@
    "liveFixtures": 0
   },
   {
+   "tournamentId": 6291,
+   "tournamentSlug": "itf-women-helsinki-finland",
+   "tournamentName": "ITF Women Helsinki, Finland",
+   "categorySlug": "itf-women",
+   "categoryName": "ITF Women",
+   "futureFixtures": 0,
+   "upcomingFixtures": 0,
+   "liveFixtures": 0
+  },
+  {
    "tournamentId": 6297,
    "tournamentSlug": "itf-women-la-marsa-tunisia",
    "tournamentName": "ITF Women La Marsa, Tunisia",
@@ -9537,6 +9587,16 @@
    "tournamentName": "ITF Women Toyota, Japan",
    "categorySlug": "itf-women",
    "categoryName": "ITF Women",
+   "futureFixtures": 0,
+   "upcomingFixtures": 0,
+   "liveFixtures": 0
+  },
+  {
+   "tournamentId": 6321,
+   "tournamentSlug": "turkey-f33",
+   "tournamentName": "Turkey F33",
+   "categorySlug": "itf-men",
+   "categoryName": "ITF Men",
    "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
@@ -9582,6 +9642,16 @@
    "liveFixtures": 0
   },
   {
+   "tournamentId": 6351,
+   "tournamentSlug": "itf-women-vendryne-czech-republic",
+   "tournamentName": "ITF Women Vendryne, Czech Republic",
+   "categorySlug": "itf-women",
+   "categoryName": "ITF Women",
+   "futureFixtures": 0,
+   "upcomingFixtures": 0,
+   "liveFixtures": 0
+  },
+  {
    "tournamentId": 6357,
    "tournamentSlug": "turkey-f34",
    "tournamentName": "Turkey F34",
@@ -9615,6 +9685,16 @@
    "tournamentId": 6375,
    "tournamentSlug": "itf-men-tehuacan-mexico",
    "tournamentName": "ITF Men Tehuacan, Mexico",
+   "categorySlug": "itf-men",
+   "categoryName": "ITF Men",
+   "futureFixtures": 0,
+   "upcomingFixtures": 0,
+   "liveFixtures": 0
+  },
+  {
+   "tournamentId": 6381,
+   "tournamentSlug": "itf-men-guadalajara-mexico",
+   "tournamentName": "ITF Men Guadalajara, Mexico",
    "categorySlug": "itf-men",
    "categoryName": "ITF Men",
    "futureFixtures": 0,
@@ -14492,6 +14572,16 @@
    "liveFixtures": 0
   },
   {
+   "tournamentId": 9143,
+   "tournamentSlug": "wta-125k-pune-india-women-singles",
+   "tournamentName": "WTA 125K Pune, India Women Singles",
+   "categorySlug": "wta-125k",
+   "categoryName": "WTA 125K",
+   "futureFixtures": 0,
+   "upcomingFixtures": 0,
+   "liveFixtures": 0
+  },
+  {
    "tournamentId": 9147,
    "tournamentSlug": "itf-men-merida-mexico",
    "tournamentName": "ITF Men Merida, Mexico",
@@ -14802,6 +14892,16 @@
    "liveFixtures": 0
   },
   {
+   "tournamentId": 9321,
+   "tournamentSlug": "itf-men-belgaum-india",
+   "tournamentName": "ITF Men Belgaum, India",
+   "categorySlug": "itf-men",
+   "categoryName": "ITF Men",
+   "futureFixtures": 0,
+   "upcomingFixtures": 0,
+   "liveFixtures": 0
+  },
+  {
    "tournamentId": 9327,
    "tournamentSlug": "wta-shenzhen-china",
    "tournamentName": "WTA Shenzhen, China",
@@ -14842,6 +14942,16 @@
    "liveFixtures": 0
   },
   {
+   "tournamentId": 9351,
+   "tournamentSlug": "atp-challenger-maui-usa",
+   "tournamentName": "ATP Challenger Maui, USA",
+   "categorySlug": "challenger",
+   "categoryName": "Challenger",
+   "futureFixtures": 0,
+   "upcomingFixtures": 0,
+   "liveFixtures": 0
+  },
+  {
    "tournamentId": 9357,
    "tournamentSlug": "itf-women-le-gosier-guadeloupe",
    "tournamentName": "ITF Women Le Gosier, Guadeloupe",
@@ -14877,6 +14987,16 @@
    "tournamentName": "ITF Women Preston, Great Britain",
    "categorySlug": "itf-women",
    "categoryName": "ITF Women",
+   "futureFixtures": 0,
+   "upcomingFixtures": 0,
+   "liveFixtures": 0
+  },
+  {
+   "tournamentId": 9381,
+   "tournamentSlug": "itf-men-ixtapa-mexico",
+   "tournamentName": "ITF Men Ixtapa, Mexico",
+   "categorySlug": "itf-men",
+   "categoryName": "ITF Men",
    "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
@@ -16572,6 +16692,16 @@
    "liveFixtures": 0
   },
   {
+   "tournamentId": 10341,
+   "tournamentSlug": "atp-challenger-meerbusch-germany",
+   "tournamentName": "ATP Challenger Meerbusch, Germany",
+   "categorySlug": "challenger",
+   "categoryName": "Challenger",
+   "futureFixtures": 0,
+   "upcomingFixtures": 0,
+   "liveFixtures": 0
+  },
+  {
    "tournamentId": 10347,
    "tournamentSlug": "itf-men-tianjin-china",
    "tournamentName": "ITF Men Tianjin, China",
@@ -16605,6 +16735,16 @@
    "tournamentId": 10365,
    "tournamentSlug": "itf-men-appiano-italy",
    "tournamentName": "ITF Men Appiano, Italy",
+   "categorySlug": "itf-men",
+   "categoryName": "ITF Men",
+   "futureFixtures": 0,
+   "upcomingFixtures": 0,
+   "liveFixtures": 0
+  },
+  {
+   "tournamentId": 10371,
+   "tournamentSlug": "itf-men-bydgoszcz-poland",
+   "tournamentName": "ITF Men Bydgoszcz, Poland",
    "categorySlug": "itf-men",
    "categoryName": "ITF Men",
    "futureFixtures": 0,
@@ -16652,6 +16792,16 @@
    "liveFixtures": 0
   },
   {
+   "tournamentId": 10401,
+   "tournamentSlug": "itf-men-guayaquil-ecuador",
+   "tournamentName": "ITF Men Guayaquil, Ecuador",
+   "categorySlug": "itf-men",
+   "categoryName": "ITF Men",
+   "futureFixtures": 0,
+   "upcomingFixtures": 0,
+   "liveFixtures": 0
+  },
+  {
    "tournamentId": 10407,
    "tournamentSlug": "itf-men-calgary-canada",
    "tournamentName": "ITF Men Calgary, Canada",
@@ -16687,6 +16837,16 @@
    "tournamentName": "ITF Women Usak, Turkey",
    "categorySlug": "itf-women",
    "categoryName": "ITF Women",
+   "futureFixtures": 0,
+   "upcomingFixtures": 0,
+   "liveFixtures": 0
+  },
+  {
+   "tournamentId": 10431,
+   "tournamentSlug": "itf-men-taipei-chinese-taipei",
+   "tournamentName": "ITF Men Taipei, Chinese Taipei",
+   "categorySlug": "itf-men",
+   "categoryName": "ITF Men",
    "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
@@ -31052,6 +31212,16 @@
    "liveFixtures": 0
   },
   {
+   "tournamentId": 18352,
+   "tournamentSlug": "atp-challenger-incheon-korea-republic",
+   "tournamentName": "ATP Challenger Incheon, Korea Republic",
+   "categorySlug": "challenger",
+   "categoryName": "Challenger",
+   "futureFixtures": 0,
+   "upcomingFixtures": 0,
+   "liveFixtures": 0
+  },
+  {
    "tournamentId": 18358,
    "tournamentSlug": "atp-challenger-zhangjiagang-china",
    "tournamentName": "ATP Challenger Zhangjiagang, China",
@@ -37112,6 +37282,16 @@
    "liveFixtures": 0
   },
   {
+   "tournamentId": 22132,
+   "tournamentSlug": "itf-chile-f3-men",
+   "tournamentName": "ITF Chile F3 Men",
+   "categorySlug": "itf-men",
+   "categoryName": "ITF Men",
+   "futureFixtures": 0,
+   "upcomingFixtures": 0,
+   "liveFixtures": 0
+  },
+  {
    "tournamentId": 22134,
    "tournamentSlug": "itf-chile-f3-men-singles",
    "tournamentName": "ITF Chile F3, Men Singles",
@@ -37172,6 +37352,16 @@
    "liveFixtures": 0
   },
   {
+   "tournamentId": 22162,
+   "tournamentSlug": "itf-pakistan-f1-men",
+   "tournamentName": "ITF Pakistan F1 Men",
+   "categorySlug": "itf-men",
+   "categoryName": "ITF Men",
+   "futureFixtures": 0,
+   "upcomingFixtures": 0,
+   "liveFixtures": 0
+  },
+  {
    "tournamentId": 22168,
    "tournamentSlug": "itf-ecuador-02a-women",
    "tournamentName": "ITF Ecuador 02A, Women",
@@ -37205,6 +37395,16 @@
    "tournamentId": 22186,
    "tournamentSlug": "itf-chile-02a-women",
    "tournamentName": "ITF Chile 02A, Women",
+   "categorySlug": "itf-women",
+   "categoryName": "ITF Women",
+   "futureFixtures": 0,
+   "upcomingFixtures": 0,
+   "liveFixtures": 0
+  },
+  {
+   "tournamentId": 22192,
+   "tournamentSlug": "itf-spain-23a-women",
+   "tournamentName": "ITF Spain 23A, Women",
    "categorySlug": "itf-women",
    "categoryName": "ITF Women",
    "futureFixtures": 0,
@@ -41712,6 +41912,16 @@
    "liveFixtures": 0
   },
   {
+   "tournamentId": 25761,
+   "tournamentSlug": "itf-men-riga-latvia-men-singles",
+   "tournamentName": "ITF Men Riga, Latvia Men Singles",
+   "categorySlug": "itf-men",
+   "categoryName": "ITF Men",
+   "futureFixtures": 0,
+   "upcomingFixtures": 0,
+   "liveFixtures": 0
+  },
+  {
    "tournamentId": 25763,
    "tournamentSlug": "itf-men-riga-latvia-men-doubles",
    "tournamentName": "ITF Men Riga, Latvia Men Doubles",
@@ -43197,6 +43407,16 @@
    "tournamentName": "ITF Mexico 18A, Women",
    "categorySlug": "itf-women",
    "categoryName": "ITF Women",
+   "futureFixtures": 0,
+   "upcomingFixtures": 0,
+   "liveFixtures": 0
+  },
+  {
+   "tournamentId": 27232,
+   "tournamentSlug": "itf-men-milovice-czech-republic",
+   "tournamentName": "ITF Men Milovice, Czech Republic",
+   "categorySlug": "itf-men",
+   "categoryName": "ITF Men",
    "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
@@ -75127,6 +75347,26 @@
    "tournamentName": "The Six, Women",
    "categorySlug": "exhibition",
    "categoryName": "Exhibition",
+   "futureFixtures": 0,
+   "upcomingFixtures": 0,
+   "liveFixtures": 0
+  },
+  {
+   "tournamentId": 54486,
+   "tournamentSlug": "srl-winter-invitational-funchal-por",
+   "tournamentName": "SRL Winter Invitational Funchal, POR",
+   "categorySlug": "simulated-reality",
+   "categoryName": "Simulated Reality",
+   "futureFixtures": 0,
+   "upcomingFixtures": 0,
+   "liveFixtures": 0
+  },
+  {
+   "tournamentId": 54488,
+   "tournamentSlug": "srl-winter-invitational-funchal-por-women",
+   "tournamentName": "SRL Winter Invitational Funchal, POR, Women",
+   "categorySlug": "simulated-reality-women",
+   "categoryName": "Simulated Reality Women",
    "futureFixtures": 0,
    "upcomingFixtures": 0,
    "liveFixtures": 0
