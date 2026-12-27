@@ -1,6 +1,6 @@
 # BetLab — revue
 
-_Générée le 2026-12-27T14:27:07Z — simulation, aucun argent réel._
+_Générée le 2026-12-27T19:38:19Z — simulation, aucun argent réel._
 
 ## Stratégies
 
@@ -8,10 +8,10 @@ _Générée le 2026-12-27T14:27:07Z — simulation, aucun argent réel._
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
 | Valeur Pinnacle | 1000,00 € | 0,00 € | — | 0 (0) | — | — (0) | — | +0,0 % |
 | Valeur consensus | 1000,00 € | 0,00 € | — | 0 (0) | — | — (0) | — | +0,0 % |
-| Favoris prudents | 924,36 € | -75,64 € | -8,4 % | 94 (92) | 62 % | -7,1 % (94) | -15,8 | -10,8 % |
+| Favoris prudents | 929,72 € | -70,28 € | -7,8 % | 94 (93) | 62 % | -7,1 % (94) | -15,8 | -10,8 % |
 | Basket spécialiste | 1000,00 € | 0,00 € | — | 0 (0) | — | — (0) | — | +0,0 % |
 | Mouvement sharp | 1000,00 € | 0,00 € | — | 0 (0) | — | — (0) | — | +0,0 % |
-| Témoin | 1034,94 € | 34,94 € | +3,4 % | 107 (98) | 51 % | -9,4 % (101) | -13,6 | -10,5 % |
+| Témoin | 1061,25 € | 61,25 € | +5,8 % | 107 (100) | 52 % | -9,6 % (102) | -13,3 | -10,5 % |
 | Stats joueurs | 1000,00 € | 0,00 € | — | 0 (0) | — | — (0) | — | +0,0 % |
 
 ## Lecture
@@ -19,7 +19,7 @@ _Générée le 2026-12-27T14:27:07Z — simulation, aucun argent réel._
 - **Valeur Pinnacle** : 0 paris avec clôture — trop tôt pour conclure (objectif ≥ 200).
 - **Valeur consensus** : 0 paris avec clôture — trop tôt pour conclure (objectif ≥ 200).
 - **Favoris prudents** : CLV -7,1 % (z = -15,8) — paie la marge du bookmaker, pas d'avantage détectable.
-  - fait moins bien que le Témoin en bankroll (-75,64 € vs 34,94 €).
+  - fait moins bien que le Témoin en bankroll (-70,28 € vs 61,25 €).
 - **Basket spécialiste** : 0 paris avec clôture — trop tôt pour conclure (objectif ≥ 200).
 - **Mouvement sharp** : 0 paris avec clôture — trop tôt pour conclure (objectif ≥ 200).
 - **Stats joueurs** : 0 paris avec clôture — trop tôt pour conclure (objectif ≥ 200).
@@ -35,14 +35,14 @@ _Générée le 2026-12-27T14:27:07Z — simulation, aucun argent réel._
 ## Pires CLV récents
 
 - Nanterre 92 – Le Mans Sarthe Basket → Le Mans Sarthe Basket @ 1.92 (control) : CLV -35,9 %
+- JL Bourg Basket – Limoges CSP → Limoges CSP @ 2.9 (control) : CLV -33,2 %
 - Real Madrid – FC Barcelona → FC Barcelona @ 3.0 (control) : CLV -26,6 %
 - LA Clippers – Los Angeles Lakers → Los Angeles Lakers @ 1.5 (favorites) : CLV -25,4 %
 - LA Clippers – Denver Nuggets → LA Clippers @ 3.55 (control) : CLV -23,9 %
-- Detroit Pistons – Memphis Grizzlies → Detroit Pistons @ 1.27 (control) : CLV -23,4 %
 
 ## Budget données
 
-- oddspapi : 116/250 ce mois (refus : 1)
+- oddspapi : 121/250 ce mois (refus : 1)
 - theoddsapi : 0/500 ce mois (refus : 0)
 
 ## Questions à se poser
