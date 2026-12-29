@@ -16671,5 +16671,243 @@
   },
   "status": "scheduled",
   "names_resolved": true
+ },
+ "op:id1100013273720108": {
+  "id": "op:id1100013273720108",
+  "sport": "nba",
+  "kind": "basketball",
+  "home": "Atlanta Hawks",
+  "away": "Chicago Bulls",
+  "start": "2026-12-30T00:00:00Z",
+  "ids": {
+   "oddspapi": "id1100013273720108",
+   "oddspapi_p1": "3423",
+   "oddspapi_p2": "3409",
+   "oddspapi_tournament": 132,
+   "oddspapi_sport_id": 11
+  },
+  "status": "scheduled",
+  "names_resolved": true
+ },
+ "op:id1100013273720110": {
+  "id": "op:id1100013273720110",
+  "sport": "nba",
+  "kind": "basketball",
+  "home": "Charlotte Hornets",
+  "away": "Orlando Magic",
+  "start": "2026-12-30T00:00:00Z",
+  "ids": {
+   "oddspapi": "id1100013273720110",
+   "oddspapi_p1": "3430",
+   "oddspapi_p2": "3437",
+   "oddspapi_tournament": 132,
+   "oddspapi_sport_id": 11
+  },
+  "status": "scheduled",
+  "names_resolved": true
+ },
+ "op:id1100013273720112": {
+  "id": "op:id1100013273720112",
+  "sport": "nba",
+  "kind": "basketball",
+  "home": "Indiana Pacers",
+  "away": "LA Clippers",
+  "start": "2026-12-30T00:00:00Z",
+  "ids": {
+   "oddspapi": "id1100013273720112",
+   "oddspapi_p1": "3419",
+   "oddspapi_p2": "3425",
+   "oddspapi_tournament": 132,
+   "oddspapi_sport_id": 11
+  },
+  "status": "scheduled",
+  "names_resolved": true
+ },
+ "op:id1100013273720116": {
+  "id": "op:id1100013273720116",
+  "sport": "nba",
+  "kind": "basketball",
+  "home": "Dallas Mavericks",
+  "away": "Miami Heat",
+  "start": "2026-12-30T01:00:00Z",
+  "ids": {
+   "oddspapi": "id1100013273720116",
+   "oddspapi_p1": "3411",
+   "oddspapi_p2": "3435",
+   "oddspapi_tournament": 132,
+   "oddspapi_sport_id": 11
+  },
+  "status": "scheduled",
+  "names_resolved": true
+ },
+ "op:id1100013273720118": {
+  "id": "op:id1100013273720118",
+  "sport": "nba",
+  "kind": "basketball",
+  "home": "Memphis Grizzlies",
+  "away": "San Antonio Spurs",
+  "start": "2026-12-30T01:00:00Z",
+  "ids": {
+   "oddspapi": "id1100013273720118",
+   "oddspapi_p1": "3415",
+   "oddspapi_p2": "3429",
+   "oddspapi_tournament": 132,
+   "oddspapi_sport_id": 11
+  },
+  "status": "scheduled",
+  "names_resolved": true
+ },
+ "op:id1100013273720120": {
+  "id": "op:id1100013273720120",
+  "sport": "nba",
+  "kind": "basketball",
+  "home": "Oklahoma City Thunder",
+  "away": "Milwaukee Bucks",
+  "start": "2026-12-30T01:00:00Z",
+  "ids": {
+   "oddspapi": "id1100013273720120",
+   "oddspapi_p1": "3418",
+   "oddspapi_p2": "3410",
+   "oddspapi_tournament": 132,
+   "oddspapi_sport_id": 11
+  },
+  "status": "scheduled",
+  "names_resolved": true
+ },
+ "op:id1100013273720122": {
+  "id": "op:id1100013273720122",
+  "sport": "nba",
+  "kind": "basketball",
+  "home": "Portland Trail Blazers",
+  "away": "Brooklyn Nets",
+  "start": "2026-12-30T03:00:00Z",
+  "ids": {
+   "oddspapi": "id1100013273720122",
+   "oddspapi_p1": "3414",
+   "oddspapi_p2": "3436",
+   "oddspapi_tournament": 132,
+   "oddspapi_sport_id": 11
+  },
+  "status": "scheduled",
+  "names_resolved": true
+ },
+ "op:id1100013273720124": {
+  "id": "op:id1100013273720124",
+  "sport": "nba",
+  "kind": "basketball",
+  "home": "Sacramento Kings",
+  "away": "Philadelphia 76ers",
+  "start": "2026-12-30T03:00:00Z",
+  "ids": {
+   "oddspapi": "id1100013273720124",
+   "oddspapi_p1": "3413",
+   "oddspapi_p2": "3420",
+   "oddspapi_tournament": 132,
+   "oddspapi_sport_id": 11
+  },
+  "status": "scheduled",
+  "names_resolved": true
+ },
+ "op:id1100013273720126": {
+  "id": "op:id1100013273720126",
+  "sport": "nba",
+  "kind": "basketball",
+  "home": "Los Angeles Lakers",
+  "away": "Houston Rockets",
+  "start": "2026-12-30T03:30:00Z",
+  "ids": {
+   "oddspapi": "id1100013273720126",
+   "oddspapi_p1": "3427",
+   "oddspapi_p2": "3412",
+   "oddspapi_tournament": 132,
+   "oddspapi_sport_id": 11
+  },
+  "status": "scheduled",
+  "names_resolved": true
+ },
+ "op:id1100013873263328": {
+  "id": "op:id1100013873263328",
+  "sport": "euroleague",
+  "kind": "basketball",
+  "home": "Anadolu Efes SK",
+  "away": "FC Barcelona",
+  "start": "2026-12-30T17:30:00Z",
+  "ids": {
+   "oddspapi": "id1100013873263328",
+   "oddspapi_p1": "3515",
+   "oddspapi_p2": "3543",
+   "oddspapi_tournament": 138,
+   "oddspapi_sport_id": 11
+  },
+  "status": "scheduled",
+  "names_resolved": true
+ },
+ "op:id1100013873263330": {
+  "id": "op:id1100013873263330",
+  "sport": "euroleague",
+  "kind": "basketball",
+  "home": "ASVEL Lyon-Villeurbanne",
+  "away": "BC Olympiakos Piraeus",
+  "start": "2026-12-30T19:00:00Z",
+  "ids": {
+   "oddspapi": "id1100013873263330",
+   "oddspapi_p1": "3536",
+   "oddspapi_p2": "3501",
+   "oddspapi_tournament": 138,
+   "oddspapi_sport_id": 11
+  },
+  "status": "scheduled",
+  "names_resolved": true
+ },
+ "op:id1100013873263332": {
+  "id": "op:id1100013873263332",
+  "sport": "euroleague",
+  "kind": "basketball",
+  "home": "Bayern Munich",
+  "away": "Besiktas JK",
+  "start": "2026-12-30T19:00:00Z",
+  "ids": {
+   "oddspapi": "id1100013873263332",
+   "oddspapi_p1": "26071",
+   "oddspapi_p2": "6678",
+   "oddspapi_tournament": 138,
+   "oddspapi_sport_id": 11
+  },
+  "status": "scheduled",
+  "names_resolved": true
+ },
+ "op:id1100013873263334": {
+  "id": "op:id1100013873263334",
+  "sport": "euroleague",
+  "kind": "basketball",
+  "home": "Virtus Bologna",
+  "away": "Olimpia Milano",
+  "start": "2026-12-30T19:30:00Z",
+  "ids": {
+   "oddspapi": "id1100013873263334",
+   "oddspapi_p1": "5621",
+   "oddspapi_p2": "3580",
+   "oddspapi_tournament": 138,
+   "oddspapi_sport_id": 11
+  },
+  "status": "scheduled",
+  "names_resolved": true
+ },
+ "op:id1100013873263336": {
+  "id": "op:id1100013873263336",
+  "sport": "euroleague",
+  "kind": "basketball",
+  "home": "Paris Basketball",
+  "away": "KK Crvena zvezda Belgrade",
+  "start": "2026-12-30T19:45:00Z",
+  "ids": {
+   "oddspapi": "id1100013873263336",
+   "oddspapi_p1": "476414",
+   "oddspapi_p2": "57183",
+   "oddspapi_tournament": 138,
+   "oddspapi_sport_id": 11
+  },
+  "status": "scheduled",
+  "names_resolved": true
  }
 }
