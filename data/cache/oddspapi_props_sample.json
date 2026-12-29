@@ -1,215 +1,43 @@
 {
- "fetched_at": "2026-12-29T08:11:17Z",
+ "fetched_at": "2026-12-29T17:08:35Z",
  "data": {
-  "winamax": {
-   "marketId": "111796",
-   "raw": {
-    "bookmakerMarketId": "775774009",
-    "marketActive": true,
-    "outcomes": {
-     "111797": {
-      "players": {
-       "1142664": {
-        "active": true,
-        "betslip": null,
-        "bookmakerOutcomeId": "2396107847",
-        "bookmakerChangedAt": null,
-        "changedAt": "2026-12-29T07:44:02.863Z",
-        "limit": null,
-        "playerName": "Blakeney, Antonio",
-        "price": 1.84,
-        "priceAmerican": "-119",
-        "priceFractional": "21/25",
-        "mainLine": false,
-        "exchangeMeta": null
-       },
-       "607710": {
-        "active": true,
-        "betslip": null,
-        "bookmakerOutcomeId": "2396107849",
-        "bookmakerChangedAt": null,
-        "changedAt": "2026-12-29T07:44:02.863Z",
-        "limit": null,
-        "playerName": "Micic, Vasilije",
-        "price": 1.54,
-        "priceAmerican": "-185",
-        "priceFractional": "27/50",
-        "mainLine": false,
-        "exchangeMeta": null
-       }
-      }
-     },
-     "111796": {
-      "players": {
-       "1142664": {
-        "active": true,
-        "betslip": null,
-        "bookmakerOutcomeId": "2396107846",
-        "bookmakerChangedAt": null,
-        "changedAt": "2026-12-29T07:44:02.863Z",
-        "limit": null,
-        "playerName": "Blakeney, Antonio",
-        "price": 1.62,
-        "priceAmerican": "-161",
-        "priceFractional": "31/50",
-        "mainLine": false,
-        "exchangeMeta": null
-       },
-       "607710": {
-        "active": true,
-        "betslip": null,
-        "bookmakerOutcomeId": "2396107848",
-        "bookmakerChangedAt": null,
-        "changedAt": "2026-12-29T07:44:02.863Z",
-        "limit": null,
-        "playerName": "Micic, Vasilije",
-        "price": 1.96,
-        "priceAmerican": "-104",
-        "priceFractional": "24/25",
-        "mainLine": false,
-        "exchangeMeta": null
-       }
-      }
-     }
-    }
-   },
-   "parsed": {
-    "ts": "2026-12-29T08:11:15Z",
-    "event_id": "op:id1100013873263320",
-    "provider": "oddspapi",
-    "book": "winamax",
-    "market": "prop:threes:1142664:2.5",
-    "line": 2.5,
-    "prices": {
-     "under": 1.84,
-     "over": 1.62
-    },
-    "player": "Antonio Blakeney",
-    "player_id": "1142664",
-    "stat": "threes"
-   }
-  },
   "pinnacle": {
-   "marketId": "111692",
+   "marketId": "15132",
    "raw": {
-    "bookmakerMarketId": "1642528352/6762858640/1642700056",
+    "bookmakerMarketId": "1642531929/6763190279/1642709024",
     "marketActive": true,
     "outcomes": {
-     "111692": {
+     "15133": {
       "players": {
-       "3078836": {
+       "1117347": {
         "active": true,
         "betslip": null,
-        "bookmakerOutcomeId": "1642700057",
+        "bookmakerOutcomeId": "1642709026",
         "bookmakerChangedAt": null,
-        "changedAt": "2026-12-29T06:19:54.343Z",
-        "limit": 245.0,
-        "playerName": "Flemings, Kingston",
-        "price": 1.763,
-        "priceAmerican": "-131",
-        "priceFractional": "74/97",
-        "mainLine": false,
-        "exchangeMeta": null
-       },
-       "1491406": {
-        "active": true,
-        "betslip": null,
-        "bookmakerOutcomeId": "1642700108",
-        "bookmakerChangedAt": null,
-        "changedAt": "2026-12-29T06:14:52.649Z",
-        "limit": 225.0,
-        "playerName": "Jones, Tre",
-        "price": 1.833,
-        "priceAmerican": "-120",
-        "priceFractional": "5/6",
-        "mainLine": false,
-        "exchangeMeta": null
-       },
-       "1586536": {
-        "active": true,
-        "betslip": null,
-        "bookmakerOutcomeId": "1642700063",
-        "bookmakerChangedAt": null,
-        "changedAt": "2026-12-29T06:14:52.649Z",
-        "limit": 213.0,
-        "playerName": "Dort, Luguentz",
-        "price": 1.877,
-        "priceAmerican": "-114",
-        "priceFractional": "57/65",
-        "mainLine": false,
-        "exchangeMeta": null
-       },
-       "2117214": {
-        "active": true,
-        "betslip": null,
-        "bookmakerOutcomeId": "1642700048",
-        "bookmakerChangedAt": null,
-        "changedAt": "2026-12-29T06:14:52.649Z",
-        "limit": 234.0,
-        "playerName": "Giddey, Josh",
-        "price": 1.8,
-        "priceAmerican": "-125",
-        "priceFractional": "4/5",
+        "changedAt": "2026-12-29T15:22:50.181Z",
+        "limit": 294.0,
+        "playerName": "Suzuki, Nick",
+        "price": 1.425,
+        "priceAmerican": "-235",
+        "priceFractional": "17/40",
         "mainLine": false,
         "exchangeMeta": null
        }
       }
      },
-     "111693": {
+     "15132": {
       "players": {
-       "1491406": {
+       "1117347": {
         "active": true,
         "betslip": null,
-        "bookmakerOutcomeId": "1642700109",
+        "bookmakerOutcomeId": "1642709025",
         "bookmakerChangedAt": null,
-        "changedAt": "2026-12-29T06:14:52.649Z",
-        "limit": 206.0,
-        "playerName": "Jones, Tre",
-        "price": 1.909,
-        "priceAmerican": "-110",
-        "priceFractional": "10/11",
-        "mainLine": false,
-        "exchangeMeta": null
-       },
-       "2117214": {
-        "active": true,
-        "betslip": null,
-        "bookmakerOutcomeId": "1642700049",
-        "bookmakerChangedAt": null,
-        "changedAt": "2026-12-29T06:14:52.649Z",
-        "limit": 198.0,
-        "playerName": "Giddey, Josh",
-        "price": 1.943,
-        "priceAmerican": "-106",
-        "priceFractional": "33/35",
-        "mainLine": false,
-        "exchangeMeta": null
-       },
-       "3078836": {
-        "active": true,
-        "betslip": null,
-        "bookmakerOutcomeId": "1642700058",
-        "bookmakerChangedAt": null,
-        "changedAt": "2026-12-29T06:19:54.343Z",
-        "limit": 189.0,
-        "playerName": "Flemings, Kingston",
-        "price": 1.99,
-        "priceAmerican": "-101",
-        "priceFractional": "99/100",
-        "mainLine": false,
-        "exchangeMeta": null
-       },
-       "1586536": {
-        "active": true,
-        "betslip": null,
-        "bookmakerOutcomeId": "1642700064",
-        "bookmakerChangedAt": null,
-        "changedAt": "2026-12-29T06:14:52.649Z",
-        "limit": 213.0,
-        "playerName": "Dort, Luguentz",
-        "price": 1.877,
-        "priceAmerican": "-114",
-        "priceFractional": "57/65",
+        "changedAt": "2026-12-29T15:22:50.181Z",
+        "limit": 125.0,
+        "playerName": "Suzuki, Nick",
+        "price": 2.7,
+        "priceAmerican": "170",
+        "priceFractional": "17/10",
         "mainLine": false,
         "exchangeMeta": null
        }
@@ -218,18 +46,18 @@
     }
    },
    "parsed": {
-    "ts": "2026-12-29T08:11:15Z",
-    "event_id": "op:id1100013273720108",
+    "ts": "2026-12-29T17:08:33Z",
+    "event_id": "op:id1500023472910094",
     "provider": "oddspapi",
     "book": "pinnacle",
-    "market": "prop:points:3078836:11.5",
-    "line": 11.5,
+    "market": "prop:points:1117347:1.5",
+    "line": 1.5,
     "prices": {
-     "over": 1.763,
-     "under": 1.99
+     "under": 1.425,
+     "over": 2.7
     },
-    "player": "Kingston Flemings",
-    "player_id": "3078836",
+    "player": "Nick Suzuki",
+    "player_id": "1117347",
     "stat": "points"
    }
   }
