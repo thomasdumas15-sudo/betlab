@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T15:56:40Z",
+ "generated_at": "2026-12-30T20:44:44Z",
  "bankroll_start": 1000.0,
  "bet_bookmaker": "Winamax",
  "reference_bookmaker": "Pinnacle",
@@ -637,7 +637,7 @@
    "clv_n": 108,
    "clv_se": 0.0082,
    "clv_z": -12.18,
-   "clv_book": -0.0103,
+   "clv_book": -0.0102,
    "by_sport": {
     "nba": {
      "n": 56,
@@ -1170,10 +1170,9 @@
   "serie_a": 20,
   "laliga": 20,
   "bundesliga": 18,
-  "premier_league": 17,
+  "premier_league": 10,
   "nfl": 16,
-  "nba": 1,
-  "euroleague": 5
+  "nba": 1
  },
  "events_tracked": 725,
  "bets_total": 208,
@@ -1320,14 +1319,14 @@
    }
   ]
  },
- "last_run": "2026-12-30T15:56:40Z",
+ "last_run": "2026-12-30T20:44:44Z",
  "run": {
   "collect": {
    "slots": [],
    "events": 0,
    "rows": 0
   },
-  "closing": 0,
+  "closing": 1,
   "settled": 0,
   "placed": 0,
   "errors": []
@@ -1462,8 +1461,8 @@
    "result": null,
    "pnl": null,
    "clv": null,
-   "clv_book": null,
-   "closing_odds": null,
+   "clv_book": 0.0,
+   "closing_odds": 1.62,
    "note": "tirage au sort",
    "market": "h2h",
    "line": null,
