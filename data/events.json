@@ -17043,7 +17043,7 @@
    "oddspapi_tournament": 138,
    "oddspapi_sport_id": 11
   },
-  "status": "scheduled",
+  "status": "finished",
   "names_resolved": true,
   "closing": {
    "winamax": {
@@ -17053,7 +17053,13 @@
    }
   },
   "closing_source": "snapshot",
-  "closing_fetched": "2026-12-30T20:44:44Z"
+  "closing_fetched": "2026-12-30T20:44:44Z",
+  "result": {
+   "winner": "away",
+   "status": "settled",
+   "source": "oddspapi",
+   "at": "2026-12-31T01:39:24Z"
+  }
  },
  "op:id1100013873263336": {
   "id": "op:id1100013873263336",

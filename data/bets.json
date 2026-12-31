@@ -8345,14 +8345,15 @@
   "quote_ts": "2026-12-29T08:11:15Z",
   "ref_prices": null,
   "note": "tirage au sort",
-  "status": "open",
-  "pnl": null,
-  "settled_at": null,
-  "result": null,
+  "status": "lost",
+  "pnl": -10.9,
+  "settled_at": "2026-12-31T01:39:24Z",
+  "result": "perdu",
   "closing_odds": 1.62,
   "closing_ref": null,
   "clv": null,
   "clv_book": 0.0,
-  "closing_source": "snapshot"
+  "closing_source": "snapshot",
+  "bankroll_after": 1092.1
  }
 ]
