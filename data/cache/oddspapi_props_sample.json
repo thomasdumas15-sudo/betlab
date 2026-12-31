@@ -1,43 +1,71 @@
 {
- "fetched_at": "2026-12-29T17:08:35Z",
+ "fetched_at": "2026-12-31T09:17:28Z",
  "data": {
-  "pinnacle": {
-   "marketId": "15132",
+  "winamax": {
+   "marketId": "111770",
    "raw": {
-    "bookmakerMarketId": "1642531929/6763190279/1642709024",
+    "bookmakerMarketId": "777124990",
     "marketActive": true,
     "outcomes": {
-     "15133": {
+     "111770": {
       "players": {
-       "1117347": {
+       "3023818": {
         "active": true,
         "betslip": null,
-        "bookmakerOutcomeId": "1642709026",
+        "bookmakerOutcomeId": "2399904456",
         "bookmakerChangedAt": null,
-        "changedAt": "2026-12-29T15:22:50.181Z",
-        "limit": 294.0,
-        "playerName": "Suzuki, Nick",
-        "price": 1.425,
-        "priceAmerican": "-235",
-        "priceFractional": "17/40",
+        "changedAt": "2026-12-31T08:08:27.288Z",
+        "limit": null,
+        "playerName": "Ament, Nate",
+        "price": 1.86,
+        "priceAmerican": "-116",
+        "priceFractional": "43/50",
+        "mainLine": false,
+        "exchangeMeta": null
+       },
+       "2439869": {
+        "active": true,
+        "betslip": null,
+        "bookmakerOutcomeId": "2399905797",
+        "bookmakerChangedAt": null,
+        "changedAt": "2026-12-31T08:09:43.512Z",
+        "limit": null,
+        "playerName": "Ejiofor, Zuby",
+        "price": 1.86,
+        "priceAmerican": "-116",
+        "priceFractional": "43/50",
         "mainLine": false,
         "exchangeMeta": null
        }
       }
      },
-     "15132": {
+     "111771": {
       "players": {
-       "1117347": {
+       "3023818": {
         "active": true,
         "betslip": null,
-        "bookmakerOutcomeId": "1642709025",
+        "bookmakerOutcomeId": "2399904457",
         "bookmakerChangedAt": null,
-        "changedAt": "2026-12-29T15:22:50.181Z",
-        "limit": 125.0,
-        "playerName": "Suzuki, Nick",
-        "price": 2.7,
-        "priceAmerican": "170",
-        "priceFractional": "17/10",
+        "changedAt": "2026-12-31T08:08:27.288Z",
+        "limit": null,
+        "playerName": "Ament, Nate",
+        "price": 1.58,
+        "priceAmerican": "-172",
+        "priceFractional": "29/50",
+        "mainLine": false,
+        "exchangeMeta": null
+       },
+       "2439869": {
+        "active": true,
+        "betslip": null,
+        "bookmakerOutcomeId": "2399905798",
+        "bookmakerChangedAt": null,
+        "changedAt": "2026-12-31T08:09:43.512Z",
+        "limit": null,
+        "playerName": "Ejiofor, Zuby",
+        "price": 1.58,
+        "priceAmerican": "-172",
+        "priceFractional": "29/50",
         "mainLine": false,
         "exchangeMeta": null
        }
@@ -46,19 +74,19 @@
     }
    },
    "parsed": {
-    "ts": "2026-12-29T17:08:33Z",
-    "event_id": "op:id1500023472910094",
+    "ts": "2026-12-31T09:17:26Z",
+    "event_id": "op:id1100013273720142",
     "provider": "oddspapi",
-    "book": "pinnacle",
-    "market": "prop:points:1117347:1.5",
-    "line": 1.5,
+    "book": "winamax",
+    "market": "prop:rebounds:3023818:4.5",
+    "line": 4.5,
     "prices": {
-     "under": 1.425,
-     "over": 2.7
+     "over": 1.86,
+     "under": 1.58
     },
-    "player": "Nick Suzuki",
-    "player_id": "1117347",
-    "stat": "points"
+    "player": "Nate Ament",
+    "player_id": "3023818",
+    "stat": "rebounds"
    }
   }
  }

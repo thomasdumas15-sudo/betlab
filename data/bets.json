@@ -8355,5 +8355,41 @@
   "clv_book": 0.0,
   "closing_source": "snapshot",
   "bankroll_after": 1092.1
+ },
+ {
+  "id": "cd825989552f",
+  "strategy": "control",
+  "event_id": "op:id1100013273720142",
+  "sport": "nba",
+  "match": "Atlanta Hawks – Milwaukee Bucks",
+  "start": "2026-12-31T20:00:00Z",
+  "market": "h2h",
+  "line": null,
+  "player": null,
+  "stat": null,
+  "selection": "away",
+  "selection_name": "Milwaukee Bucks",
+  "book": "winamax",
+  "odds": 4.1,
+  "fair_prob": 0.2263,
+  "edge": -0.0722,
+  "stake": 10.92,
+  "bankroll_before": 1092.1,
+  "placed_at": "2026-12-31T09:17:28Z",
+  "quote_ts": "2026-12-31T09:17:26Z",
+  "ref_prices": {
+   "away": 4.26,
+   "home": 1.246
+  },
+  "note": "tirage au sort",
+  "status": "open",
+  "pnl": null,
+  "settled_at": null,
+  "result": null,
+  "closing_odds": null,
+  "closing_ref": null,
+  "clv": null,
+  "clv_book": null,
+  "closing_source": null
  }
 ]
