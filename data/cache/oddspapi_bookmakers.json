@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-01T10:45:12Z",
+ "fetched_at": "2027-01-01T06:37:02Z",
  "data": [
   {
    "bookmakerName": "18Bet",
@@ -83,7 +83,7 @@
    "bookmakerName": "7Bet LT",
    "slug": "7bet.lt",
    "liveOdds": true,
-   "cloneOf": null
+   "cloneOf": "lottoland"
   },
   {
    "bookmakerName": "888Sport",
@@ -161,7 +161,7 @@
    "bookmakerName": "All British Casino",
    "slug": "allbritishcasino",
    "liveOdds": true,
-   "cloneOf": null
+   "cloneOf": "lottoland"
   },
   {
    "bookmakerName": "AlphaWin",
@@ -214,55 +214,55 @@
   {
    "bookmakerName": "bet365",
    "slug": "bet365",
-   "liveOdds": false,
+   "liveOdds": true,
    "cloneOf": null
   },
   {
    "bookmakerName": "bet365 NJ",
    "slug": "bet365-nj",
-   "liveOdds": false,
+   "liveOdds": true,
    "cloneOf": "bet365"
   },
   {
    "bookmakerName": "bet365 AR",
    "slug": "bet365.bet.ar",
-   "liveOdds": false,
+   "liveOdds": true,
    "cloneOf": null
   },
   {
    "bookmakerName": "bet365 DE",
    "slug": "bet365.de",
-   "liveOdds": false,
+   "liveOdds": true,
    "cloneOf": null
   },
   {
    "bookmakerName": "bet365 ES",
    "slug": "bet365.es",
-   "liveOdds": false,
+   "liveOdds": true,
    "cloneOf": null
   },
   {
    "bookmakerName": "bet365 FR",
    "slug": "bet365.fr",
-   "liveOdds": false,
+   "liveOdds": true,
    "cloneOf": null
   },
   {
    "bookmakerName": "bet365 GR",
    "slug": "bet365.gr",
-   "liveOdds": false,
+   "liveOdds": true,
    "cloneOf": null
   },
   {
    "bookmakerName": "bet365 IT",
    "slug": "bet365.it",
-   "liveOdds": false,
+   "liveOdds": true,
    "cloneOf": null
   },
   {
    "bookmakerName": "bet365 NL",
    "slug": "bet365.nl",
-   "liveOdds": false,
+   "liveOdds": true,
    "cloneOf": null
   },
   {
@@ -293,7 +293,7 @@
    "bookmakerName": "Betano BG",
    "slug": "betano.bg",
    "liveOdds": true,
-   "cloneOf": null
+   "cloneOf": "betano"
   },
   {
    "bookmakerName": "Betano CA",
@@ -311,7 +311,7 @@
    "bookmakerName": "Betano DE",
    "slug": "betano.de",
    "liveOdds": true,
-   "cloneOf": null
+   "cloneOf": "betano"
   },
   {
    "bookmakerName": "Betano DK",
@@ -407,7 +407,7 @@
    "bookmakerName": "Betfury",
    "slug": "betfury",
    "liveOdds": true,
-   "cloneOf": null
+   "cloneOf": "bcgame"
   },
   {
    "bookmakerName": "Betify",
@@ -425,7 +425,7 @@
    "bookmakerName": "Betinia DK",
    "slug": "betinia.dk",
    "liveOdds": true,
-   "cloneOf": null
+   "cloneOf": "lottoland"
   },
   {
    "bookmakerName": "BetMGM",
@@ -557,7 +557,7 @@
    "bookmakerName": "Blaze",
    "slug": "blaze",
    "liveOdds": true,
-   "cloneOf": null
+   "cloneOf": "betfury"
   },
   {
    "bookmakerName": "Blaze BR",
@@ -644,6 +644,12 @@
    "cloneOf": null
   },
   {
+   "bookmakerName": "Caliente MX",
+   "slug": "caliente",
+   "liveOdds": true,
+   "cloneOf": null
+  },
+  {
    "bookmakerName": "CampoBet DK",
    "slug": "campobet.dk",
    "liveOdds": true,
@@ -670,7 +676,7 @@
   {
    "bookmakerName": "Circa Sports",
    "slug": "circasports",
-   "liveOdds": true,
+   "liveOdds": false,
    "cloneOf": null
   },
   {
@@ -827,7 +833,7 @@
    "bookmakerName": "Fanatics",
    "slug": "fanatics",
    "liveOdds": true,
-   "cloneOf": null
+   "cloneOf": "pointsbet.com.au"
   },
   {
    "bookmakerName": "Fanatics Markets",
@@ -851,7 +857,7 @@
    "bookmakerName": "FEZbet",
    "slug": "fezbet",
    "liveOdds": true,
-   "cloneOf": null
+   "cloneOf": "lottoland"
   },
   {
    "bookmakerName": "Fliff Sportsbook",
@@ -911,7 +917,7 @@
    "bookmakerName": "Golden Palace Sports BE",
    "slug": "goldenpalacesports.be",
    "liveOdds": true,
-   "cloneOf": null
+   "cloneOf": "lottoland"
   },
   {
    "bookmakerName": "GreatWin",
@@ -1049,7 +1055,7 @@
    "bookmakerName": "LibraBet",
    "slug": "librabet",
    "liveOdds": true,
-   "cloneOf": null
+   "cloneOf": "lottoland"
   },
   {
    "bookmakerName": "Limitless Exchange",
@@ -1084,6 +1090,12 @@
   {
    "bookmakerName": "Mansion 88",
    "slug": "mansion88",
+   "liveOdds": true,
+   "cloneOf": null
+  },
+  {
+   "bookmakerName": "Manual",
+   "slug": "manual",
    "liveOdds": true,
    "cloneOf": null
   },
@@ -1487,7 +1499,7 @@
    "bookmakerName": "Rainbet",
    "slug": "rainbet",
    "liveOdds": true,
-   "cloneOf": null
+   "cloneOf": "rollbit"
   },
   {
    "bookmakerName": "RajBet",
@@ -1640,6 +1652,12 @@
    "cloneOf": null
   },
   {
+   "bookmakerName": null,
+   "slug": "sportmonks",
+   "liveOdds": false,
+   "cloneOf": null
+  },
+  {
    "bookmakerName": "Sports411",
    "slug": "sports411.ag",
    "liveOdds": true,
@@ -1690,6 +1708,12 @@
   {
    "bookmakerName": "Stoiximan",
    "slug": "stoiximan",
+   "liveOdds": true,
+   "cloneOf": null
+  },
+  {
+   "bookmakerName": "STS PL",
+   "slug": "sts.pl",
    "liveOdds": true,
    "cloneOf": null
   },
@@ -1925,7 +1949,7 @@
    "bookmakerName": "Winpot MX",
    "slug": "winpot.mx",
    "liveOdds": true,
-   "cloneOf": null
+   "cloneOf": "lottoland"
   },
   {
    "bookmakerName": "YesPlay",
