@@ -17669,5 +17669,90 @@
   },
   "status": "scheduled",
   "names_resolved": true
+ },
+ "op:id1100013273720160": {
+  "id": "op:id1100013273720160",
+  "sport": "nba",
+  "kind": "basketball",
+  "home": "Detroit Pistons",
+  "away": "Orlando Magic",
+  "start": "2027-01-02T00:30:00Z",
+  "ids": {
+   "oddspapi": "id1100013273720160",
+   "oddspapi_p1": "3424",
+   "oddspapi_p2": "3437",
+   "oddspapi_tournament": 132,
+   "oddspapi_sport_id": 11
+  },
+  "status": "scheduled",
+  "names_resolved": true
+ },
+ "op:id1100013273720162": {
+  "id": "op:id1100013273720162",
+  "sport": "nba",
+  "kind": "basketball",
+  "home": "Toronto Raptors",
+  "away": "LA Clippers",
+  "start": "2027-01-02T00:30:00Z",
+  "ids": {
+   "oddspapi": "id1100013273720162",
+   "oddspapi_p1": "3433",
+   "oddspapi_p2": "3425",
+   "oddspapi_tournament": 132,
+   "oddspapi_sport_id": 11
+  },
+  "status": "scheduled",
+  "names_resolved": true
+ },
+ "op:id1100013273720164": {
+  "id": "op:id1100013273720164",
+  "sport": "nba",
+  "kind": "basketball",
+  "home": "Milwaukee Bucks",
+  "away": "Philadelphia 76ers",
+  "start": "2027-01-02T01:00:00Z",
+  "ids": {
+   "oddspapi": "id1100013273720164",
+   "oddspapi_p1": "3410",
+   "oddspapi_p2": "3420",
+   "oddspapi_tournament": 132,
+   "oddspapi_sport_id": 11
+  },
+  "status": "scheduled",
+  "names_resolved": true
+ },
+ "op:id1100013273720166": {
+  "id": "op:id1100013273720166",
+  "sport": "nba",
+  "kind": "basketball",
+  "home": "Houston Rockets",
+  "away": "Dallas Mavericks",
+  "start": "2027-01-02T01:30:00Z",
+  "ids": {
+   "oddspapi": "id1100013273720166",
+   "oddspapi_p1": "3412",
+   "oddspapi_p2": "3411",
+   "oddspapi_tournament": 132,
+   "oddspapi_sport_id": 11
+  },
+  "status": "scheduled",
+  "names_resolved": true
+ },
+ "op:id1100013273720168": {
+  "id": "op:id1100013273720168",
+  "sport": "nba",
+  "kind": "basketball",
+  "home": "Utah Jazz",
+  "away": "Boston Celtics",
+  "start": "2027-01-02T02:30:00Z",
+  "ids": {
+   "oddspapi": "id1100013273720168",
+   "oddspapi_p1": "3434",
+   "oddspapi_p2": "3422",
+   "oddspapi_tournament": 132,
+   "oddspapi_sport_id": 11
+  },
+  "status": "scheduled",
+  "names_resolved": true
  }
 }
