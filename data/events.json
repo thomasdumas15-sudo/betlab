@@ -17754,5 +17754,175 @@
   },
   "status": "scheduled",
   "names_resolved": true
+ },
+ "op:id1000001772221576": {
+  "id": "op:id1000001772221576",
+  "sport": "premier_league",
+  "kind": "soccer",
+  "home": "Arsenal FC",
+  "away": "Brentford FC",
+  "start": "2027-01-05T19:30:00Z",
+  "ids": {
+   "oddspapi": "id1000001772221576",
+   "oddspapi_p1": "42",
+   "oddspapi_p2": "50",
+   "oddspapi_tournament": 17,
+   "oddspapi_sport_id": 10
+  },
+  "status": "scheduled",
+  "names_resolved": true
+ },
+ "op:id1000001772221578": {
+  "id": "op:id1000001772221578",
+  "sport": "premier_league",
+  "kind": "soccer",
+  "home": "Brighton & Hove Albion",
+  "away": "AFC Bournemouth",
+  "start": "2027-01-05T19:30:00Z",
+  "ids": {
+   "oddspapi": "id1000001772221578",
+   "oddspapi_p1": "30",
+   "oddspapi_p2": "60",
+   "oddspapi_tournament": 17,
+   "oddspapi_sport_id": 10
+  },
+  "status": "scheduled",
+  "names_resolved": true
+ },
+ "op:id1000001772221582": {
+  "id": "op:id1000001772221582",
+  "sport": "premier_league",
+  "kind": "soccer",
+  "home": "Everton FC",
+  "away": "Aston Villa",
+  "start": "2027-01-05T19:30:00Z",
+  "ids": {
+   "oddspapi": "id1000001772221582",
+   "oddspapi_p1": "48",
+   "oddspapi_p2": "40",
+   "oddspapi_tournament": 17,
+   "oddspapi_sport_id": 10
+  },
+  "status": "scheduled",
+  "names_resolved": true
+ },
+ "op:id1000001772221592": {
+  "id": "op:id1000001772221592",
+  "sport": "premier_league",
+  "kind": "soccer",
+  "home": "Nottingham Forest",
+  "away": "Hull City",
+  "start": "2027-01-05T19:30:00Z",
+  "ids": {
+   "oddspapi": "id1000001772221592",
+   "oddspapi_p1": "14",
+   "oddspapi_p2": "96",
+   "oddspapi_tournament": 17,
+   "oddspapi_sport_id": 10
+  },
+  "status": "scheduled",
+  "names_resolved": true
+ },
+ "op:id1000001772221594": {
+  "id": "op:id1000001772221594",
+  "sport": "premier_league",
+  "kind": "soccer",
+  "home": "Sunderland AFC",
+  "away": "Liverpool FC",
+  "start": "2027-01-05T20:15:00Z",
+  "ids": {
+   "oddspapi": "id1000001772221594",
+   "oddspapi_p1": "41",
+   "oddspapi_p2": "44",
+   "oddspapi_tournament": 17,
+   "oddspapi_sport_id": 10
+  },
+  "status": "scheduled",
+  "names_resolved": true
+ },
+ "op:id1000001772221580": {
+  "id": "op:id1000001772221580",
+  "sport": "premier_league",
+  "kind": "soccer",
+  "home": "Crystal Palace",
+  "away": "Chelsea FC",
+  "start": "2027-01-06T19:30:00Z",
+  "ids": {
+   "oddspapi": "id1000001772221580",
+   "oddspapi_p1": "7",
+   "oddspapi_p2": "38",
+   "oddspapi_tournament": 17,
+   "oddspapi_sport_id": 10
+  },
+  "status": "scheduled",
+  "names_resolved": true
+ },
+ "op:id1000001772221584": {
+  "id": "op:id1000001772221584",
+  "sport": "premier_league",
+  "kind": "soccer",
+  "home": "Fulham FC",
+  "away": "Tottenham Hotspur",
+  "start": "2027-01-06T19:30:00Z",
+  "ids": {
+   "oddspapi": "id1000001772221584",
+   "oddspapi_p1": "43",
+   "oddspapi_p2": "33",
+   "oddspapi_tournament": 17,
+   "oddspapi_sport_id": 10
+  },
+  "status": "scheduled",
+  "names_resolved": true
+ },
+ "op:id1000001772221586": {
+  "id": "op:id1000001772221586",
+  "sport": "premier_league",
+  "kind": "soccer",
+  "home": "Ipswich Town",
+  "away": "Coventry City",
+  "start": "2027-01-06T19:30:00Z",
+  "ids": {
+   "oddspapi": "id1000001772221586",
+   "oddspapi_p1": "32",
+   "oddspapi_p2": "11",
+   "oddspapi_tournament": 17,
+   "oddspapi_sport_id": 10
+  },
+  "status": "scheduled",
+  "names_resolved": true
+ },
+ "op:id1000001772221588": {
+  "id": "op:id1000001772221588",
+  "sport": "premier_league",
+  "kind": "soccer",
+  "home": "Leeds United",
+  "away": "Manchester City",
+  "start": "2027-01-06T20:15:00Z",
+  "ids": {
+   "oddspapi": "id1000001772221588",
+   "oddspapi_p1": "34",
+   "oddspapi_p2": "17",
+   "oddspapi_tournament": 17,
+   "oddspapi_sport_id": 10
+  },
+  "status": "scheduled",
+  "names_resolved": true
+ },
+ "op:id1000001772221590": {
+  "id": "op:id1000001772221590",
+  "sport": "premier_league",
+  "kind": "soccer",
+  "home": "Manchester United",
+  "away": "Newcastle United",
+  "start": "2027-01-07T20:00:00Z",
+  "ids": {
+   "oddspapi": "id1000001772221590",
+   "oddspapi_p1": "35",
+   "oddspapi_p2": "39",
+   "oddspapi_tournament": 17,
+   "oddspapi_sport_id": 10
+  },
+  "status": "scheduled",
+  "names_resolved": true
  }
 }
